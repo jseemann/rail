@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-18",
- "source": "JamBase venue calendars, PNC Broadway in Columbus, CAPA, Opera Columbus, Short North Stage, CATCO, Abbey Theater, Gallery Players, Columbus Theatre News community theater calendar, Denison University, BroadwayWorld regional listings",
+ "updated": "2026-11-19",
+ "source": "JamBase venue calendars, PNC Broadway in Columbus, CAPA, Opera Columbus, Short North Stage, CATCO, Abbey Theater, Gallery Players, Columbus Theatre News community theater calendar, Denison University, BroadwayWorld regional listings, Columbus Symphony, ProMusica, BalletMet",
  "venues": {
   "rumba": {
    "name": "Rumba Cafe",
@@ -398,33 +398,6 @@
    "g": "Play"
   },
   {
-   "d": "2026-11-18",
-   "a": "ADULT.",
-   "s": "A Place to Bury Strangers",
-   "v": "ace",
-   "c": "music",
-   "g": "Electro-punk",
-   "p": 2
-  },
-  {
-   "d": "2026-11-18",
-   "a": "Steve Poltz",
-   "s": "",
-   "v": "natalies",
-   "c": "music",
-   "g": "Folk",
-   "p": 2
-  },
-  {
-   "d": "2026-11-18",
-   "a": "The Gringos",
-   "s": "",
-   "v": "ar",
-   "c": "music",
-   "g": "Genre unconfirmed",
-   "p": 1
-  },
-  {
    "d": "2026-11-19",
    "a": "Ax and the Hatchetmen",
    "s": "",
@@ -686,6 +659,15 @@
   },
   {
    "d": "2026-11-22",
+   "a": "Hoodoo Soul Band",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Funk / soul",
+   "p": 1
+  },
+  {
+   "d": "2026-11-22",
    "a": "Mustard Plug",
    "s": "",
    "v": "rumba",
@@ -875,6 +857,14 @@
   },
   {
    "d": "2026-12-04",
+   "a": "Columbus Symphony: Holiday Pops",
+   "s": "Stuart Chafetz, conductor; Scarlett Strallen; Columbus Symphony Chorus, Columbus Children's Choir",
+   "v": "ohio",
+   "c": "music",
+   "g": "Classical (pops)"
+  },
+  {
+   "d": "2026-12-04",
    "a": "Layton Giordani",
    "s": "",
    "v": "bluestone",
@@ -929,6 +919,14 @@
   },
   {
    "d": "2026-12-05",
+   "a": "Columbus Symphony: Holiday Pops",
+   "s": "Stuart Chafetz, conductor; Scarlett Strallen; Columbus Symphony Chorus, Columbus Children's Choir",
+   "v": "ohio",
+   "c": "music",
+   "g": "Classical (pops)"
+  },
+  {
+   "d": "2026-12-05",
    "a": "E5C4P3 (Journey tribute)",
    "s": "",
    "v": "kingclubs",
@@ -962,6 +960,14 @@
    "v": "curtain",
    "c": "theater",
    "g": "Play"
+  },
+  {
+   "d": "2026-12-06",
+   "a": "Columbus Symphony: Holiday Pops",
+   "s": "Stuart Chafetz, conductor; Scarlett Strallen; Columbus Symphony Chorus, Columbus Children's Choir",
+   "v": "ohio",
+   "c": "music",
+   "g": "Classical (pops)"
   },
   {
    "d": "2026-12-06",
@@ -1010,6 +1016,14 @@
   },
   {
    "d": "2026-12-10",
+   "a": "BalletMet: The Nutcracker",
+   "s": "BalletMet",
+   "v": "ohio",
+   "c": "music",
+   "g": "Ballet"
+  },
+  {
+   "d": "2026-12-10",
    "e": "2026-12-13",
    "a": "Between the Lines Jr.",
    "s": "Emily Lefevre Talent Company (youth)",
@@ -1052,6 +1066,14 @@
    "c": "theater",
    "e": "2026-12-20",
    "g": "Play"
+  },
+  {
+   "d": "2026-12-11",
+   "a": "BalletMet: The Nutcracker",
+   "s": "BalletMet",
+   "v": "ohio",
+   "c": "music",
+   "g": "Ballet"
   },
   {
    "d": "2026-12-11",
@@ -1101,6 +1123,14 @@
   },
   {
    "d": "2026-12-12",
+   "a": "BalletMet: The Nutcracker",
+   "s": "BalletMet",
+   "v": "ohio",
+   "c": "music",
+   "g": "Ballet"
+  },
+  {
+   "d": "2026-12-12",
    "a": "Black Stone Cherry",
    "s": "",
    "v": "kingclubs",
@@ -1119,12 +1149,36 @@
   },
   {
    "d": "2026-12-12",
+   "a": "ProMusica: PLAY! & Beethoven's Pastoral",
+   "s": "ProMusica Chamber Orchestra; Clarice Assad, vocals; Third Coast Percussion",
+   "v": "southern",
+   "c": "music",
+   "g": "Classical (chamber)"
+  },
+  {
+   "d": "2026-12-12",
    "a": "SIDEPIECE",
    "s": "",
    "v": "bluestone",
    "c": "music",
    "g": "House",
    "p": 3
+  },
+  {
+   "d": "2026-12-13",
+   "a": "BalletMet: The Nutcracker",
+   "s": "BalletMet",
+   "v": "ohio",
+   "c": "music",
+   "g": "Ballet"
+  },
+  {
+   "d": "2026-12-13",
+   "a": "ProMusica: PLAY! & Beethoven's Pastoral",
+   "s": "ProMusica Chamber Orchestra; Clarice Assad, vocals; Third Coast Percussion",
+   "v": "southern",
+   "c": "music",
+   "g": "Classical (chamber)"
   },
   {
    "d": "2026-12-14",
@@ -1137,12 +1191,36 @@
   },
   {
    "d": "2026-12-15",
+   "a": "BalletMet: The Nutcracker",
+   "s": "BalletMet",
+   "v": "ohio",
+   "c": "music",
+   "g": "Ballet"
+  },
+  {
+   "d": "2026-12-15",
    "a": "Ghost Shirt",
    "s": "",
    "v": "rumba",
    "c": "music",
    "g": "Genre unconfirmed",
    "p": 1
+  },
+  {
+   "d": "2026-12-16",
+   "a": "BalletMet: The Nutcracker",
+   "s": "BalletMet",
+   "v": "ohio",
+   "c": "music",
+   "g": "Ballet"
+  },
+  {
+   "d": "2026-12-17",
+   "a": "BalletMet: The Nutcracker",
+   "s": "BalletMet",
+   "v": "ohio",
+   "c": "music",
+   "g": "Ballet"
   },
   {
    "d": "2026-12-17",
@@ -1173,12 +1251,28 @@
   },
   {
    "d": "2026-12-18",
+   "a": "BalletMet: The Nutcracker",
+   "s": "BalletMet",
+   "v": "ohio",
+   "c": "music",
+   "g": "Ballet"
+  },
+  {
+   "d": "2026-12-18",
    "a": "Bike Routes",
    "s": "Good Sleepy",
    "v": "ar",
    "c": "music",
    "g": "Genre unconfirmed",
    "p": 1
+  },
+  {
+   "d": "2026-12-18",
+   "a": "Columbus Symphony: Handel's Messiah",
+   "s": "Elias Miller, conductor; Shiyu Zhou, Devony Smith, Daniel McGrew, Holden Turner; Columbus Symphony Chorus",
+   "v": "southern",
+   "c": "music",
+   "g": "Classical (choral)"
   },
   {
    "d": "2026-12-18",
@@ -1227,6 +1321,22 @@
   },
   {
    "d": "2026-12-19",
+   "a": "BalletMet: The Nutcracker",
+   "s": "BalletMet",
+   "v": "ohio",
+   "c": "music",
+   "g": "Ballet"
+  },
+  {
+   "d": "2026-12-19",
+   "a": "Columbus Symphony: Handel's Messiah",
+   "s": "Elias Miller, conductor; Shiyu Zhou, Devony Smith, Daniel McGrew, Holden Turner; Columbus Symphony Chorus",
+   "v": "southern",
+   "c": "music",
+   "g": "Classical (choral)"
+  },
+  {
+   "d": "2026-12-19",
    "a": "Eddie 9V",
    "s": "",
    "v": "skullys",
@@ -1260,6 +1370,62 @@
    "c": "music",
    "g": "Indie rock",
    "p": 1
+  },
+  {
+   "d": "2026-12-20",
+   "a": "BalletMet: The Nutcracker",
+   "s": "BalletMet",
+   "v": "ohio",
+   "c": "music",
+   "g": "Ballet"
+  },
+  {
+   "d": "2026-12-20",
+   "a": "Columbus Symphony: Handel's Messiah",
+   "s": "Elias Miller, conductor; Shiyu Zhou, Devony Smith, Daniel McGrew, Holden Turner; Columbus Symphony Chorus",
+   "v": "southern",
+   "c": "music",
+   "g": "Classical (choral)"
+  },
+  {
+   "d": "2026-12-22",
+   "a": "BalletMet: The Nutcracker",
+   "s": "BalletMet",
+   "v": "ohio",
+   "c": "music",
+   "g": "Ballet"
+  },
+  {
+   "d": "2026-12-23",
+   "a": "BalletMet: The Nutcracker",
+   "s": "BalletMet",
+   "v": "ohio",
+   "c": "music",
+   "g": "Ballet"
+  },
+  {
+   "d": "2026-12-24",
+   "a": "BalletMet: The Nutcracker",
+   "s": "BalletMet",
+   "v": "ohio",
+   "c": "music",
+   "g": "Ballet"
+  },
+  {
+   "d": "2026-12-26",
+   "a": "BalletMet: The Nutcracker",
+   "s": "BalletMet",
+   "v": "ohio",
+   "c": "music",
+   "g": "Ballet"
+  },
+  {
+   "d": "2026-12-27",
+   "a": "BalletMet: The Nutcracker",
+   "s": "BalletMet",
+   "v": "ohio",
+   "c": "music",
+   "g": "Ballet"
   },
   {
    "d": "2026-12-31",
@@ -1307,6 +1473,22 @@
    "g": "Play"
   },
   {
+   "d": "2027-01-08",
+   "a": "Columbus Symphony: ICON: The Voices That Changed Music",
+   "s": "Stuart Chafetz, conductor; Capathia Jenkins, Ryan Shaw",
+   "v": "davidson",
+   "c": "music",
+   "g": "Classical (pops)"
+  },
+  {
+   "d": "2027-01-09",
+   "a": "Columbus Symphony: ICON: The Voices That Changed Music",
+   "s": "Stuart Chafetz, conductor; Capathia Jenkins, Ryan Shaw",
+   "v": "davidson",
+   "c": "music",
+   "g": "Classical (pops)"
+  },
+  {
    "d": "2027-01-09",
    "a": "Full Cord",
    "s": "",
@@ -1344,12 +1526,36 @@
   },
   {
    "d": "2027-01-15",
+   "a": "Columbus Symphony: Winter Music Festival: Shostakovich & Prokofiev",
+   "s": "Rossen Milanov, conductor; Dmitry Shishkin, piano",
+   "v": "ohio",
+   "c": "music",
+   "g": "Classical"
+  },
+  {
+   "d": "2027-01-15",
    "a": "Umphrey's McGee",
    "s": "",
    "v": "kemba",
    "c": "music",
    "g": "Jam band",
    "p": 3
+  },
+  {
+   "d": "2027-01-16",
+   "a": "Columbus Symphony: Winter Music Festival: Shostakovich & Prokofiev",
+   "s": "Rossen Milanov, conductor; Dmitry Shishkin, piano",
+   "v": "ohio",
+   "c": "music",
+   "g": "Classical"
+  },
+  {
+   "d": "2027-01-16",
+   "a": "ProMusica: Mendelssohn, Rodrigo & Morricone",
+   "s": "ProMusica Chamber Orchestra; Anneleen Lenaerts, harp",
+   "v": "southern",
+   "c": "music",
+   "g": "Classical (chamber)"
   },
   {
    "d": "2027-01-16",
@@ -1379,12 +1585,28 @@
    "p": 2
   },
   {
+   "d": "2027-01-17",
+   "a": "ProMusica: Mendelssohn, Rodrigo & Morricone",
+   "s": "ProMusica Chamber Orchestra; Anneleen Lenaerts, harp",
+   "v": "southern",
+   "c": "music",
+   "g": "Classical (chamber)"
+  },
+  {
    "d": "2027-01-19",
    "a": "All Things Equal: The Life and Trials of Ruth Bader Ginsburg",
    "s": "National tour (CAPA)",
    "v": "southern",
    "c": "theater",
    "g": "Play"
+  },
+  {
+   "d": "2027-01-21",
+   "a": "Columbus Symphony: Strauss & Dvořák",
+   "s": "Elias Miller, conductor",
+   "v": "southern",
+   "c": "music",
+   "g": "Classical"
   },
   {
    "d": "2027-01-21",
@@ -1396,6 +1618,22 @@
    "g": "Musical"
   },
   {
+   "d": "2027-01-22",
+   "a": "Columbus Symphony: Vivaldi x Vivaldi",
+   "s": "Daniel Rowland, violin and conductor",
+   "v": "ohio",
+   "c": "music",
+   "g": "Classical"
+  },
+  {
+   "d": "2027-01-23",
+   "a": "Columbus Symphony: Vivaldi x Vivaldi",
+   "s": "Daniel Rowland, violin and conductor",
+   "v": "ohio",
+   "c": "music",
+   "g": "Classical"
+  },
+  {
    "d": "2027-01-23",
    "a": "JUMP (Van Halen tribute)",
    "s": "",
@@ -1405,12 +1643,30 @@
    "p": 1
   },
   {
+   "d": "2027-01-24",
+   "a": "Vs Self",
+   "s": "Stella",
+   "v": "ace",
+   "c": "music",
+   "g": "Screamo",
+   "p": 1
+  },
+  {
    "d": "2027-01-26",
    "a": "Sadurn",
    "s": "",
    "v": "rumba",
    "c": "music",
    "g": "Indie folk",
+   "p": 2
+  },
+  {
+   "d": "2027-01-27",
+   "a": "BabyTron",
+   "s": "",
+   "v": "skullys",
+   "c": "music",
+   "g": "Hip-hop",
    "p": 2
   },
   {
@@ -1484,6 +1740,15 @@
    "c": "music",
    "g": "Genre unconfirmed",
    "p": 1
+  },
+  {
+   "d": "2027-02-03",
+   "a": "Parker Millsap",
+   "s": "",
+   "v": "natalies",
+   "c": "music",
+   "g": "Americana",
+   "p": 2
   },
   {
    "d": "2027-02-03",
@@ -1596,6 +1861,14 @@
   },
   {
    "d": "2027-02-12",
+   "a": "Columbus Symphony: Barber's Adagio & Elgar's Enigma",
+   "s": "Miguel Harth-Bedoya, conductor; Jasmine Choi, flute",
+   "v": "ohio",
+   "c": "music",
+   "g": "Classical"
+  },
+  {
+   "d": "2027-02-12",
    "a": "John Hollier",
    "s": "",
    "v": "woodlands",
@@ -1611,6 +1884,14 @@
    "c": "music",
    "g": "Electronic (bass)",
    "p": 2
+  },
+  {
+   "d": "2027-02-13",
+   "a": "Columbus Symphony: Barber's Adagio & Elgar's Enigma",
+   "s": "Miguel Harth-Bedoya, conductor; Jasmine Choi, flute",
+   "v": "ohio",
+   "c": "music",
+   "g": "Classical"
   },
   {
    "d": "2027-02-13",
@@ -1659,6 +1940,15 @@
    "p": 1
   },
   {
+   "d": "2027-02-17",
+   "a": "Jon Bryant",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Folk",
+   "p": 2
+  },
+  {
    "d": "2027-02-18",
    "a": "Shoreline",
    "s": "Super Sometimes, Leisure Hour",
@@ -1666,6 +1956,14 @@
    "c": "music",
    "g": "Emo / punk",
    "p": 1
+  },
+  {
+   "d": "2027-02-19",
+   "a": "BalletMet: Swan Lake",
+   "s": "BalletMet",
+   "v": "ohio",
+   "c": "music",
+   "g": "Ballet"
   },
   {
    "d": "2027-02-19",
@@ -1678,12 +1976,28 @@
   },
   {
    "d": "2027-02-20",
+   "a": "BalletMet: Swan Lake",
+   "s": "BalletMet",
+   "v": "ohio",
+   "c": "music",
+   "g": "Ballet"
+  },
+  {
+   "d": "2027-02-20",
    "a": "Richard Finger",
    "s": "JIQUI, Path",
    "v": "skullys",
    "c": "music",
    "g": "Electronic (bass)",
    "p": 2
+  },
+  {
+   "d": "2027-02-21",
+   "a": "BalletMet: Swan Lake",
+   "s": "BalletMet",
+   "v": "ohio",
+   "c": "music",
+   "g": "Ballet"
   },
   {
    "d": "2027-02-21",
@@ -1729,6 +2043,15 @@
    "v": "rumba",
    "c": "music",
    "g": "Power pop",
+   "p": 2
+  },
+  {
+   "d": "2027-02-25",
+   "a": "Adrien Nunez",
+   "s": "",
+   "v": "ar",
+   "c": "music",
+   "g": "Pop",
    "p": 2
   },
   {
@@ -1832,6 +2155,15 @@
    "p": 2
   },
   {
+   "d": "2027-03-03",
+   "a": "asiris",
+   "s": "",
+   "v": "ar",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
    "d": "2027-03-04",
    "a": "ALLEYCVT",
    "s": "SIPPY, Lucky",
@@ -1896,6 +2228,15 @@
   },
   {
    "d": "2027-03-10",
+   "a": "Amira Elfeky",
+   "s": "",
+   "v": "ar",
+   "c": "music",
+   "g": "Alt rock",
+   "p": 2
+  },
+  {
+   "d": "2027-03-10",
    "a": "Earth to Eve",
    "s": "",
    "v": "rumba",
@@ -1941,6 +2282,14 @@
   },
   {
    "d": "2027-03-12",
+   "a": "Columbus Symphony: Haydn's Creation",
+   "s": "Rossen Milanov, conductor; Aubry Ballarò, Jonas Hacker, Joel Balzun; Columbus Symphony Chorus",
+   "v": "ohio",
+   "c": "music",
+   "g": "Classical (choral)"
+  },
+  {
+   "d": "2027-03-12",
    "a": "Kash'd Out",
    "s": "Cydeways, A-Mac",
    "v": "woodlands",
@@ -1965,6 +2314,14 @@
    "c": "music",
    "g": "Indie rock",
    "p": 2
+  },
+  {
+   "d": "2027-03-13",
+   "a": "Columbus Symphony: Haydn's Creation",
+   "s": "Rossen Milanov, conductor; Aubry Ballarò, Jonas Hacker, Joel Balzun; Columbus Symphony Chorus",
+   "v": "ohio",
+   "c": "music",
+   "g": "Classical (choral)"
   },
   {
    "d": "2027-03-13",
@@ -2013,6 +2370,15 @@
   },
   {
    "d": "2027-03-18",
+   "a": "Jhené Aiko",
+   "s": "Swae Lee, Karri",
+   "v": "nationwide",
+   "c": "music",
+   "g": "R&B",
+   "p": 5
+  },
+  {
+   "d": "2027-03-18",
    "a": "The Dollyrots",
    "s": "",
    "v": "rumba",
@@ -2022,12 +2388,28 @@
   },
   {
    "d": "2027-03-19",
+   "a": "Columbus Symphony: Mahler's Fifth",
+   "s": "Rossen Milanov, conductor",
+   "v": "ohio",
+   "c": "music",
+   "g": "Classical"
+  },
+  {
+   "d": "2027-03-19",
    "e": "2027-04-04",
    "a": "Stage Kiss",
    "s": "Curtain Players",
    "v": "curtain",
    "c": "theater",
    "g": "Play"
+  },
+  {
+   "d": "2027-03-20",
+   "a": "Columbus Symphony: Mahler's Fifth",
+   "s": "Rossen Milanov, conductor",
+   "v": "ohio",
+   "c": "music",
+   "g": "Classical"
   },
   {
    "d": "2027-03-20",
@@ -2085,6 +2467,15 @@
   },
   {
    "d": "2027-03-25",
+   "a": "Augustana",
+   "s": "",
+   "v": "woodlands",
+   "c": "music",
+   "g": "Pop rock",
+   "p": 2
+  },
+  {
+   "d": "2027-03-25",
    "a": "LSDREAM",
    "s": "Distinct Motive",
    "v": "kemba",
@@ -2100,6 +2491,15 @@
    "c": "music",
    "g": "Genre unconfirmed",
    "p": 1
+  },
+  {
+   "d": "2027-03-25",
+   "a": "Olive Klug",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Folk",
+   "p": 2
   },
   {
    "d": "2027-03-25",
@@ -2140,6 +2540,15 @@
   },
   {
    "d": "2027-03-30",
+   "a": "CHVRCHES",
+   "s": "",
+   "v": "kemba",
+   "c": "music",
+   "g": "Synth-pop",
+   "p": 3
+  },
+  {
+   "d": "2027-03-30",
    "a": "Tiffany Day",
    "s": "",
    "v": "newport",
@@ -2167,6 +2576,23 @@
   },
   {
    "d": "2027-04-02",
+   "e": "2027-04-10",
+   "a": "BalletMet: For the Love of Dance 2.0",
+   "s": "BalletMet",
+   "v": "davidson",
+   "c": "music",
+   "g": "Ballet"
+  },
+  {
+   "d": "2027-04-02",
+   "a": "Columbus Symphony: Shostakovich & Sibelius",
+   "s": "Rossen Milanov, conductor; Joshua Roman, cello",
+   "v": "ohio",
+   "c": "music",
+   "g": "Classical"
+  },
+  {
+   "d": "2027-04-02",
    "e": "2027-04-04",
    "a": "My Fair Lady",
    "s": "Butterfly Guild",
@@ -2191,6 +2617,14 @@
    "v": "catco1",
    "c": "theater",
    "g": "Play"
+  },
+  {
+   "d": "2027-04-03",
+   "a": "Columbus Symphony: Shostakovich & Sibelius",
+   "s": "Rossen Milanov, conductor; Joshua Roman, cello",
+   "v": "ohio",
+   "c": "music",
+   "g": "Classical"
   },
   {
    "d": "2027-04-05",
@@ -2230,12 +2664,38 @@
   },
   {
    "d": "2027-04-09",
+   "a": "Columbus Symphony: Postcards in Music",
+   "s": "Rossen Milanov, conductor; Gabriela Martinez, piano",
+   "v": "ohio",
+   "c": "music",
+   "g": "Classical"
+  },
+  {
+   "d": "2027-04-09",
    "a": "Fenne Lily",
    "s": "",
    "v": "ace",
    "c": "music",
    "g": "Indie folk",
    "p": 2
+  },
+  {
+   "d": "2027-04-09",
+   "a": "Lotus",
+   "s": "",
+   "v": "ar",
+   "c": "music",
+   "g": "Jam band (livetronica)",
+   "p": 3,
+   "big": 1
+  },
+  {
+   "d": "2027-04-09",
+   "a": "ProMusica: Naked Classics: Schumann's \"Rhenish\"",
+   "s": "ProMusica Chamber Orchestra; Paul Rissmann, host",
+   "v": "southern",
+   "c": "music",
+   "g": "Classical (chamber)"
   },
   {
    "d": "2027-04-09",
@@ -2248,12 +2708,28 @@
   },
   {
    "d": "2027-04-10",
+   "a": "Columbus Symphony: Postcards in Music",
+   "s": "Rossen Milanov, conductor; Gabriela Martinez, piano",
+   "v": "ohio",
+   "c": "music",
+   "g": "Classical"
+  },
+  {
+   "d": "2027-04-10",
    "a": "Hotel Mira",
    "s": "",
    "v": "rumba",
    "c": "music",
    "g": "Indie rock",
    "p": 2
+  },
+  {
+   "d": "2027-04-10",
+   "a": "ProMusica: Schumann & Chopin",
+   "s": "ProMusica Chamber Orchestra; Claire Huangci, piano",
+   "v": "southern",
+   "c": "music",
+   "g": "Classical (chamber)"
   },
   {
    "d": "2027-04-10",
@@ -2266,12 +2742,29 @@
   },
   {
    "d": "2027-04-11",
+   "a": "Carbon Leaf",
+   "s": "",
+   "v": "natalies",
+   "c": "music",
+   "g": "Celtic rock",
+   "p": 2
+  },
+  {
+   "d": "2027-04-11",
    "a": "Noga Erez",
    "s": "",
    "v": "newport",
    "c": "music",
    "g": "Electropop",
    "p": 2
+  },
+  {
+   "d": "2027-04-11",
+   "a": "ProMusica: Schumann & Chopin",
+   "s": "ProMusica Chamber Orchestra; Claire Huangci, piano",
+   "v": "southern",
+   "c": "music",
+   "g": "Classical (chamber)"
   },
   {
    "d": "2027-04-15",
@@ -2310,6 +2803,15 @@
    "g": "Opera"
   },
   {
+   "d": "2027-04-17",
+   "e": "2027-04-18",
+   "a": "BalletMet: My First Sleeping Beauty",
+   "s": "BalletMet",
+   "v": "davidson",
+   "c": "music",
+   "g": "Ballet"
+  },
+  {
    "d": "2027-04-19",
    "a": "We Three",
    "s": "",
@@ -2317,6 +2819,16 @@
    "c": "music",
    "g": "Pop rock",
    "p": 2
+  },
+  {
+   "d": "2027-04-20",
+   "a": "Touché Amoré",
+   "s": "",
+   "v": "ace",
+   "c": "music",
+   "g": "Post-hardcore",
+   "p": 3,
+   "big": 1
   },
   {
    "d": "2027-04-21",
@@ -2355,6 +2867,15 @@
    "p": 1
   },
   {
+   "d": "2027-04-24",
+   "a": "Rio Romeo",
+   "s": "",
+   "v": "ace",
+   "c": "music",
+   "g": "Indie pop",
+   "p": 2
+  },
+  {
    "d": "2027-04-26",
    "a": "The Dead South",
    "s": "Amigo the Devil",
@@ -2383,6 +2904,14 @@
   },
   {
    "d": "2027-04-30",
+   "a": "Columbus Symphony: Beethoven's Ode to Joy",
+   "s": "Rossen Milanov, conductor; Lydia Katarina, Mariya Kaganskaya, Victor Starsky, Cumhur Görgün; Columbus Symphony Chorus",
+   "v": "ohio",
+   "c": "music",
+   "g": "Classical (choral)"
+  },
+  {
+   "d": "2027-04-30",
    "a": "The Neighbourhood",
    "s": "",
    "v": "schott",
@@ -2398,6 +2927,14 @@
    "c": "music",
    "g": "Indie rock",
    "p": 3
+  },
+  {
+   "d": "2027-05-01",
+   "a": "Columbus Symphony: Beethoven's Ode to Joy",
+   "s": "Rossen Milanov, conductor; Lydia Katarina, Mariya Kaganskaya, Victor Starsky, Cumhur Görgün; Columbus Symphony Chorus",
+   "v": "ohio",
+   "c": "music",
+   "g": "Classical (choral)"
   },
   {
    "d": "2027-05-01",
@@ -2500,6 +3037,15 @@
   },
   {
    "d": "2027-05-07",
+   "a": "Nathaniel Rateliff",
+   "s": "Bebe Stockwell",
+   "v": "palace",
+   "c": "music",
+   "g": "Americana / soul",
+   "p": 4
+  },
+  {
+   "d": "2027-05-07",
    "e": "2027-05-26",
    "a": "The Crucible",
    "s": "Roundtown Players",
@@ -2523,6 +3069,22 @@
    "v": "palace",
    "c": "theater",
    "g": "Play"
+  },
+  {
+   "d": "2027-05-08",
+   "a": "ProMusica: Vadim, Vasks & Beethoven",
+   "s": "Vadim Gluzman, violin and leader",
+   "v": "southern",
+   "c": "music",
+   "g": "Classical (chamber)"
+  },
+  {
+   "d": "2027-05-09",
+   "a": "ProMusica: Vadim, Vasks & Beethoven",
+   "s": "Vadim Gluzman, violin and leader",
+   "v": "southern",
+   "c": "music",
+   "g": "Classical (chamber)"
   },
   {
    "d": "2027-05-10",
@@ -2658,6 +3220,16 @@
    "c": "music",
    "g": "Genre unconfirmed",
    "p": 1
+  },
+  {
+   "d": "2027-06-27",
+   "a": "Big Thief",
+   "s": "",
+   "v": "kemba",
+   "c": "music",
+   "g": "Indie folk",
+   "p": 4,
+   "big": 1
   },
   {
    "d": "2027-07-09",
