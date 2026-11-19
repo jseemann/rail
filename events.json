@@ -1,0 +1,2755 @@
+{
+ "updated": "2026-11-18",
+ "source": "JamBase venue calendars, PNC Broadway in Columbus, CAPA, Opera Columbus, Short North Stage, CATCO, Abbey Theater, Gallery Players, Columbus Theatre News community theater calendar, Denison University, BroadwayWorld regional listings",
+ "venues": {
+  "rumba": {
+   "name": "Rumba Cafe",
+   "area": "Clintonville",
+   "cap": 200,
+   "tier": "bar",
+   "url": "https://www.columbusrumbacafe.com/"
+  },
+  "ace": {
+   "name": "Ace of Cups",
+   "area": "Old North",
+   "cap": 300,
+   "tier": "bar",
+   "url": "https://aceofcupsbar.com/"
+  },
+  "woodlands": {
+   "name": "Woodlands Tavern",
+   "area": "Grandview",
+   "cap": 300,
+   "tier": "bar",
+   "url": "http://woodlandstavern.com/"
+  },
+  "ar": {
+   "name": "A&R Music Bar",
+   "area": "Arena District",
+   "cap": 400,
+   "tier": "bar",
+   "url": "https://promowestlive.com/our-venues/a-and-r-music-bar"
+  },
+  "donatos": {
+   "name": "Donato's Basement",
+   "area": "Columbus",
+   "cap": 150,
+   "tier": "bar",
+   "url": "https://www.jambase.com/venue/donatos-basement"
+  },
+  "forum": {
+   "name": "The Forum",
+   "area": "Columbus",
+   "cap": 800,
+   "tier": "club",
+   "url": "https://www.jambase.com/venue/the-forum-2"
+  },
+  "natalies": {
+   "name": "Natalie's Grandview",
+   "area": "Grandview",
+   "cap": 300,
+   "tier": "listening",
+   "url": "https://nataliesgrandview.com/"
+  },
+  "charlies": {
+   "name": "Charlie's Stage at Natalie's",
+   "area": "Grandview",
+   "cap": 80,
+   "tier": "listening",
+   "url": "https://nataliesgrandview.com/"
+  },
+  "kingclubs": {
+   "name": "The KING of CLUBS",
+   "area": "Northland",
+   "cap": 850,
+   "tier": "club",
+   "url": "https://www.tkoc.live/"
+  },
+  "bluestone": {
+   "name": "The Bluestone",
+   "area": "Downtown",
+   "cap": 1000,
+   "tier": "club",
+   "url": "https://liveatthebluestone.com/"
+  },
+  "skullys": {
+   "name": "Skully's Music Diner",
+   "area": "Short North",
+   "cap": 1100,
+   "tier": "club",
+   "url": "https://skullys.org/"
+  },
+  "kingarts": {
+   "name": "The King Arts Complex",
+   "area": "Near East",
+   "cap": 400,
+   "tier": "club",
+   "url": "https://www.jambase.com/venue/the-king-arts-complex"
+  },
+  "newport": {
+   "name": "Newport Music Hall",
+   "area": "Campus",
+   "cap": 1700,
+   "tier": "hall",
+   "url": "https://promowestlive.com/"
+  },
+  "kemba": {
+   "name": "KEMBA Live!",
+   "area": "Arena District",
+   "cap": 2200,
+   "tier": "hall",
+   "url": "https://promowestlive.com/columbus/kemba-live"
+  },
+  "wexner": {
+   "name": "Wexner Center",
+   "area": "Campus",
+   "cap": 250,
+   "tier": "theater",
+   "url": "https://wexarts.org/"
+  },
+  "heritage": {
+   "name": "Heritage Christian Church",
+   "area": "Westerville",
+   "cap": 1500,
+   "tier": "theater",
+   "url": "https://www.jambase.com/venue/heritage-christian-church"
+  },
+  "garden": {
+   "name": "Short North Stage (Garden Theater)",
+   "area": "Short North",
+   "cap": 400,
+   "tier": "stage",
+   "url": "https://www.shortnorthstage.org/"
+  },
+  "catco1": {
+   "name": "CATCO Studio One (Riffe Center)",
+   "area": "Downtown",
+   "cap": 230,
+   "tier": "stage",
+   "url": "https://www.catco.org/"
+  },
+  "catco2": {
+   "name": "CATCO Studio Two (Riffe Center)",
+   "area": "Downtown",
+   "cap": 180,
+   "tier": "stage",
+   "url": "https://www.catco.org/"
+  },
+  "abbey": {
+   "name": "Abbey Theater of Dublin",
+   "area": "Dublin",
+   "cap": 200,
+   "tier": "stage",
+   "url": "https://dublinohiousa.gov/abbey-theater/upcoming-shows/"
+  },
+  "jcc": {
+   "name": "Gallery Players at the JCC",
+   "area": "Bexley",
+   "cap": 250,
+   "tier": "stage",
+   "url": "https://columbusjcc.org/?p=654"
+  },
+  "palace": {
+   "name": "Palace Theatre",
+   "area": "Downtown",
+   "cap": 2827,
+   "tier": "theater",
+   "url": "https://www.capa.com/"
+  },
+  "ohio": {
+   "name": "Ohio Theatre",
+   "area": "Downtown",
+   "cap": 2800,
+   "tier": "theater",
+   "url": "https://columbus.broadway.com/"
+  },
+  "schott": {
+   "name": "Schottenstein Center",
+   "area": "Campus",
+   "cap": 18809,
+   "tier": "arena",
+   "url": "https://www.schottensteincenter.com/"
+  },
+  "nationwide": {
+   "name": "Nationwide Arena",
+   "area": "Arena District",
+   "cap": 20000,
+   "tier": "arena",
+   "url": "http://nationwidearena.com"
+  },
+  "wagnalls": {
+   "name": "Wagnalls Memorial Theatre",
+   "area": "Lithopolis",
+   "cap": 300,
+   "tier": "stage",
+   "url": "https://www.wagnallscommunitytheater.org/"
+  },
+  "hilliard": {
+   "name": "Hilliard Arts Center",
+   "area": "Hilliard",
+   "cap": 150,
+   "tier": "stage",
+   "url": "https://www.hilliardartscouncil.org/"
+  },
+  "ltob": {
+   "name": "Little Theatre Off Broadway",
+   "area": "Grove City",
+   "cap": 150,
+   "tier": "stage",
+   "url": "https://ltob.org/"
+  },
+  "brookpark": {
+   "name": "Brookpark Recreation Center (LTOB)",
+   "area": "Grove City",
+   "cap": 150,
+   "tier": "stage",
+   "url": "https://ltob.org/"
+  },
+  "shedd": {
+   "name": "Shedd Theatre (Columbus Performing Arts Center)",
+   "area": "Olde Towne East",
+   "cap": 250,
+   "tier": "stage",
+   "url": "https://www.cpacoh.org/"
+  },
+  "vanfleet": {
+   "name": "Van Fleet Theatre (Columbus Performing Arts Center)",
+   "area": "Olde Towne East",
+   "cap": 250,
+   "tier": "stage",
+   "url": "https://www.cpacoh.org/"
+  },
+  "cpac": {
+   "name": "Columbus Performing Arts Center",
+   "area": "Olde Towne East",
+   "cap": 250,
+   "tier": "stage",
+   "url": "https://www.cpacoh.org/"
+  },
+  "thurber": {
+   "name": "Thurber Theatre (OSU Drake Center)",
+   "area": "Campus",
+   "cap": 400,
+   "tier": "stage",
+   "url": "https://theatreandfilm.osu.edu/productions/2026-2027-theatre-season"
+  },
+  "osubox": {
+   "name": "OSU Drake Center Blackbox",
+   "area": "Campus",
+   "cap": 100,
+   "tier": "stage",
+   "url": "https://theatreandfilm.osu.edu/productions/2026-2027-theatre-season"
+  },
+  "otterbein": {
+   "name": "Otterbein University Theatre",
+   "area": "Westerville",
+   "cap": 400,
+   "tier": "stage",
+   "url": "https://www.otterbein.edu/theatre-performances/"
+  },
+  "dubpres": {
+   "name": "Dublin Presbyterian Church",
+   "area": "Dublin",
+   "cap": 300,
+   "tier": "stage",
+   "url": "https://dublinpresbyterian.org/"
+  },
+  "curtain": {
+   "name": "Curtain Players",
+   "area": "Galena",
+   "cap": 100,
+   "tier": "stage",
+   "url": "https://www.curtainplayers.org/"
+  },
+  "madlab": {
+   "name": "MadLab",
+   "area": "Downtown",
+   "cap": 70,
+   "tier": "stage",
+   "url": "https://www.madlab.net/"
+  },
+  "owu": {
+   "name": "Ohio Wesleyan University (Sunbury Performing Arts)",
+   "area": "Delaware",
+   "cap": 300,
+   "tier": "stage",
+   "url": "https://www.owu.edu/"
+  },
+  "mcconnell": {
+   "name": "McConnell Arts Center",
+   "area": "Worthington",
+   "cap": 220,
+   "tier": "stage",
+   "url": "https://www.mcconnellarts.org/"
+  },
+  "southern": {
+   "name": "Southern Theatre",
+   "area": "Downtown",
+   "cap": 925,
+   "tier": "theater",
+   "url": "https://www.capa.com/"
+  },
+  "davidson": {
+   "name": "Davidson Theatre (Riffe Center)",
+   "area": "Downtown",
+   "cap": 900,
+   "tier": "theater",
+   "url": "https://www.capa.com/"
+  },
+  "summit": {
+   "name": "The Summit Music Hall",
+   "area": "North Campus",
+   "cap": 250,
+   "tier": "bar",
+   "url": "https://www.jambase.com/venue/the-summit-music-hall"
+  },
+  "denison": {
+   "name": "Eisner Center (Denison University)",
+   "area": "Granville",
+   "cap": 250,
+   "tier": "stage",
+   "url": "https://denison.edu/series/theatre-productions"
+  },
+  "wagner": {
+   "name": "Wagner Theatre (Ohio University Lancaster)",
+   "area": "Lancaster",
+   "cap": 300,
+   "tier": "stage",
+   "url": "https://ohio.edu/lancaster/community/theatre-arts"
+  },
+  "arenafair": {
+   "name": "Arena Fair Theatre",
+   "area": "Delaware",
+   "cap": 200,
+   "tier": "stage",
+   "url": "https://www.arenafair.com/"
+  },
+  "matesich": {
+   "name": "Matesich Theater (St. Charles)",
+   "area": "Columbus (Sunbury Rd)",
+   "cap": 400,
+   "tier": "stage",
+   "url": "https://www.broadwayworld.com/columbus/regionalshows/MATESICH-THEATER"
+  },
+  "lcp": {
+   "name": "Licking County Players Theatre",
+   "area": "Newark",
+   "cap": 120,
+   "tier": "stage",
+   "url": "https://www.lcplayers.com/"
+  },
+  "roundtown": {
+   "name": "Roundtown Players",
+   "area": "Circleville",
+   "cap": 120,
+   "tier": "stage",
+   "url": "https://www.broadwayworld.com/columbus/regionalshows/ROUNDTOWN-PLAYERS"
+  },
+  "schiller": {
+   "name": "Schiller Park Amphitheatre (Actors' Theatre)",
+   "area": "German Village",
+   "cap": 500,
+   "tier": "stage",
+   "url": "https://theactorstheatre.org/"
+  },
+  "mershon": {
+   "name": "Mershon Auditorium (Wexner Center)",
+   "area": "OSU campus",
+   "cap": 2477,
+   "tier": "theater",
+   "url": "https://wexarts.org/"
+  }
+ },
+ "events": [
+  {
+   "d": "2026-11-06",
+   "e": "2026-11-22",
+   "a": "The Best Christmas Pageant Ever",
+   "s": "Little Theatre Off Broadway",
+   "v": "brookpark",
+   "c": "theater",
+   "g": "Play"
+  },
+  {
+   "d": "2026-11-07",
+   "a": "Eureka Day",
+   "s": "Contemporary Theatre of Ohio",
+   "v": "catco2",
+   "c": "theater",
+   "e": "2026-11-22",
+   "g": "Play"
+  },
+  {
+   "d": "2026-11-13",
+   "e": "2026-11-22",
+   "a": "La Cage aux Folles",
+   "s": "Imagine Productions",
+   "v": "vanfleet",
+   "c": "theater",
+   "g": "Musical"
+  },
+  {
+   "d": "2026-11-13",
+   "e": "2026-11-20",
+   "a": "The Importance of Being Earnest",
+   "s": "Ohio State Dept. of Theatre",
+   "v": "thurber",
+   "c": "theater",
+   "g": "Play"
+  },
+  {
+   "d": "2026-11-18",
+   "a": "ADULT.",
+   "s": "A Place to Bury Strangers",
+   "v": "ace",
+   "c": "music",
+   "g": "Electro-punk",
+   "p": 2
+  },
+  {
+   "d": "2026-11-18",
+   "a": "Steve Poltz",
+   "s": "",
+   "v": "natalies",
+   "c": "music",
+   "g": "Folk",
+   "p": 2
+  },
+  {
+   "d": "2026-11-18",
+   "a": "The Gringos",
+   "s": "",
+   "v": "ar",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2026-11-19",
+   "a": "Ax and the Hatchetmen",
+   "s": "",
+   "v": "skullys",
+   "c": "music",
+   "g": "Indie rock",
+   "p": 2
+  },
+  {
+   "d": "2026-11-19",
+   "a": "Cory Grinder and the Playboy Scouts",
+   "s": "",
+   "v": "charlies",
+   "c": "music",
+   "g": "Honky-tonk",
+   "p": 1
+  },
+  {
+   "d": "2026-11-19",
+   "a": "Dar Williams",
+   "s": "",
+   "v": "woodlands",
+   "c": "music",
+   "g": "Folk",
+   "p": 3,
+   "big": 1
+  },
+  {
+   "d": "2026-11-19",
+   "a": "Finding Nemo Jr.",
+   "s": "Abbey Theater youth production",
+   "v": "abbey",
+   "c": "theater",
+   "e": "2026-11-22",
+   "g": "Musical"
+  },
+  {
+   "d": "2026-11-19",
+   "a": "Ha Ha Tonka",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Indie folk",
+   "p": 2
+  },
+  {
+   "d": "2026-11-19",
+   "a": "Hairspray",
+   "s": "Short North Stage",
+   "v": "garden",
+   "c": "theater",
+   "e": "2026-12-27",
+   "g": "Musical"
+  },
+  {
+   "d": "2026-11-19",
+   "a": "Jkyl & Hyde",
+   "s": "",
+   "v": "forum",
+   "c": "music",
+   "g": "Electronic (bass)",
+   "p": 2
+  },
+  {
+   "d": "2026-11-19",
+   "e": "2026-11-22",
+   "a": "Rock of Ages",
+   "s": "Otterbein University Theatre",
+   "v": "otterbein",
+   "c": "theater",
+   "g": "Musical"
+  },
+  {
+   "d": "2026-11-19",
+   "a": "STS9",
+   "s": "",
+   "v": "newport",
+   "c": "music",
+   "g": "Electronic / jam",
+   "p": 3
+  },
+  {
+   "d": "2026-11-19",
+   "a": "Sir Woman",
+   "s": "SNACKTIME",
+   "v": "ar",
+   "c": "music",
+   "g": "Soul",
+   "p": 2
+  },
+  {
+   "d": "2026-11-19",
+   "a": "Yum Yum",
+   "s": "",
+   "v": "summit",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2026-11-20",
+   "a": "Aaron Lee Tasjan",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Americana / glam rock",
+   "p": 2
+  },
+  {
+   "d": "2026-11-20",
+   "a": "Columbus Symphony: Verdi's Requiem",
+   "s": "Rossen Milanov, conductor; Ann Toomey, Alice Chung, Moises Salazar, Richard Ollarsaba; Columbus Symphony Chorus",
+   "v": "ohio",
+   "c": "music",
+   "g": "Classical (choral)"
+  },
+  {
+   "d": "2026-11-20",
+   "a": "Daily Bread",
+   "s": "Vincent Antone",
+   "v": "kemba",
+   "c": "music",
+   "g": "Electronic (hip-hop beats)",
+   "p": 2
+  },
+  {
+   "d": "2026-11-20",
+   "a": "Hot Freaks",
+   "s": "Thesaurus Rex",
+   "v": "ace",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2026-11-20",
+   "a": "Los Tigres del Norte",
+   "s": "",
+   "v": "palace",
+   "c": "music",
+   "g": "Norteño",
+   "p": 5
+  },
+  {
+   "d": "2026-11-20",
+   "a": "Matt Hansen",
+   "s": "",
+   "v": "ar",
+   "c": "music",
+   "g": "Pop",
+   "p": 2
+  },
+  {
+   "d": "2026-11-20",
+   "a": "Meredith Marks",
+   "s": "",
+   "v": "bluestone",
+   "c": "music",
+   "g": "DJ set",
+   "p": 2
+  },
+  {
+   "d": "2026-11-20",
+   "e": "2026-11-22",
+   "a": "Ordinary Woman",
+   "s": "BalletMet, CAPA and ODD Continent (world premiere)",
+   "v": "davidson",
+   "c": "theater",
+   "g": "Musical"
+  },
+  {
+   "d": "2026-11-20",
+   "a": "Red Wanting Blue",
+   "s": "Cousin Simple",
+   "v": "newport",
+   "c": "music",
+   "g": "Rock",
+   "p": 2
+  },
+  {
+   "d": "2026-11-21",
+   "a": "Carriers",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Indie rock",
+   "p": 1
+  },
+  {
+   "d": "2026-11-21",
+   "a": "Columbus Symphony: Verdi's Requiem",
+   "s": "Rossen Milanov, conductor; Ann Toomey, Alice Chung, Moises Salazar, Richard Ollarsaba; Columbus Symphony Chorus",
+   "v": "ohio",
+   "c": "music",
+   "g": "Classical (choral)"
+  },
+  {
+   "d": "2026-11-21",
+   "a": "DJ Joshua Ruiz",
+   "s": "",
+   "v": "forum",
+   "c": "music",
+   "g": "DJ set",
+   "p": 1
+  },
+  {
+   "d": "2026-11-21",
+   "a": "GHOSTWOMAN",
+   "s": "",
+   "v": "woodlands",
+   "c": "music",
+   "g": "Psych rock",
+   "p": 2
+  },
+  {
+   "d": "2026-11-21",
+   "a": "Kompany",
+   "s": "HVDES",
+   "v": "skullys",
+   "c": "music",
+   "g": "Electronic (dubstep)",
+   "p": 2
+  },
+  {
+   "d": "2026-11-21",
+   "a": "The Last Waltz Tribute",
+   "s": "",
+   "v": "newport",
+   "c": "music",
+   "g": "Tribute: The Band",
+   "p": 1
+  },
+  {
+   "d": "2026-11-21",
+   "a": "The Surfrajettes",
+   "s": "",
+   "v": "natalies",
+   "c": "music",
+   "g": "Surf rock",
+   "p": 1
+  },
+  {
+   "d": "2026-11-21",
+   "a": "Wish You Were Here",
+   "s": "",
+   "v": "kemba",
+   "c": "music",
+   "g": "Tribute: Pink Floyd",
+   "p": 1
+  },
+  {
+   "d": "2026-11-22",
+   "a": "Chrissy Chlapecka",
+   "s": "",
+   "v": "woodlands",
+   "c": "music",
+   "g": "Pop",
+   "p": 2
+  },
+  {
+   "d": "2026-11-22",
+   "a": "Mustard Plug",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Ska punk",
+   "p": 2
+  },
+  {
+   "d": "2026-11-22",
+   "a": "Streetlight Manifesto",
+   "s": "Hot Rod Circuit",
+   "v": "kemba",
+   "c": "music",
+   "g": "Ska punk",
+   "p": 3
+  },
+  {
+   "d": "2026-11-23",
+   "a": "JER",
+   "s": "",
+   "v": "ace",
+   "c": "music",
+   "g": "Ska punk",
+   "p": 1
+  },
+  {
+   "d": "2026-11-23",
+   "a": "bleood",
+   "s": "",
+   "v": "ar",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2026-11-24",
+   "a": "Catie Turner",
+   "s": "Kiss Bang",
+   "v": "ace",
+   "c": "music",
+   "g": "Pop",
+   "p": 2
+  },
+  {
+   "d": "2026-11-24",
+   "a": "Left Lane Cruiser",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Blues rock",
+   "p": 1
+  },
+  {
+   "d": "2026-11-25",
+   "a": "Hoodoo Soul Band",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Funk / soul",
+   "p": 1
+  },
+  {
+   "d": "2026-11-25",
+   "a": "State Champs",
+   "s": "Cartel, Taylor Acorn",
+   "v": "newport",
+   "c": "music",
+   "g": "Pop punk",
+   "p": 3
+  },
+  {
+   "d": "2026-11-27",
+   "a": "82Major",
+   "s": "",
+   "v": "kingclubs",
+   "c": "music",
+   "g": "K-pop",
+   "p": 2
+  },
+  {
+   "d": "2026-11-27",
+   "e": "2026-11-29",
+   "a": "A Christmas Carol",
+   "s": "CAPA with Short North Stage",
+   "v": "ohio",
+   "c": "theater",
+   "g": "Play"
+  },
+  {
+   "d": "2026-11-27",
+   "a": "Spikedrivers",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Blues",
+   "p": 1
+  },
+  {
+   "d": "2026-11-27",
+   "a": "The Mainliners",
+   "s": "",
+   "v": "ar",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2026-11-27",
+   "a": "The Reverend Peyton's Big Damn Band",
+   "s": "",
+   "v": "natalies",
+   "c": "music",
+   "g": "Blues",
+   "p": 2
+  },
+  {
+   "d": "2026-12-01",
+   "a": "ILUKA",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Indie rock",
+   "p": 2
+  },
+  {
+   "d": "2026-12-02",
+   "a": "The Happy Fits",
+   "s": "",
+   "v": "newport",
+   "c": "music",
+   "g": "Indie rock",
+   "p": 3
+  },
+  {
+   "d": "2026-12-02",
+   "e": "2026-12-06",
+   "a": "The Sound of Music",
+   "s": "Ohio University Lancaster / Garret Players / Lancaster Playhouse",
+   "v": "wagner",
+   "c": "theater",
+   "g": "Musical"
+  },
+  {
+   "d": "2026-12-03",
+   "e": "2026-12-05",
+   "a": "A Christmas Carol",
+   "s": "Hilliard Arts Council",
+   "v": "hilliard",
+   "c": "theater",
+   "g": "Musical"
+  },
+  {
+   "d": "2026-12-03",
+   "a": "Lord Huron",
+   "s": "",
+   "v": "palace",
+   "c": "music",
+   "g": "Indie folk",
+   "p": 4
+  },
+  {
+   "d": "2026-12-03",
+   "a": "Micky Dolenz",
+   "s": "",
+   "v": "kemba",
+   "c": "music",
+   "g": "Pop rock (The Monkees)",
+   "p": 3
+  },
+  {
+   "d": "2026-12-03",
+   "a": "The Bouncing Souls",
+   "s": "The Suicide Machines, The Flatliners, The Jack Knives",
+   "v": "skullys",
+   "c": "music",
+   "g": "Punk",
+   "p": 3
+  },
+  {
+   "d": "2026-12-03",
+   "a": "The Warped Band",
+   "s": "",
+   "v": "ar",
+   "c": "music",
+   "g": "Tribute: Warped Tour pop punk",
+   "p": 1
+  },
+  {
+   "d": "2026-12-04",
+   "a": "Layton Giordani",
+   "s": "",
+   "v": "bluestone",
+   "c": "music",
+   "g": "Techno",
+   "p": 2
+  },
+  {
+   "d": "2026-12-04",
+   "e": "2026-12-06",
+   "a": "Little Women",
+   "s": "Arena Fair Theatre",
+   "v": "arenafair",
+   "c": "theater",
+   "g": "Musical"
+  },
+  {
+   "d": "2026-12-04",
+   "e": "2026-12-23",
+   "a": "Mr. Scrooge",
+   "s": "Columbus Children's Theatre",
+   "v": "catco1",
+   "c": "theater",
+   "g": "Musical"
+  },
+  {
+   "d": "2026-12-04",
+   "a": "Skilla Baby",
+   "s": "",
+   "v": "kemba",
+   "c": "music",
+   "g": "Hip-hop",
+   "p": 2
+  },
+  {
+   "d": "2026-12-04",
+   "e": "2026-12-05",
+   "a": "The Best Christmas Pageant Ever",
+   "s": "Dublin Presbyterian Church",
+   "v": "dubpres",
+   "c": "theater",
+   "g": "Play"
+  },
+  {
+   "d": "2026-12-04",
+   "a": "aurorawave",
+   "s": "ONI",
+   "v": "ace",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2026-12-05",
+   "a": "E5C4P3 (Journey tribute)",
+   "s": "",
+   "v": "kingclubs",
+   "c": "music",
+   "g": "Tribute: Journey",
+   "p": 1
+  },
+  {
+   "d": "2026-12-05",
+   "a": "The Kyle Sowashes",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Indie rock",
+   "p": 1
+  },
+  {
+   "d": "2026-12-05",
+   "a": "The Palmer Squares",
+   "s": "",
+   "v": "woodlands",
+   "c": "music",
+   "g": "Hip-hop",
+   "p": 1
+  },
+  {
+   "d": "2026-12-05",
+   "e": "2026-12-20",
+   "a": "Twelfth Night",
+   "s": "Curtain Players",
+   "v": "curtain",
+   "c": "theater",
+   "g": "Play"
+  },
+  {
+   "d": "2026-12-06",
+   "a": "Wild Pink",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Indie rock",
+   "p": 2
+  },
+  {
+   "d": "2026-12-08",
+   "e": "2026-12-13",
+   "a": "Dr. Seuss' How the Grinch Stole Christmas! The Musical",
+   "s": "Broadway in Columbus",
+   "v": "palace",
+   "c": "theater",
+   "g": "Musical"
+  },
+  {
+   "d": "2026-12-08",
+   "a": "Lady Radiator",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2026-12-09",
+   "a": "Easy Honey",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Indie rock",
+   "p": 1
+  },
+  {
+   "d": "2026-12-09",
+   "a": "VALÉ",
+   "s": "",
+   "v": "ace",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2026-12-10",
+   "e": "2026-12-13",
+   "a": "Between the Lines Jr.",
+   "s": "Emily Lefevre Talent Company (youth)",
+   "v": "madlab",
+   "c": "theater",
+   "g": "Musical"
+  },
+  {
+   "d": "2026-12-10",
+   "a": "Letdown.",
+   "s": "Unroyal, YOUTH YEARS, Ikarus",
+   "v": "woodlands",
+   "c": "music",
+   "g": "Pop punk",
+   "p": 1
+  },
+  {
+   "d": "2026-12-10",
+   "e": "2026-12-14",
+   "a": "Newsies Jr.",
+   "s": "Sunbury Performing Arts (youth)",
+   "v": "owu",
+   "c": "theater",
+   "g": "Musical"
+  },
+  {
+   "d": "2026-12-10",
+   "a": "Rickshaw Billie's Burger Patrol",
+   "s": "",
+   "v": "ace",
+   "c": "music",
+   "g": "Garage punk",
+   "p": 1
+  },
+  {
+   "d": "2026-12-11",
+   "a": "A Christmas Carol",
+   "s": "Contemporary Theatre of Ohio",
+   "v": "catco2",
+   "c": "theater",
+   "e": "2026-12-20",
+   "g": "Play"
+  },
+  {
+   "d": "2026-12-11",
+   "a": "Bird and Byron",
+   "s": "",
+   "v": "ar",
+   "c": "music",
+   "g": "Americana",
+   "p": 1
+  },
+  {
+   "d": "2026-12-11",
+   "a": "Cyril Neville",
+   "s": "",
+   "v": "woodlands",
+   "c": "music",
+   "g": "Funk / New Orleans",
+   "p": 3,
+   "big": 1
+  },
+  {
+   "d": "2026-12-11",
+   "a": "Dax",
+   "s": "",
+   "v": "kingclubs",
+   "c": "music",
+   "g": "Hip-hop",
+   "p": 2
+  },
+  {
+   "d": "2026-12-11",
+   "e": "2026-12-12",
+   "a": "Elf Jr.",
+   "s": "New Vision Performing Arts (youth)",
+   "v": "cpac",
+   "c": "theater",
+   "g": "Musical"
+  },
+  {
+   "d": "2026-12-11",
+   "e": "2026-12-13",
+   "a": "The Best Christmas Pageant Ever",
+   "s": "Worthington Community Theatre",
+   "v": "mcconnell",
+   "c": "theater",
+   "g": "Play"
+  },
+  {
+   "d": "2026-12-12",
+   "a": "Black Stone Cherry",
+   "s": "",
+   "v": "kingclubs",
+   "c": "music",
+   "g": "Hard rock",
+   "p": 3
+  },
+  {
+   "d": "2026-12-12",
+   "a": "Mellodose",
+   "s": "",
+   "v": "ace",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2026-12-12",
+   "a": "SIDEPIECE",
+   "s": "",
+   "v": "bluestone",
+   "c": "music",
+   "g": "House",
+   "p": 3
+  },
+  {
+   "d": "2026-12-14",
+   "a": "Dave Koz",
+   "s": "",
+   "v": "palace",
+   "c": "music",
+   "g": "Smooth jazz",
+   "p": 3
+  },
+  {
+   "d": "2026-12-15",
+   "a": "Ghost Shirt",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2026-12-17",
+   "a": "Florry",
+   "s": "Golomb",
+   "v": "ace",
+   "c": "music",
+   "g": "Indie folk",
+   "p": 2
+  },
+  {
+   "d": "2026-12-17",
+   "a": "Oliver Hazard",
+   "s": "",
+   "v": "skullys",
+   "c": "music",
+   "g": "Indie folk",
+   "p": 2
+  },
+  {
+   "d": "2026-12-17",
+   "a": "Shakey Graves",
+   "s": "Jobi Riccio",
+   "v": "newport",
+   "c": "music",
+   "g": "Americana",
+   "p": 3
+  },
+  {
+   "d": "2026-12-18",
+   "a": "Bike Routes",
+   "s": "Good Sleepy",
+   "v": "ar",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2026-12-18",
+   "a": "King Buffalo",
+   "s": "",
+   "v": "skullys",
+   "c": "music",
+   "g": "Psych rock",
+   "p": 2
+  },
+  {
+   "d": "2026-12-18",
+   "a": "The Casualties",
+   "s": "",
+   "v": "ace",
+   "c": "music",
+   "g": "Punk",
+   "p": 2
+  },
+  {
+   "d": "2026-12-18",
+   "a": "The Floorwalkers",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Indie rock",
+   "p": 1
+  },
+  {
+   "d": "2026-12-18",
+   "e": "2026-12-27",
+   "a": "Winter Wonderettes",
+   "s": "Little Theatre Off Broadway",
+   "v": "ltob",
+   "c": "theater",
+   "g": "Musical"
+  },
+  {
+   "d": "2026-12-19",
+   "a": "Axe",
+   "s": "",
+   "v": "ar",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2026-12-19",
+   "a": "Eddie 9V",
+   "s": "",
+   "v": "skullys",
+   "c": "music",
+   "g": "Blues / soul",
+   "p": 2
+  },
+  {
+   "d": "2026-12-19",
+   "a": "Grey Galloway",
+   "s": "Patrick Johnson",
+   "v": "kingclubs",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2026-12-19",
+   "a": "Insane Clown Posse",
+   "s": "",
+   "v": "newport",
+   "c": "music",
+   "g": "Hip-hop (horrorcore)",
+   "p": 3
+  },
+  {
+   "d": "2026-12-19",
+   "a": "The Floorwalkers",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Indie rock",
+   "p": 1
+  },
+  {
+   "d": "2026-12-31",
+   "a": "TWINSICK",
+   "s": "",
+   "v": "bluestone",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2026-12-31",
+   "a": "Thunderstruck (AC/DC tribute)",
+   "s": "Penntera",
+   "v": "kingclubs",
+   "c": "music",
+   "g": "Tribute: AC/DC",
+   "p": 1
+  },
+  {
+   "d": "2026-12-31",
+   "a": "ekoostik hookah",
+   "s": "",
+   "v": "woodlands",
+   "c": "music",
+   "g": "Jam band",
+   "p": 2
+  },
+  {
+   "d": "2027-01-05",
+   "e": "2027-01-10",
+   "a": "Operation Mincemeat",
+   "s": "Broadway in Columbus",
+   "v": "ohio",
+   "c": "theater",
+   "g": "Musical"
+  },
+  {
+   "d": "2027-01-07",
+   "e": "2027-01-17",
+   "a": "3 After Midnight",
+   "s": "MadLab",
+   "v": "madlab",
+   "c": "theater",
+   "g": "Play"
+  },
+  {
+   "d": "2027-01-09",
+   "a": "Full Cord",
+   "s": "",
+   "v": "charlies",
+   "c": "music",
+   "g": "Bluegrass",
+   "p": 1
+  },
+  {
+   "d": "2027-01-10",
+   "a": "Lorraine",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2027-01-10",
+   "a": "Stella Lefty",
+   "s": "",
+   "v": "kemba",
+   "c": "music",
+   "g": "Pop rock",
+   "p": 1
+  },
+  {
+   "d": "2027-01-15",
+   "e": "2027-01-31",
+   "a": "A Comedy of Tenors",
+   "s": "Little Theatre Off Broadway",
+   "v": "ltob",
+   "c": "theater",
+   "g": "Play"
+  },
+  {
+   "d": "2027-01-15",
+   "a": "Umphrey's McGee",
+   "s": "",
+   "v": "kemba",
+   "c": "music",
+   "g": "Jam band",
+   "p": 3
+  },
+  {
+   "d": "2027-01-16",
+   "a": "Space Wizard",
+   "s": "Mport",
+   "v": "skullys",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2027-01-16",
+   "a": "The Ultimate Doors (Doors tribute)",
+   "s": "",
+   "v": "bluestone",
+   "c": "music",
+   "g": "Tribute: The Doors",
+   "p": 1
+  },
+  {
+   "d": "2027-01-17",
+   "a": "EVNNE",
+   "s": "",
+   "v": "kingclubs",
+   "c": "music",
+   "g": "K-pop",
+   "p": 2
+  },
+  {
+   "d": "2027-01-19",
+   "a": "All Things Equal: The Life and Trials of Ruth Bader Ginsburg",
+   "s": "National tour (CAPA)",
+   "v": "southern",
+   "c": "theater",
+   "g": "Play"
+  },
+  {
+   "d": "2027-01-21",
+   "a": "Dear Evan Hansen",
+   "s": "Short North Stage",
+   "v": "garden",
+   "c": "theater",
+   "e": "2027-02-14",
+   "g": "Musical"
+  },
+  {
+   "d": "2027-01-23",
+   "a": "JUMP (Van Halen tribute)",
+   "s": "",
+   "v": "kingclubs",
+   "c": "music",
+   "g": "Tribute: Van Halen",
+   "p": 1
+  },
+  {
+   "d": "2027-01-26",
+   "a": "Sadurn",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Indie folk",
+   "p": 2
+  },
+  {
+   "d": "2027-01-28",
+   "a": "Strangelove - Depeche Mode Experience",
+   "s": "",
+   "v": "skullys",
+   "c": "music",
+   "g": "Tribute: Depeche Mode",
+   "p": 1
+  },
+  {
+   "d": "2027-01-29",
+   "e": "2027-02-14",
+   "a": "Perfect Wedding",
+   "s": "Curtain Players",
+   "v": "curtain",
+   "c": "theater",
+   "g": "Play"
+  },
+  {
+   "d": "2027-01-30",
+   "e": "2027-02-07",
+   "a": "Disney's Beauty and the Beast",
+   "s": "Broadway in Columbus",
+   "v": "ohio",
+   "c": "theater",
+   "g": "Musical"
+  },
+  {
+   "d": "2027-01-30",
+   "a": "LowDown Brass Band",
+   "s": "",
+   "v": "natalies",
+   "c": "music",
+   "g": "Brass band / funk",
+   "p": 1
+  },
+  {
+   "d": "2027-01-30",
+   "a": "Rayland Baxter",
+   "s": "",
+   "v": "woodlands",
+   "c": "music",
+   "g": "Indie / Americana",
+   "p": 2
+  },
+  {
+   "d": "2027-01-30",
+   "a": "Smells Like Nirvana",
+   "s": "Dead Original",
+   "v": "kingclubs",
+   "c": "music",
+   "g": "Tribute: Nirvana",
+   "p": 1
+  },
+  {
+   "d": "2027-01-31",
+   "a": "TopHouse",
+   "s": "",
+   "v": "bluestone",
+   "c": "music",
+   "g": "Folk",
+   "p": 2
+  },
+  {
+   "d": "2027-02-02",
+   "a": "The Back Alley",
+   "s": "",
+   "v": "ar",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2027-02-03",
+   "a": "Yonder Mountain String Band",
+   "s": "",
+   "v": "woodlands",
+   "c": "music",
+   "g": "Bluegrass",
+   "p": 3,
+   "big": 1
+  },
+  {
+   "d": "2027-02-04",
+   "e": "2027-02-14",
+   "a": "Next to Normal",
+   "s": "Emily Lefevre Talent Company",
+   "v": "madlab",
+   "c": "theater",
+   "g": "Musical"
+  },
+  {
+   "d": "2027-02-04",
+   "e": "2027-02-20",
+   "a": "Winterlong",
+   "s": "Available Light Theatre",
+   "v": "catco2",
+   "c": "theater",
+   "g": "Play"
+  },
+  {
+   "d": "2027-02-05",
+   "a": "Howl Owl Howl",
+   "s": "",
+   "v": "newport",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2027-02-05",
+   "a": "Lydia Loveless",
+   "s": "",
+   "v": "natalies",
+   "c": "music",
+   "g": "Alt-country",
+   "p": 2
+  },
+  {
+   "d": "2027-02-05",
+   "a": "Wide Awake",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2027-02-05",
+   "a": "Zingara",
+   "s": "Gardella, Wiley, Joris Laine",
+   "v": "bluestone",
+   "c": "music",
+   "g": "Electronic (bass)",
+   "p": 1
+  },
+  {
+   "d": "2027-02-06",
+   "a": "Boogie T",
+   "s": "",
+   "v": "newport",
+   "c": "music",
+   "g": "Electronic (bass)",
+   "p": 2
+  },
+  {
+   "d": "2027-02-06",
+   "a": "Jake Minch",
+   "s": "Alix Page",
+   "v": "ar",
+   "c": "music",
+   "g": "Singer-songwriter",
+   "p": 2
+  },
+  {
+   "d": "2027-02-09",
+   "a": "Hans Williams",
+   "s": "",
+   "v": "ar",
+   "c": "music",
+   "g": "Folk",
+   "p": 2
+  },
+  {
+   "d": "2027-02-11",
+   "e": "2027-02-20",
+   "a": "Romeo & Juliet",
+   "s": "Otterbein University Theatre",
+   "v": "otterbein",
+   "c": "theater",
+   "g": "Play"
+  },
+  {
+   "d": "2027-02-11",
+   "a": "That 1 Guy",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Experimental",
+   "p": 2
+  },
+  {
+   "d": "2027-02-12",
+   "a": "John Hollier",
+   "s": "",
+   "v": "woodlands",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2027-02-12",
+   "a": "Mersiv",
+   "s": "YDG, Seth David",
+   "v": "kemba",
+   "c": "music",
+   "g": "Electronic (bass)",
+   "p": 2
+  },
+  {
+   "d": "2027-02-13",
+   "a": "Nickelback",
+   "s": "Don Broco",
+   "v": "schott",
+   "c": "music",
+   "g": "Hard rock",
+   "p": 5
+  },
+  {
+   "d": "2027-02-13",
+   "a": "TroyBoi",
+   "s": "",
+   "v": "newport",
+   "c": "music",
+   "g": "Electronic (trap)",
+   "p": 3
+  },
+  {
+   "d": "2027-02-14",
+   "a": "Cloud Nothings",
+   "s": "",
+   "v": "ace",
+   "c": "music",
+   "g": "Indie rock",
+   "p": 3,
+   "big": 1
+  },
+  {
+   "d": "2027-02-16",
+   "a": "Bo Staloch",
+   "s": "",
+   "v": "ar",
+   "c": "music",
+   "g": "Folk rock",
+   "p": 2
+  },
+  {
+   "d": "2027-02-17",
+   "a": "Dogpark",
+   "s": "",
+   "v": "ar",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2027-02-18",
+   "a": "Shoreline",
+   "s": "Super Sometimes, Leisure Hour",
+   "v": "ace",
+   "c": "music",
+   "g": "Emo / punk",
+   "p": 1
+  },
+  {
+   "d": "2027-02-19",
+   "e": "2027-02-28",
+   "a": "The Guy Who Didn't Like Musicals",
+   "s": "Imagine Productions",
+   "v": "madlab",
+   "c": "theater",
+   "g": "Musical"
+  },
+  {
+   "d": "2027-02-20",
+   "a": "Richard Finger",
+   "s": "JIQUI, Path",
+   "v": "skullys",
+   "c": "music",
+   "g": "Electronic (bass)",
+   "p": 2
+  },
+  {
+   "d": "2027-02-21",
+   "a": "Chelsea Cutler",
+   "s": "googly eyes",
+   "v": "newport",
+   "c": "music",
+   "g": "Pop",
+   "p": 3
+  },
+  {
+   "d": "2027-02-23",
+   "a": "The Great Gatsby",
+   "s": "Broadway in Columbus",
+   "v": "ohio",
+   "c": "theater",
+   "e": "2027-03-03",
+   "g": "Musical"
+  },
+  {
+   "d": "2027-02-23",
+   "a": "Youth Fountain",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Pop punk",
+   "p": 2
+  },
+  {
+   "d": "2027-02-24",
+   "a": "Alan Walker",
+   "s": "",
+   "v": "kemba",
+   "c": "music",
+   "g": "EDM",
+   "p": 4,
+   "big": 1
+  },
+  {
+   "d": "2027-02-24",
+   "a": "Mike Viola",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Power pop",
+   "p": 2
+  },
+  {
+   "d": "2027-02-25",
+   "e": "2027-02-28",
+   "a": "Hadestown: Teen Edition",
+   "s": "St. Charles Preparatory Academy",
+   "v": "matesich",
+   "c": "theater",
+   "g": "Musical"
+  },
+  {
+   "d": "2027-02-25",
+   "a": "LFO",
+   "s": "O-Town",
+   "v": "rumba",
+   "c": "music",
+   "g": "Pop (boy band)",
+   "p": 3,
+   "big": 1
+  },
+  {
+   "d": "2027-02-25",
+   "a": "Liquid Stranger",
+   "s": "Sully, Chozen",
+   "v": "newport",
+   "c": "music",
+   "g": "Electronic (bass)",
+   "p": 3
+  },
+  {
+   "d": "2027-02-26",
+   "a": "Aubory Bugg",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Singer-songwriter",
+   "p": 1
+  },
+  {
+   "d": "2027-02-26",
+   "a": "BERTHA: Grateful Drag",
+   "s": "",
+   "v": "skullys",
+   "c": "music",
+   "g": "Tribute: Grateful Dead",
+   "p": 1
+  },
+  {
+   "d": "2027-02-26",
+   "e": "2027-02-28",
+   "a": "La Fanciulla del West",
+   "s": "Opera Columbus",
+   "v": "southern",
+   "c": "theater",
+   "g": "Opera"
+  },
+  {
+   "d": "2027-02-26",
+   "e": "2027-02-28",
+   "a": "The Lightning Thief",
+   "s": "Columbus Children's Theatre",
+   "v": "davidson",
+   "c": "theater",
+   "g": "Musical"
+  },
+  {
+   "d": "2027-02-27",
+   "e": "2027-03-14",
+   "a": "Bye Bye Birdie",
+   "s": "Gallery Players",
+   "v": "jcc",
+   "c": "theater",
+   "g": "Musical"
+  },
+  {
+   "d": "2027-02-27",
+   "a": "John Proctor Is the Villain",
+   "s": "Contemporary Theatre of Ohio",
+   "v": "catco1",
+   "c": "theater",
+   "e": "2027-03-14",
+   "g": "Play"
+  },
+  {
+   "d": "2027-02-27",
+   "a": "Tate Butts",
+   "s": "",
+   "v": "ar",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2027-03-03",
+   "a": "Babyfxce E",
+   "s": "",
+   "v": "kemba",
+   "c": "music",
+   "g": "Hip-hop",
+   "p": 2
+  },
+  {
+   "d": "2027-03-04",
+   "a": "ALLEYCVT",
+   "s": "SIPPY, Lucky",
+   "v": "kemba",
+   "c": "music",
+   "g": "Electronic (bass)",
+   "p": 2
+  },
+  {
+   "d": "2027-03-04",
+   "a": "Kaitlin Butts",
+   "s": "",
+   "v": "ar",
+   "c": "music",
+   "g": "Alt-country",
+   "p": 2
+  },
+  {
+   "d": "2027-03-04",
+   "e": "2027-03-11",
+   "a": "Romeo and Juliet",
+   "s": "Ohio State Dept. of Theatre",
+   "v": "thurber",
+   "c": "theater",
+   "g": "Play"
+  },
+  {
+   "d": "2027-03-04",
+   "e": "2027-03-07",
+   "a": "The Bacchae",
+   "s": "Denison University Theatre",
+   "v": "denison",
+   "c": "theater",
+   "g": "Play"
+  },
+  {
+   "d": "2027-03-05",
+   "e": "2027-03-14",
+   "a": "High School Musical Jr.",
+   "s": "Hilliard Arts Council",
+   "v": "hilliard",
+   "c": "theater",
+   "g": "Musical"
+  },
+  {
+   "d": "2027-03-05",
+   "a": "Sammy Rae & The Friends",
+   "s": "",
+   "v": "kemba",
+   "c": "music",
+   "g": "Soul / pop",
+   "p": 3
+  },
+  {
+   "d": "2027-03-06",
+   "a": "Way Dynamic",
+   "s": "",
+   "v": "ace",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2027-03-10",
+   "a": "Earth to Eve",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Indie rock",
+   "p": 1
+  },
+  {
+   "d": "2027-03-10",
+   "a": "Games We Play",
+   "s": "Bears in Trees",
+   "v": "kingclubs",
+   "c": "music",
+   "g": "Pop punk",
+   "p": 2
+  },
+  {
+   "d": "2027-03-10",
+   "a": "MICO",
+   "s": "",
+   "v": "newport",
+   "c": "music",
+   "g": "Pop punk",
+   "p": 2
+  },
+  {
+   "d": "2027-03-11",
+   "a": "The Producers",
+   "s": "Short North Stage",
+   "v": "garden",
+   "c": "theater",
+   "e": "2027-04-11",
+   "g": "Musical"
+  },
+  {
+   "d": "2027-03-11",
+   "a": "Valencia Grace",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Indie pop",
+   "p": 1
+  },
+  {
+   "d": "2027-03-12",
+   "a": "Kash'd Out",
+   "s": "Cydeways, A-Mac",
+   "v": "woodlands",
+   "c": "music",
+   "g": "Reggae rock",
+   "p": 2
+  },
+  {
+   "d": "2027-03-12",
+   "a": "Level Up",
+   "s": "Costa",
+   "v": "newport",
+   "c": "music",
+   "g": "Electronic (dubstep)",
+   "p": 2
+  },
+  {
+   "d": "2027-03-12",
+   "a": "THAO",
+   "s": "",
+   "v": "skullys",
+   "c": "music",
+   "g": "Indie rock",
+   "p": 2
+  },
+  {
+   "d": "2027-03-13",
+   "a": "comehelpglo",
+   "s": "",
+   "v": "kingclubs",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2027-03-14",
+   "a": "Brendan James",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Singer-songwriter",
+   "p": 2
+  },
+  {
+   "d": "2027-03-14",
+   "a": "Cory Branan",
+   "s": "",
+   "v": "natalies",
+   "c": "music",
+   "g": "Alt-country",
+   "p": 2
+  },
+  {
+   "d": "2027-03-16",
+   "a": "DeathbyRomy",
+   "s": "",
+   "v": "skullys",
+   "c": "music",
+   "g": "Dark pop",
+   "p": 2
+  },
+  {
+   "d": "2027-03-18",
+   "a": "Brooke Alexx",
+   "s": "",
+   "v": "woodlands",
+   "c": "music",
+   "g": "Pop",
+   "p": 1
+  },
+  {
+   "d": "2027-03-18",
+   "a": "The Dollyrots",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Pop punk",
+   "p": 2
+  },
+  {
+   "d": "2027-03-19",
+   "e": "2027-04-04",
+   "a": "Stage Kiss",
+   "s": "Curtain Players",
+   "v": "curtain",
+   "c": "theater",
+   "g": "Play"
+  },
+  {
+   "d": "2027-03-20",
+   "a": "Michelle Branch",
+   "s": "",
+   "v": "kemba",
+   "c": "music",
+   "g": "Pop rock",
+   "p": 3
+  },
+  {
+   "d": "2027-03-20",
+   "a": "Niall Horan",
+   "s": "",
+   "v": "nationwide",
+   "c": "music",
+   "g": "Pop",
+   "p": 5
+  },
+  {
+   "d": "2027-03-20",
+   "a": "Vandenberg",
+   "s": "Vinnie Moore, Marco Mendoza",
+   "v": "kingclubs",
+   "c": "music",
+   "g": "Hard rock",
+   "p": 2
+  },
+  {
+   "d": "2027-03-21",
+   "a": "Jack & Jack",
+   "s": "",
+   "v": "skullys",
+   "c": "music",
+   "g": "Pop",
+   "p": 2
+  },
+  {
+   "d": "2027-03-23",
+   "a": "Public Image Ltd",
+   "s": "Plague Vendor",
+   "v": "newport",
+   "c": "music",
+   "g": "Post-punk",
+   "p": 3
+  },
+  {
+   "d": "2027-03-24",
+   "a": "Radio Free Alice",
+   "s": "",
+   "v": "ar",
+   "c": "music",
+   "g": "Indie rock",
+   "p": 2
+  },
+  {
+   "d": "2027-03-25",
+   "a": "LSDREAM",
+   "s": "Distinct Motive",
+   "v": "kemba",
+   "c": "music",
+   "g": "Electronic (bass)",
+   "p": 2
+  },
+  {
+   "d": "2027-03-25",
+   "a": "Ninth Key",
+   "s": "",
+   "v": "ar",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2027-03-25",
+   "a": "almost a.m.",
+   "s": "moony",
+   "v": "ace",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2027-03-27",
+   "a": "MC4D",
+   "s": "",
+   "v": "ar",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2027-03-27",
+   "a": "The Lemonheads",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Alt rock",
+   "p": 3,
+   "big": 1
+  },
+  {
+   "d": "2027-03-29",
+   "a": "Gvllow",
+   "s": "Dark Thoughts, Haywire",
+   "v": "kingclubs",
+   "c": "music",
+   "g": "Darkwave / post-punk",
+   "p": 2
+  },
+  {
+   "d": "2027-03-30",
+   "a": "Tiffany Day",
+   "s": "",
+   "v": "newport",
+   "c": "music",
+   "g": "Pop",
+   "p": 2
+  },
+  {
+   "d": "2027-03-31",
+   "a": "Alex Sampson",
+   "s": "",
+   "v": "ar",
+   "c": "music",
+   "g": "Pop",
+   "p": 2
+  },
+  {
+   "d": "2027-04-02",
+   "e": "2027-04-11",
+   "a": "'Art'",
+   "s": "Abbey Theater of Dublin",
+   "v": "abbey",
+   "c": "theater",
+   "g": "Play"
+  },
+  {
+   "d": "2027-04-02",
+   "e": "2027-04-04",
+   "a": "My Fair Lady",
+   "s": "Butterfly Guild",
+   "v": "southern",
+   "c": "theater",
+   "g": "Musical"
+  },
+  {
+   "d": "2027-04-02",
+   "a": "TWRP",
+   "s": "Jazz Emu",
+   "v": "bluestone",
+   "c": "music",
+   "g": "Funk / synth-pop",
+   "p": 2
+  },
+  {
+   "d": "2027-04-02",
+   "e": "2027-04-24",
+   "a": "The You Kind of You",
+   "s": "Columbus Children's Theatre",
+   "v": "catco1",
+   "c": "theater",
+   "g": "Play"
+  },
+  {
+   "d": "2027-04-05",
+   "a": "Alex Cameron",
+   "s": "",
+   "v": "ace",
+   "c": "music",
+   "g": "Synth-pop",
+   "p": 2
+  },
+  {
+   "d": "2027-04-06",
+   "a": "brakence",
+   "s": "",
+   "v": "kemba",
+   "c": "music",
+   "g": "Alt-pop",
+   "p": 2
+  },
+  {
+   "d": "2027-04-08",
+   "a": "Dylan Gossett",
+   "s": "Leon Majcen",
+   "v": "kemba",
+   "c": "music",
+   "g": "Americana",
+   "p": 3
+  },
+  {
+   "d": "2027-04-08",
+   "e": "2027-04-17",
+   "a": "The Bedridden Prince",
+   "s": "Ohio State Dept. of Theatre",
+   "v": "osubox",
+   "c": "theater",
+   "g": "Play"
+  },
+  {
+   "d": "2027-04-09",
+   "a": "Fenne Lily",
+   "s": "",
+   "v": "ace",
+   "c": "music",
+   "g": "Indie folk",
+   "p": 2
+  },
+  {
+   "d": "2027-04-09",
+   "e": "2027-04-17",
+   "a": "Seussical",
+   "s": "Denison University Theatre",
+   "v": "denison",
+   "c": "theater",
+   "g": "Musical"
+  },
+  {
+   "d": "2027-04-10",
+   "a": "Hotel Mira",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Indie rock",
+   "p": 2
+  },
+  {
+   "d": "2027-04-10",
+   "a": "The White Buffalo",
+   "s": "",
+   "v": "ar",
+   "c": "music",
+   "g": "Americana",
+   "p": 3
+  },
+  {
+   "d": "2027-04-11",
+   "a": "Noga Erez",
+   "s": "",
+   "v": "newport",
+   "c": "music",
+   "g": "Electropop",
+   "p": 2
+  },
+  {
+   "d": "2027-04-15",
+   "e": "2027-04-24",
+   "a": "Into the Woods",
+   "s": "Otterbein University Theatre",
+   "v": "otterbein",
+   "c": "theater",
+   "g": "Musical"
+  },
+  {
+   "d": "2027-04-16",
+   "a": "Beetlejuice",
+   "s": "Broadway in Columbus",
+   "v": "ohio",
+   "c": "theater",
+   "e": "2027-04-18",
+   "g": "Musical"
+  },
+  {
+   "d": "2027-04-16",
+   "e": "2027-04-25",
+   "a": "Steel Magnolias",
+   "s": "Hilliard Arts Council",
+   "v": "hilliard",
+   "c": "theater",
+   "g": "Play"
+  },
+  {
+   "d": "2027-04-16",
+   "a": "The Shining",
+   "s": "Opera Columbus",
+   "v": "palace",
+   "c": "theater",
+   "e": "2027-04-18",
+   "g": "Opera"
+  },
+  {
+   "d": "2027-04-19",
+   "a": "We Three",
+   "s": "",
+   "v": "ar",
+   "c": "music",
+   "g": "Pop rock",
+   "p": 2
+  },
+  {
+   "d": "2027-04-21",
+   "a": "Cigarettes @ Sunset",
+   "s": "",
+   "v": "bluestone",
+   "c": "music",
+   "g": "Synth-pop",
+   "p": 2
+  },
+  {
+   "d": "2027-04-21",
+   "a": "The Last Revel",
+   "s": "",
+   "v": "woodlands",
+   "c": "music",
+   "g": "Folk rock",
+   "p": 1
+  },
+  {
+   "d": "2027-04-22",
+   "a": "Ricky Montgomery",
+   "s": "",
+   "v": "kemba",
+   "c": "music",
+   "g": "Indie pop",
+   "p": 3
+  },
+  {
+   "d": "2027-04-24",
+   "a": "Bryan Andrews",
+   "s": "",
+   "v": "ar",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2027-04-26",
+   "a": "The Dead South",
+   "s": "Amigo the Devil",
+   "v": "kemba",
+   "c": "music",
+   "g": "Bluegrass",
+   "p": 3
+  },
+  {
+   "d": "2027-04-28",
+   "a": "Alex Warren",
+   "s": "Bebe Stockwell",
+   "v": "nationwide",
+   "c": "music",
+   "g": "Pop",
+   "p": 4
+  },
+  {
+   "d": "2027-04-28",
+   "a": "Haiden Henderson",
+   "s": "",
+   "v": "ar",
+   "c": "music",
+   "g": "Indie rock",
+   "p": 2
+  },
+  {
+   "d": "2027-04-30",
+   "a": "The Neighbourhood",
+   "s": "",
+   "v": "schott",
+   "c": "music",
+   "g": "Alt rock",
+   "p": 4
+  },
+  {
+   "d": "2027-05-01",
+   "a": "Beach Bunny",
+   "s": "Daisy Grenade",
+   "v": "newport",
+   "c": "music",
+   "g": "Indie rock",
+   "p": 3
+  },
+  {
+   "d": "2027-05-01",
+   "a": "Koo Koo",
+   "s": "",
+   "v": "ar",
+   "c": "music",
+   "g": "Kids' dance pop",
+   "p": 2
+  },
+  {
+   "d": "2027-05-01",
+   "a": "Where the Mountain Meets the Sea",
+   "s": "Contemporary Theatre of Ohio",
+   "v": "catco2",
+   "c": "theater",
+   "e": "2027-05-16",
+   "g": "Play"
+  },
+  {
+   "d": "2027-05-02",
+   "a": "The Dead Daisies",
+   "s": "",
+   "v": "kingclubs",
+   "c": "music",
+   "g": "Hard rock",
+   "p": 2
+  },
+  {
+   "d": "2027-05-05",
+   "a": "Babes In Canyon",
+   "s": "",
+   "v": "woodlands",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2027-05-05",
+   "a": "Lizzy McAlpine",
+   "s": "Sydney Ross Mitchell",
+   "v": "palace",
+   "c": "music",
+   "g": "Singer-songwriter",
+   "p": 4
+  },
+  {
+   "d": "2027-05-06",
+   "e": "2027-05-22",
+   "a": "Ain't No Mo'",
+   "s": "Available Light Theatre",
+   "v": "catco1",
+   "c": "theater",
+   "g": "Play"
+  },
+  {
+   "d": "2027-05-06",
+   "a": "Lizzy McAlpine",
+   "s": "Sydney Ross Mitchell",
+   "v": "palace",
+   "c": "music",
+   "g": "Singer-songwriter",
+   "p": 4
+  },
+  {
+   "d": "2027-05-07",
+   "a": "Angine de Poitrine",
+   "s": "",
+   "v": "kemba",
+   "c": "music",
+   "g": "Experimental rock",
+   "p": 2
+  },
+  {
+   "d": "2027-05-07",
+   "e": "2027-05-23",
+   "a": "Catch Me If You Can",
+   "s": "Curtain Players",
+   "v": "curtain",
+   "c": "theater",
+   "g": "Musical"
+  },
+  {
+   "d": "2027-05-07",
+   "e": "2027-05-16",
+   "a": "Lost in Yonkers",
+   "s": "Licking County Players",
+   "v": "lcp",
+   "c": "theater",
+   "g": "Play"
+  },
+  {
+   "d": "2027-05-07",
+   "a": "Mei Semones",
+   "s": "",
+   "v": "ace",
+   "c": "music",
+   "g": "Jazz-pop",
+   "p": 2
+  },
+  {
+   "d": "2027-05-07",
+   "e": "2027-05-26",
+   "a": "The Crucible",
+   "s": "Roundtown Players",
+   "v": "roundtown",
+   "c": "theater",
+   "g": "Play"
+  },
+  {
+   "d": "2027-05-08",
+   "e": "2027-05-23",
+   "a": "Leopoldstadt",
+   "s": "Gallery Players",
+   "v": "jcc",
+   "c": "theater",
+   "g": "Play"
+  },
+  {
+   "d": "2027-05-08",
+   "a": "Mark Twain Tonight! (Richard Thomas)",
+   "s": "CAPA",
+   "v": "palace",
+   "c": "theater",
+   "g": "Play"
+  },
+  {
+   "d": "2027-05-10",
+   "a": "Snotty Nose Rez Kids",
+   "s": "",
+   "v": "ace",
+   "c": "music",
+   "g": "Hip-hop",
+   "p": 2
+  },
+  {
+   "d": "2027-05-12",
+   "e": "2027-05-23",
+   "a": "The Phantom of the Opera",
+   "s": "Broadway in Columbus",
+   "v": "ohio",
+   "c": "theater",
+   "g": "Musical"
+  },
+  {
+   "d": "2027-05-13",
+   "a": "Mean Girls",
+   "s": "Short North Stage",
+   "v": "garden",
+   "c": "theater",
+   "e": "2027-06-13",
+   "g": "Musical"
+  },
+  {
+   "d": "2027-05-15",
+   "a": "John Michael Howell",
+   "s": "",
+   "v": "bluestone",
+   "c": "music",
+   "g": "Pop",
+   "p": 2
+  },
+  {
+   "d": "2027-05-19",
+   "a": "BUNT.",
+   "s": "",
+   "v": "kemba",
+   "c": "music",
+   "g": "Electronic (house)",
+   "p": 3
+  },
+  {
+   "d": "2027-05-19",
+   "a": "Queens of the Stone Age",
+   "s": "Pixies, Wheelchair Sports Camp",
+   "v": "nationwide",
+   "c": "music",
+   "g": "Rock",
+   "p": 5
+  },
+  {
+   "d": "2027-05-20",
+   "a": "Blondshell",
+   "s": "",
+   "v": "newport",
+   "c": "music",
+   "g": "Indie rock",
+   "p": 2
+  },
+  {
+   "d": "2027-05-21",
+   "e": "2027-05-30",
+   "a": "Company",
+   "s": "Imagine Productions",
+   "v": "vanfleet",
+   "c": "theater",
+   "g": "Musical"
+  },
+  {
+   "d": "2027-05-27",
+   "e": "2027-06-20",
+   "a": "Arsenic and Old Lace",
+   "s": "Actors' Theatre of Columbus",
+   "v": "schiller",
+   "c": "theater",
+   "g": "Play"
+  },
+  {
+   "d": "2027-06-08",
+   "a": "Xana",
+   "s": "",
+   "v": "newport",
+   "c": "music",
+   "g": "Alt-pop",
+   "p": 2
+  },
+  {
+   "d": "2027-06-09",
+   "a": "Two Friends",
+   "s": "",
+   "v": "kemba",
+   "c": "music",
+   "g": "Electronic (dance pop)",
+   "p": 3
+  },
+  {
+   "d": "2027-06-11",
+   "e": "2027-06-13",
+   "a": "Jumanji: The Unauthorized Parody Musical",
+   "s": "Hilliard Arts Council",
+   "v": "hilliard",
+   "c": "theater",
+   "g": "Musical"
+  },
+  {
+   "d": "2027-06-15",
+   "a": "Hell's Kitchen",
+   "s": "Broadway in Columbus",
+   "v": "ohio",
+   "c": "theater",
+   "e": "2027-06-20",
+   "g": "Musical"
+  },
+  {
+   "d": "2027-06-19",
+   "a": "Def Leppard",
+   "s": "Goo Goo Dolls, The Struts",
+   "v": "schott",
+   "c": "music",
+   "g": "Hard rock",
+   "p": 5
+  },
+  {
+   "d": "2027-06-26",
+   "a": "ROSIE",
+   "s": "Enuff Z'Nuff, X-Rated Cowboys",
+   "v": "kingclubs",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2027-07-09",
+   "e": "2027-07-11",
+   "a": "Jekyll & Hyde",
+   "s": "Hilliard Arts Council",
+   "v": "hilliard",
+   "c": "theater",
+   "g": "Musical"
+  },
+  {
+   "d": "2027-07-15",
+   "e": "2027-08-01",
+   "a": "Vanity Fair",
+   "s": "Actors' Theatre of Columbus",
+   "v": "schiller",
+   "c": "theater",
+   "g": "Play"
+  },
+  {
+   "d": "2027-07-16",
+   "a": "Greta Van Fleet",
+   "s": "Portugal. The Man, Sun Room",
+   "v": "nationwide",
+   "c": "music",
+   "g": "Rock",
+   "p": 4
+  },
+  {
+   "d": "2027-07-28",
+   "a": "Wicked",
+   "s": "Broadway in Columbus",
+   "v": "ohio",
+   "c": "theater",
+   "e": "2027-08-15",
+   "g": "Musical"
+  },
+  {
+   "d": "2027-08-20",
+   "e": "2027-08-29",
+   "a": "9 to 5",
+   "s": "Imagine Productions",
+   "v": "vanfleet",
+   "c": "theater",
+   "g": "Musical"
+  },
+  {
+   "d": "2027-09-14",
+   "a": "Leon Bridges",
+   "s": "Peter Cat Recording Co.",
+   "v": "kemba",
+   "c": "music",
+   "g": "R&B / soul",
+   "p": 4,
+   "big": 1
+  },
+  {
+   "d": "2027-09-24",
+   "a": "Fontaines D.C.",
+   "s": "Iceage",
+   "v": "kemba",
+   "c": "music",
+   "g": "Post-punk",
+   "p": 4,
+   "big": 1
+  },
+  {
+   "d": "2027-10-15",
+   "a": "Hilary Duff",
+   "s": "Dashboard Confessional",
+   "v": "schott",
+   "c": "music",
+   "g": "Pop",
+   "p": 4
+  },
+  {
+   "d": "2027-11-05",
+   "e": "2027-11-14",
+   "a": "Titanic (Ensemble Version)",
+   "s": "Abbey Theater of Dublin",
+   "v": "abbey",
+   "c": "theater",
+   "g": "Musical"
+  },
+  {
+   "d": "2027-11-12",
+   "e": "2027-11-21",
+   "a": "The Prom",
+   "s": "Imagine Productions",
+   "v": "vanfleet",
+   "c": "theater",
+   "g": "Musical"
+  }
+ ]
+}

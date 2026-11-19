@@ -1,0 +1,3497 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Rail Finder Columbus//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rail Finder Columbus
+X-WR-TIMEZONE:America/New_York
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:093f4f4b3a66724131a2@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261123
+SUMMARY:The Best Christmas Pageant Ever (Play) @ Brookpark Recreation Cent
+ er (LTOB)
+LOCATION:Brookpark Recreation Center (LTOB)\, Grove City\, OH
+DESCRIPTION:Little Theatre Off Broadway\nBrookpark Recreation Center (LTOB
+ ) (Grove City\, 150 cap)\nFront-row odds: 4/5 Pick row A\nRuns through 20
+ 26-11-22\nCheck doors and showtime: https://ltob.org/
+URL:https://ltob.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1acff21c780a179c2df@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261123
+SUMMARY:Eureka Day (Play) @ CATCO Studio Two (Riffe Center)
+LOCATION:CATCO Studio Two (Riffe Center)\, Downtown\, OH
+DESCRIPTION:Contemporary Theatre of Ohio\nCATCO Studio Two (Riffe Center) 
+ (Downtown\, 180 cap)\nFront-row odds: 4/5 Pick row A\nRuns through 2026-1
+ 1-22\nCheck doors and showtime: https://www.catco.org/
+URL:https://www.catco.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:51f4996f3f26b69356a1@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261123
+SUMMARY:La Cage aux Folles (Musical) @ Van Fleet Theatre (Columbus Perform
+ ing Arts Center)
+LOCATION:Van Fleet Theatre (Columbus Performing Arts Center)\, Olde Towne 
+ East\, OH
+DESCRIPTION:Imagine Productions\nVan Fleet Theatre (Columbus Performing Ar
+ ts Center) (Olde Towne East\, 250 cap)\nFront-row odds: 4/5 Pick row A\nR
+ uns through 2026-11-22\nCheck doors and showtime: https://www.cpacoh.org/
+URL:https://www.cpacoh.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ac5ea67c93740a465da6@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261121
+SUMMARY:The Importance of Being Earnest (Play) @ Thurber Theatre (OSU Drak
+ e Center)
+LOCATION:Thurber Theatre (OSU Drake Center)\, Campus\, OH
+DESCRIPTION:Ohio State Dept. of Theatre\nThurber Theatre (OSU Drake Center
+ ) (Campus\, 400 cap)\nFront-row odds: 4/5 Pick row A\nRuns through 2026-1
+ 1-20\nCheck doors and showtime: https://theatreandfilm.osu.edu/production
+ s/2026-2027-theatre-season
+URL:https://theatreandfilm.osu.edu/productions/2026-2027-theatre-season
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:984a407c2512056b85da@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:ADULT. (Electro-punk) @ Ace of Cups
+LOCATION:Ace of Cups\, Old North\, OH
+DESCRIPTION:with A Place to Bury Strangers\nAce of Cups (Old North\, 300 c
+ ap)\nDraw: Up-and-coming\nFront-row odds: 5/5 Walk-up rail\nCheck doors a
+ nd showtime: https://aceofcupsbar.com/
+URL:https://aceofcupsbar.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4756efad47e3c2ea1b4f@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Steve Poltz (Folk) @ Natalie's Grandview
+LOCATION:Natalie's Grandview\, Grandview\, OH
+DESCRIPTION:Natalie's Grandview (Grandview\, 300 cap)\nDraw: Up-and-coming
+ \nFront-row odds: 4/5 Grab the front table\nCheck doors and showtime: htt
+ ps://nataliesgrandview.com/
+URL:https://nataliesgrandview.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3b3581463b99e69d0670@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:The Gringos @ A&R Music Bar
+LOCATION:A&R Music Bar\, Arena District\, OH
+DESCRIPTION:A&R Music Bar (Arena District\, 400 cap)\nDraw: Local\nFront-r
+ ow odds: 5/5 Walk-up rail\nCheck doors and showtime: https://promowestliv
+ e.com/our-venues/a-and-r-music-bar
+URL:https://promowestlive.com/our-venues/a-and-r-music-bar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a16d715d4a2e403a2cf1@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Ax and the Hatchetmen (Indie rock) @ Skully's Music Diner
+LOCATION:Skully's Music Diner\, Short North\, OH
+DESCRIPTION:Skully's Music Diner (Short North\, 1\,100 cap)\nDraw: Up-and-
+ coming\nFront-row odds: 4/5 Doors-early rail\nCheck doors and showtime: h
+ ttps://skullys.org/
+URL:https://skullys.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:049705133243dc05d4e2@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Cory Grinder and the Playboy Scouts (Honky-tonk) @ Charlie's Stage
+  at Natalie's
+LOCATION:Charlie's Stage at Natalie's\, Grandview\, OH
+DESCRIPTION:Charlie's Stage at Natalie's (Grandview\, 80 cap)\nDraw: Local
+ \nFront-row odds: 4/5 Grab the front table\nCheck doors and showtime: htt
+ ps://nataliesgrandview.com/
+URL:https://nataliesgrandview.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:71be2967ce95a8f74a4b@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:★ Dar Williams (Folk) @ Woodlands Tavern
+LOCATION:Woodlands Tavern\, Grandview\, OH
+DESCRIPTION:Woodlands Tavern (Grandview\, 300 cap)\nBig act\, small room\n
+ Draw: Established\nFront-row odds: 5/5 Walk-up rail\nCheck doors and show
+ time: http://woodlandstavern.com/
+URL:http://woodlandstavern.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9d4a6a3917334a3e5a89@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261123
+SUMMARY:Finding Nemo Jr. (Musical) @ Abbey Theater of Dublin
+LOCATION:Abbey Theater of Dublin\, Dublin\, OH
+DESCRIPTION:Abbey Theater youth production\nAbbey Theater of Dublin (Dubli
+ n\, 200 cap)\nFront-row odds: 4/5 Pick row A\nRuns through 2026-11-22\nCh
+ eck doors and showtime: https://dublinohiousa.gov/abbey-theater/upcoming-
+ shows/
+URL:https://dublinohiousa.gov/abbey-theater/upcoming-shows/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9e794884f59a27d54161@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Ha Ha Tonka (Indie folk) @ Rumba Cafe
+LOCATION:Rumba Cafe\, Clintonville\, OH
+DESCRIPTION:Rumba Cafe (Clintonville\, 200 cap)\nDraw: Up-and-coming\nFron
+ t-row odds: 5/5 Walk-up rail\nCheck doors and showtime: https://www.colum
+ busrumbacafe.com/
+URL:https://www.columbusrumbacafe.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:529868569ed0dc09f687@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261228
+SUMMARY:Hairspray (Musical) @ Short North Stage (Garden Theater)
+LOCATION:Short North Stage (Garden Theater)\, Short North\, OH
+DESCRIPTION:Short North Stage\nShort North Stage (Garden Theater) (Short N
+ orth\, 400 cap)\nFront-row odds: 4/5 Pick row A\nRuns through 2026-12-27\
+ nCheck doors and showtime: https://www.shortnorthstage.org/
+URL:https://www.shortnorthstage.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c4c83f8e6e0c73683bae@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Jkyl & Hyde (Electronic (bass)) @ The Forum
+LOCATION:The Forum\, Columbus\, OH
+DESCRIPTION:The Forum (Columbus\, 800 cap)\nDraw: Up-and-coming\nFront-row
+  odds: 4/5 Doors-early rail\nCheck doors and showtime: https://www.jambas
+ e.com/venue/the-forum-2
+URL:https://www.jambase.com/venue/the-forum-2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3dbbc85a3d463c3a625f@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261123
+SUMMARY:Rock of Ages (Musical) @ Otterbein University Theatre
+LOCATION:Otterbein University Theatre\, Westerville\, OH
+DESCRIPTION:Otterbein University Theatre\nOtterbein University Theatre (We
+ sterville\, 400 cap)\nFront-row odds: 4/5 Pick row A\nRuns through 2026-1
+ 1-22\nCheck doors and showtime: https://www.otterbein.edu/theatre-perform
+ ances/
+URL:https://www.otterbein.edu/theatre-performances/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:33db083cde42b71c4697@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:STS9 (Electronic / jam) @ Newport Music Hall
+LOCATION:Newport Music Hall\, Campus\, OH
+DESCRIPTION:Newport Music Hall (Campus\, 1\,700 cap)\nDraw: Established\nF
+ ront-row odds: 3/5 Line up for it\nCheck doors and showtime: https://prom
+ owestlive.com/
+URL:https://promowestlive.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e5e6f0c23f02fae25388@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Sir Woman (Soul) @ A&R Music Bar
+LOCATION:A&R Music Bar\, Arena District\, OH
+DESCRIPTION:with SNACKTIME\nA&R Music Bar (Arena District\, 400 cap)\nDraw
+ : Up-and-coming\nFront-row odds: 5/5 Walk-up rail\nCheck doors and showti
+ me: https://promowestlive.com/our-venues/a-and-r-music-bar
+URL:https://promowestlive.com/our-venues/a-and-r-music-bar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5b4a339166d4d51fbcd1@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Yum Yum @ The Summit Music Hall
+LOCATION:The Summit Music Hall\, North Campus\, OH
+DESCRIPTION:The Summit Music Hall (North Campus\, 250 cap)\nDraw: Local\nF
+ ront-row odds: 5/5 Walk-up rail\nCheck doors and showtime: https://www.ja
+ mbase.com/venue/the-summit-music-hall
+URL:https://www.jambase.com/venue/the-summit-music-hall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a0433874ed81dd6c8675@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Aaron Lee Tasjan (Americana / glam rock) @ Rumba Cafe
+LOCATION:Rumba Cafe\, Clintonville\, OH
+DESCRIPTION:Rumba Cafe (Clintonville\, 200 cap)\nDraw: Up-and-coming\nFron
+ t-row odds: 5/5 Walk-up rail\nCheck doors and showtime: https://www.colum
+ busrumbacafe.com/
+URL:https://www.columbusrumbacafe.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ddf05b559ddcabc4b0f5@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Columbus Symphony: Verdi's Requiem (Classical (choral)) @ Ohio The
+ atre
+LOCATION:Ohio Theatre\, Downtown\, OH
+DESCRIPTION:with Rossen Milanov\, conductor\; Ann Toomey\, Alice Chung\, M
+ oises Salazar\, Richard Ollarsaba\; Columbus Symphony Chorus\nOhio Theatr
+ e (Downtown\, 2\,800 cap)\nFront-row odds: 2/5 Win the on-sale\nCheck doo
+ rs and showtime: https://columbus.broadway.com/
+URL:https://columbus.broadway.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:143b09ad7ebe7c09ffd7@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Daily Bread (Electronic (hip-hop beats)) @ KEMBA Live!
+LOCATION:KEMBA Live!\, Arena District\, OH
+DESCRIPTION:with Vincent Antone\nKEMBA Live! (Arena District\, 2\,200 cap)
+ \nDraw: Up-and-coming\nFront-row odds: 3/5 Line up for it\nCheck doors an
+ d showtime: https://promowestlive.com/columbus/kemba-live
+URL:https://promowestlive.com/columbus/kemba-live
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1b3a445520c6c24f0b07@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Hot Freaks @ Ace of Cups
+LOCATION:Ace of Cups\, Old North\, OH
+DESCRIPTION:with Thesaurus Rex\nAce of Cups (Old North\, 300 cap)\nDraw: L
+ ocal\nFront-row odds: 5/5 Walk-up rail\nCheck doors and showtime: https:/
+ /aceofcupsbar.com/
+URL:https://aceofcupsbar.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9e3d797e3f8daf2b0f83@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Los Tigres del Norte (Norteño) @ Palace Theatre
+LOCATION:Palace Theatre\, Downtown\, OH
+DESCRIPTION:Palace Theatre (Downtown\, 2\,827 cap)\nDraw: Star\nFront-row 
+ odds: 2/5 Win the on-sale\nCheck doors and showtime: https://www.capa.com
+ /
+URL:https://www.capa.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d85ccda490e9d0c26b60@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Matt Hansen (Pop) @ A&R Music Bar
+LOCATION:A&R Music Bar\, Arena District\, OH
+DESCRIPTION:A&R Music Bar (Arena District\, 400 cap)\nDraw: Up-and-coming\
+ nFront-row odds: 5/5 Walk-up rail\nCheck doors and showtime: https://prom
+ owestlive.com/our-venues/a-and-r-music-bar
+URL:https://promowestlive.com/our-venues/a-and-r-music-bar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1d9ca9cf7b0187cd32d7@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Meredith Marks (DJ set) @ The Bluestone
+LOCATION:The Bluestone\, Downtown\, OH
+DESCRIPTION:The Bluestone (Downtown\, 1\,000 cap)\nDraw: Up-and-coming\nFr
+ ont-row odds: 4/5 Doors-early rail\nCheck doors and showtime: https://liv
+ eatthebluestone.com/
+URL:https://liveatthebluestone.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1c89c4e602abf718171f@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261123
+SUMMARY:Ordinary Woman (Musical) @ Davidson Theatre (Riffe Center)
+LOCATION:Davidson Theatre (Riffe Center)\, Downtown\, OH
+DESCRIPTION:BalletMet\, CAPA and ODD Continent (world premiere)\nDavidson 
+ Theatre (Riffe Center) (Downtown\, 900 cap)\nFront-row odds: 2/5 Win the 
+ on-sale\nRuns through 2026-11-22\nCheck doors and showtime: https://www.c
+ apa.com/
+URL:https://www.capa.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:32c6bdd499e214b37204@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Red Wanting Blue (Rock) @ Newport Music Hall
+LOCATION:Newport Music Hall\, Campus\, OH
+DESCRIPTION:with Cousin Simple\nNewport Music Hall (Campus\, 1\,700 cap)\n
+ Draw: Up-and-coming\nFront-row odds: 3/5 Line up for it\nCheck doors and 
+ showtime: https://promowestlive.com/
+URL:https://promowestlive.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cfc3120c8714c53e3e64@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:Carriers (Indie rock) @ Rumba Cafe
+LOCATION:Rumba Cafe\, Clintonville\, OH
+DESCRIPTION:Rumba Cafe (Clintonville\, 200 cap)\nDraw: Local\nFront-row od
+ ds: 5/5 Walk-up rail\nCheck doors and showtime: https://www.columbusrumba
+ cafe.com/
+URL:https://www.columbusrumbacafe.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e02b1039d73e1fae61da@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:Columbus Symphony: Verdi's Requiem (Classical (choral)) @ Ohio The
+ atre
+LOCATION:Ohio Theatre\, Downtown\, OH
+DESCRIPTION:with Rossen Milanov\, conductor\; Ann Toomey\, Alice Chung\, M
+ oises Salazar\, Richard Ollarsaba\; Columbus Symphony Chorus\nOhio Theatr
+ e (Downtown\, 2\,800 cap)\nFront-row odds: 2/5 Win the on-sale\nCheck doo
+ rs and showtime: https://columbus.broadway.com/
+URL:https://columbus.broadway.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ded4fcf6f6250383f0c5@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:DJ Joshua Ruiz (DJ set) @ The Forum
+LOCATION:The Forum\, Columbus\, OH
+DESCRIPTION:The Forum (Columbus\, 800 cap)\nDraw: Local\nFront-row odds: 4
+ /5 Doors-early rail\nCheck doors and showtime: https://www.jambase.com/ve
+ nue/the-forum-2
+URL:https://www.jambase.com/venue/the-forum-2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:700d3156beaa0d097a68@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:GHOSTWOMAN (Psych rock) @ Woodlands Tavern
+LOCATION:Woodlands Tavern\, Grandview\, OH
+DESCRIPTION:Woodlands Tavern (Grandview\, 300 cap)\nDraw: Up-and-coming\nF
+ ront-row odds: 5/5 Walk-up rail\nCheck doors and showtime: http://woodlan
+ dstavern.com/
+URL:http://woodlandstavern.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bccc1726df2f51802912@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:Kompany (Electronic (dubstep)) @ Skully's Music Diner
+LOCATION:Skully's Music Diner\, Short North\, OH
+DESCRIPTION:with HVDES\nSkully's Music Diner (Short North\, 1\,100 cap)\nD
+ raw: Up-and-coming\nFront-row odds: 4/5 Doors-early rail\nCheck doors and
+  showtime: https://skullys.org/
+URL:https://skullys.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7241caef0233aae8bcfa@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:The Last Waltz Tribute (Tribute: The Band) @ Newport Music Hall
+LOCATION:Newport Music Hall\, Campus\, OH
+DESCRIPTION:Newport Music Hall (Campus\, 1\,700 cap)\nDraw: Local\nFront-r
+ ow odds: 3/5 Line up for it\nCheck doors and showtime: https://promowestl
+ ive.com/
+URL:https://promowestlive.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b3380e8b75321f902335@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:The Surfrajettes (Surf rock) @ Natalie's Grandview
+LOCATION:Natalie's Grandview\, Grandview\, OH
+DESCRIPTION:Natalie's Grandview (Grandview\, 300 cap)\nDraw: Local\nFront-
+ row odds: 4/5 Grab the front table\nCheck doors and showtime: https://nat
+ aliesgrandview.com/
+URL:https://nataliesgrandview.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eb9941eacc339942e688@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:Wish You Were Here (Tribute: Pink Floyd) @ KEMBA Live!
+LOCATION:KEMBA Live!\, Arena District\, OH
+DESCRIPTION:KEMBA Live! (Arena District\, 2\,200 cap)\nDraw: Local\nFront-
+ row odds: 3/5 Line up for it\nCheck doors and showtime: https://promowest
+ live.com/columbus/kemba-live
+URL:https://promowestlive.com/columbus/kemba-live
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c03a6d3d70414bfe55c5@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Chrissy Chlapecka (Pop) @ Woodlands Tavern
+LOCATION:Woodlands Tavern\, Grandview\, OH
+DESCRIPTION:Woodlands Tavern (Grandview\, 300 cap)\nDraw: Up-and-coming\nF
+ ront-row odds: 5/5 Walk-up rail\nCheck doors and showtime: http://woodlan
+ dstavern.com/
+URL:http://woodlandstavern.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bcc97dec8d5aefc33984@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Mustard Plug (Ska punk) @ Rumba Cafe
+LOCATION:Rumba Cafe\, Clintonville\, OH
+DESCRIPTION:Rumba Cafe (Clintonville\, 200 cap)\nDraw: Up-and-coming\nFron
+ t-row odds: 5/5 Walk-up rail\nCheck doors and showtime: https://www.colum
+ busrumbacafe.com/
+URL:https://www.columbusrumbacafe.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1860fc6ecfa200c27926@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Streetlight Manifesto (Ska punk) @ KEMBA Live!
+LOCATION:KEMBA Live!\, Arena District\, OH
+DESCRIPTION:with Hot Rod Circuit\nKEMBA Live! (Arena District\, 2\,200 cap
+ )\nDraw: Established\nFront-row odds: 3/5 Line up for it\nCheck doors and
+  showtime: https://promowestlive.com/columbus/kemba-live
+URL:https://promowestlive.com/columbus/kemba-live
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6d468e607404ba63dcbe@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:JER (Ska punk) @ Ace of Cups
+LOCATION:Ace of Cups\, Old North\, OH
+DESCRIPTION:Ace of Cups (Old North\, 300 cap)\nDraw: Local\nFront-row odds
+ : 5/5 Walk-up rail\nCheck doors and showtime: https://aceofcupsbar.com/
+URL:https://aceofcupsbar.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aff8bae87400b61b1886@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:bleood @ A&R Music Bar
+LOCATION:A&R Music Bar\, Arena District\, OH
+DESCRIPTION:A&R Music Bar (Arena District\, 400 cap)\nDraw: Local\nFront-r
+ ow odds: 5/5 Walk-up rail\nCheck doors and showtime: https://promowestliv
+ e.com/our-venues/a-and-r-music-bar
+URL:https://promowestlive.com/our-venues/a-and-r-music-bar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:46df639cbe23ecd59b22@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Catie Turner (Pop) @ Ace of Cups
+LOCATION:Ace of Cups\, Old North\, OH
+DESCRIPTION:with Kiss Bang\nAce of Cups (Old North\, 300 cap)\nDraw: Up-an
+ d-coming\nFront-row odds: 5/5 Walk-up rail\nCheck doors and showtime: htt
+ ps://aceofcupsbar.com/
+URL:https://aceofcupsbar.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12dae31f0e6a51480917@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Left Lane Cruiser (Blues rock) @ Rumba Cafe
+LOCATION:Rumba Cafe\, Clintonville\, OH
+DESCRIPTION:Rumba Cafe (Clintonville\, 200 cap)\nDraw: Local\nFront-row od
+ ds: 5/5 Walk-up rail\nCheck doors and showtime: https://www.columbusrumba
+ cafe.com/
+URL:https://www.columbusrumbacafe.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:85ea7c13f322bd328201@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Hoodoo Soul Band (Funk / soul) @ Rumba Cafe
+LOCATION:Rumba Cafe\, Clintonville\, OH
+DESCRIPTION:Rumba Cafe (Clintonville\, 200 cap)\nDraw: Local\nFront-row od
+ ds: 5/5 Walk-up rail\nCheck doors and showtime: https://www.columbusrumba
+ cafe.com/
+URL:https://www.columbusrumbacafe.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c144b90afbcefb5a0e7f@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:State Champs (Pop punk) @ Newport Music Hall
+LOCATION:Newport Music Hall\, Campus\, OH
+DESCRIPTION:with Cartel\, Taylor Acorn\nNewport Music Hall (Campus\, 1\,70
+ 0 cap)\nDraw: Established\nFront-row odds: 3/5 Line up for it\nCheck door
+ s and showtime: https://promowestlive.com/
+URL:https://promowestlive.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d9ecafe3902085afa146@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:82Major (K-pop) @ The KING of CLUBS
+LOCATION:The KING of CLUBS\, Northland\, OH
+DESCRIPTION:The KING of CLUBS (Northland\, 850 cap)\nDraw: Up-and-coming\n
+ Front-row odds: 4/5 Doors-early rail\nCheck doors and showtime: https://w
+ ww.tkoc.live/
+URL:https://www.tkoc.live/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:43d68150968c6e7ce189@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261130
+SUMMARY:A Christmas Carol (Play) @ Ohio Theatre
+LOCATION:Ohio Theatre\, Downtown\, OH
+DESCRIPTION:CAPA with Short North Stage\nOhio Theatre (Downtown\, 2\,800 c
+ ap)\nFront-row odds: 2/5 Win the on-sale\nRuns through 2026-11-29\nCheck 
+ doors and showtime: https://columbus.broadway.com/
+URL:https://columbus.broadway.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:66bd39de431a93206177@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Spikedrivers (Blues) @ Rumba Cafe
+LOCATION:Rumba Cafe\, Clintonville\, OH
+DESCRIPTION:Rumba Cafe (Clintonville\, 200 cap)\nDraw: Local\nFront-row od
+ ds: 5/5 Walk-up rail\nCheck doors and showtime: https://www.columbusrumba
+ cafe.com/
+URL:https://www.columbusrumbacafe.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b443a6f3589f5b6e34b9@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:The Mainliners @ A&R Music Bar
+LOCATION:A&R Music Bar\, Arena District\, OH
+DESCRIPTION:A&R Music Bar (Arena District\, 400 cap)\nDraw: Local\nFront-r
+ ow odds: 5/5 Walk-up rail\nCheck doors and showtime: https://promowestliv
+ e.com/our-venues/a-and-r-music-bar
+URL:https://promowestlive.com/our-venues/a-and-r-music-bar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6b63679beb7427980ef1@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:The Reverend Peyton's Big Damn Band (Blues) @ Natalie's Grandview
+LOCATION:Natalie's Grandview\, Grandview\, OH
+DESCRIPTION:Natalie's Grandview (Grandview\, 300 cap)\nDraw: Up-and-coming
+ \nFront-row odds: 4/5 Grab the front table\nCheck doors and showtime: htt
+ ps://nataliesgrandview.com/
+URL:https://nataliesgrandview.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1b3e59459510c2fb1d2f@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:ILUKA (Indie rock) @ Rumba Cafe
+LOCATION:Rumba Cafe\, Clintonville\, OH
+DESCRIPTION:Rumba Cafe (Clintonville\, 200 cap)\nDraw: Up-and-coming\nFron
+ t-row odds: 5/5 Walk-up rail\nCheck doors and showtime: https://www.colum
+ busrumbacafe.com/
+URL:https://www.columbusrumbacafe.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1e784c78f101d3e56c5c@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:The Happy Fits (Indie rock) @ Newport Music Hall
+LOCATION:Newport Music Hall\, Campus\, OH
+DESCRIPTION:Newport Music Hall (Campus\, 1\,700 cap)\nDraw: Established\nF
+ ront-row odds: 3/5 Line up for it\nCheck doors and showtime: https://prom
+ owestlive.com/
+URL:https://promowestlive.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1ffd8ed53d935ee3a57a@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261207
+SUMMARY:The Sound of Music (Musical) @ Wagner Theatre (Ohio University Lan
+ caster)
+LOCATION:Wagner Theatre (Ohio University Lancaster)\, Lancaster\, OH
+DESCRIPTION:Ohio University Lancaster / Garret Players / Lancaster Playhou
+ se\nWagner Theatre (Ohio University Lancaster) (Lancaster\, 300 cap)\nFro
+ nt-row odds: 4/5 Pick row A\nRuns through 2026-12-06\nCheck doors and sho
+ wtime: https://ohio.edu/lancaster/community/theatre-arts
+URL:https://ohio.edu/lancaster/community/theatre-arts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:39a972360506cbbc2ee1@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261206
+SUMMARY:A Christmas Carol (Musical) @ Hilliard Arts Center
+LOCATION:Hilliard Arts Center\, Hilliard\, OH
+DESCRIPTION:Hilliard Arts Council\nHilliard Arts Center (Hilliard\, 150 ca
+ p)\nFront-row odds: 4/5 Pick row A\nRuns through 2026-12-05\nCheck doors 
+ and showtime: https://www.hilliardartscouncil.org/
+URL:https://www.hilliardartscouncil.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2121e386f9d97c218253@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Lord Huron (Indie folk) @ Palace Theatre
+LOCATION:Palace Theatre\, Downtown\, OH
+DESCRIPTION:Palace Theatre (Downtown\, 2\,827 cap)\nDraw: Big name\nFront-
+ row odds: 2/5 Win the on-sale\nCheck doors and showtime: https://www.capa
+ .com/
+URL:https://www.capa.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8d1ffbb122dab3d26f76@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Micky Dolenz (Pop rock (The Monkees)) @ KEMBA Live!
+LOCATION:KEMBA Live!\, Arena District\, OH
+DESCRIPTION:KEMBA Live! (Arena District\, 2\,200 cap)\nDraw: Established\n
+ Front-row odds: 3/5 Line up for it\nCheck doors and showtime: https://pro
+ mowestlive.com/columbus/kemba-live
+URL:https://promowestlive.com/columbus/kemba-live
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3ec24727cfb728365864@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:The Bouncing Souls (Punk) @ Skully's Music Diner
+LOCATION:Skully's Music Diner\, Short North\, OH
+DESCRIPTION:with The Suicide Machines\, The Flatliners\, The Jack Knives\n
+ Skully's Music Diner (Short North\, 1\,100 cap)\nDraw: Established\nFront
+ -row odds: 4/5 Doors-early rail\nCheck doors and showtime: https://skully
+ s.org/
+URL:https://skullys.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:977b15b8ac5286ef28c3@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:The Warped Band (Tribute: Warped Tour pop punk) @ A&R Music Bar
+LOCATION:A&R Music Bar\, Arena District\, OH
+DESCRIPTION:A&R Music Bar (Arena District\, 400 cap)\nDraw: Local\nFront-r
+ ow odds: 5/5 Walk-up rail\nCheck doors and showtime: https://promowestliv
+ e.com/our-venues/a-and-r-music-bar
+URL:https://promowestlive.com/our-venues/a-and-r-music-bar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fa124b9c834902639ee2@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Layton Giordani (Techno) @ The Bluestone
+LOCATION:The Bluestone\, Downtown\, OH
+DESCRIPTION:The Bluestone (Downtown\, 1\,000 cap)\nDraw: Up-and-coming\nFr
+ ont-row odds: 4/5 Doors-early rail\nCheck doors and showtime: https://liv
+ eatthebluestone.com/
+URL:https://liveatthebluestone.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bb45b701881926d2dea7@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261207
+SUMMARY:Little Women (Musical) @ Arena Fair Theatre
+LOCATION:Arena Fair Theatre\, Delaware\, OH
+DESCRIPTION:Arena Fair Theatre\nArena Fair Theatre (Delaware\, 200 cap)\nF
+ ront-row odds: 4/5 Pick row A\nRuns through 2026-12-06\nCheck doors and s
+ howtime: https://www.arenafair.com/
+URL:https://www.arenafair.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b0b7f68bd6889bccdb7a@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261224
+SUMMARY:Mr. Scrooge (Musical) @ CATCO Studio One (Riffe Center)
+LOCATION:CATCO Studio One (Riffe Center)\, Downtown\, OH
+DESCRIPTION:Columbus Children's Theatre\nCATCO Studio One (Riffe Center) (
+ Downtown\, 230 cap)\nFront-row odds: 4/5 Pick row A\nRuns through 2026-12
+ -23\nCheck doors and showtime: https://www.catco.org/
+URL:https://www.catco.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4385adb6ca4626741506@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Skilla Baby (Hip-hop) @ KEMBA Live!
+LOCATION:KEMBA Live!\, Arena District\, OH
+DESCRIPTION:KEMBA Live! (Arena District\, 2\,200 cap)\nDraw: Up-and-coming
+ \nFront-row odds: 3/5 Line up for it\nCheck doors and showtime: https://p
+ romowestlive.com/columbus/kemba-live
+URL:https://promowestlive.com/columbus/kemba-live
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5e117f2f2d4597c1211c@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261206
+SUMMARY:The Best Christmas Pageant Ever (Play) @ Dublin Presbyterian Churc
+ h
+LOCATION:Dublin Presbyterian Church\, Dublin\, OH
+DESCRIPTION:Dublin Presbyterian Church\nDublin Presbyterian Church (Dublin
+ \, 300 cap)\nFront-row odds: 4/5 Pick row A\nRuns through 2026-12-05\nChe
+ ck doors and showtime: https://dublinpresbyterian.org/
+URL:https://dublinpresbyterian.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8c16ec16902fde0357f1@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:aurorawave @ Ace of Cups
+LOCATION:Ace of Cups\, Old North\, OH
+DESCRIPTION:with ONI\nAce of Cups (Old North\, 300 cap)\nDraw: Local\nFron
+ t-row odds: 5/5 Walk-up rail\nCheck doors and showtime: https://aceofcups
+ bar.com/
+URL:https://aceofcupsbar.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c2ed9a13d3c3f9568eeb@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:E5C4P3 (Journey tribute) (Tribute: Journey) @ The KING of CLUBS
+LOCATION:The KING of CLUBS\, Northland\, OH
+DESCRIPTION:The KING of CLUBS (Northland\, 850 cap)\nDraw: Local\nFront-ro
+ w odds: 4/5 Doors-early rail\nCheck doors and showtime: https://www.tkoc.
+ live/
+URL:https://www.tkoc.live/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b507db42628df2f089bc@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:The Kyle Sowashes (Indie rock) @ Rumba Cafe
+LOCATION:Rumba Cafe\, Clintonville\, OH
+DESCRIPTION:Rumba Cafe (Clintonville\, 200 cap)\nDraw: Local\nFront-row od
+ ds: 5/5 Walk-up rail\nCheck doors and showtime: https://www.columbusrumba
+ cafe.com/
+URL:https://www.columbusrumbacafe.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1143905393e5e1c75dbb@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:The Palmer Squares (Hip-hop) @ Woodlands Tavern
+LOCATION:Woodlands Tavern\, Grandview\, OH
+DESCRIPTION:Woodlands Tavern (Grandview\, 300 cap)\nDraw: Local\nFront-row
+  odds: 5/5 Walk-up rail\nCheck doors and showtime: http://woodlandstavern
+ .com/
+URL:http://woodlandstavern.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:444e63123208f7e8952f@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261221
+SUMMARY:Twelfth Night (Play) @ Curtain Players
+LOCATION:Curtain Players\, Galena\, OH
+DESCRIPTION:Curtain Players\nCurtain Players (Galena\, 100 cap)\nFront-row
+  odds: 4/5 Pick row A\nRuns through 2026-12-20\nCheck doors and showtime:
+  https://www.curtainplayers.org/
+URL:https://www.curtainplayers.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1d97dd68a4a1dfb20fb3@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Wild Pink (Indie rock) @ Rumba Cafe
+LOCATION:Rumba Cafe\, Clintonville\, OH
+DESCRIPTION:Rumba Cafe (Clintonville\, 200 cap)\nDraw: Up-and-coming\nFron
+ t-row odds: 5/5 Walk-up rail\nCheck doors and showtime: https://www.colum
+ busrumbacafe.com/
+URL:https://www.columbusrumbacafe.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b384a5d65e912580274f@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261214
+SUMMARY:Dr. Seuss' How the Grinch Stole Christmas! The Musical (Musical) @
+  Palace Theatre
+LOCATION:Palace Theatre\, Downtown\, OH
+DESCRIPTION:Broadway in Columbus\nPalace Theatre (Downtown\, 2\,827 cap)\n
+ Front-row odds: 2/5 Win the on-sale\nRuns through 2026-12-13\nCheck doors
+  and showtime: https://www.capa.com/
+URL:https://www.capa.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:85a7131bd1cc22db069a@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Lady Radiator @ Rumba Cafe
+LOCATION:Rumba Cafe\, Clintonville\, OH
+DESCRIPTION:Rumba Cafe (Clintonville\, 200 cap)\nDraw: Local\nFront-row od
+ ds: 5/5 Walk-up rail\nCheck doors and showtime: https://www.columbusrumba
+ cafe.com/
+URL:https://www.columbusrumbacafe.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7d9a8cd4c87dea67afee@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Easy Honey (Indie rock) @ Rumba Cafe
+LOCATION:Rumba Cafe\, Clintonville\, OH
+DESCRIPTION:Rumba Cafe (Clintonville\, 200 cap)\nDraw: Local\nFront-row od
+ ds: 5/5 Walk-up rail\nCheck doors and showtime: https://www.columbusrumba
+ cafe.com/
+URL:https://www.columbusrumbacafe.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:66de78f20d87658dbfda@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:VALÉ @ Ace of Cups
+LOCATION:Ace of Cups\, Old North\, OH
+DESCRIPTION:Ace of Cups (Old North\, 300 cap)\nDraw: Local\nFront-row odds
+ : 5/5 Walk-up rail\nCheck doors and showtime: https://aceofcupsbar.com/
+URL:https://aceofcupsbar.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b3a4a1de71b6de6076de@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261214
+SUMMARY:Between the Lines Jr. (Musical) @ MadLab
+LOCATION:MadLab\, Downtown\, OH
+DESCRIPTION:Emily Lefevre Talent Company (youth)\nMadLab (Downtown\, 70 ca
+ p)\nFront-row odds: 4/5 Pick row A\nRuns through 2026-12-13\nCheck doors 
+ and showtime: https://www.madlab.net/
+URL:https://www.madlab.net/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4aa3428affb4c04e41ca@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Letdown. (Pop punk) @ Woodlands Tavern
+LOCATION:Woodlands Tavern\, Grandview\, OH
+DESCRIPTION:with Unroyal\, YOUTH YEARS\, Ikarus\nWoodlands Tavern (Grandvi
+ ew\, 300 cap)\nDraw: Local\nFront-row odds: 5/5 Walk-up rail\nCheck doors
+  and showtime: http://woodlandstavern.com/
+URL:http://woodlandstavern.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3869ef34677918abd803@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261215
+SUMMARY:Newsies Jr. (Musical) @ Ohio Wesleyan University (Sunbury Performi
+ ng Arts)
+LOCATION:Ohio Wesleyan University (Sunbury Performing Arts)\, Delaware\, O
+ H
+DESCRIPTION:Sunbury Performing Arts (youth)\nOhio Wesleyan University (Sun
+ bury Performing Arts) (Delaware\, 300 cap)\nFront-row odds: 4/5 Pick row 
+ A\nRuns through 2026-12-14\nCheck doors and showtime: https://www.owu.edu
+ /
+URL:https://www.owu.edu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3fcfd06080e6edac1008@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Rickshaw Billie's Burger Patrol (Garage punk) @ Ace of Cups
+LOCATION:Ace of Cups\, Old North\, OH
+DESCRIPTION:Ace of Cups (Old North\, 300 cap)\nDraw: Local\nFront-row odds
+ : 5/5 Walk-up rail\nCheck doors and showtime: https://aceofcupsbar.com/
+URL:https://aceofcupsbar.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7054599313e1539c544d@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261221
+SUMMARY:A Christmas Carol (Play) @ CATCO Studio Two (Riffe Center)
+LOCATION:CATCO Studio Two (Riffe Center)\, Downtown\, OH
+DESCRIPTION:Contemporary Theatre of Ohio\nCATCO Studio Two (Riffe Center) 
+ (Downtown\, 180 cap)\nFront-row odds: 4/5 Pick row A\nRuns through 2026-1
+ 2-20\nCheck doors and showtime: https://www.catco.org/
+URL:https://www.catco.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:961d07400db64309c395@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Bird and Byron (Americana) @ A&R Music Bar
+LOCATION:A&R Music Bar\, Arena District\, OH
+DESCRIPTION:A&R Music Bar (Arena District\, 400 cap)\nDraw: Local\nFront-r
+ ow odds: 5/5 Walk-up rail\nCheck doors and showtime: https://promowestliv
+ e.com/our-venues/a-and-r-music-bar
+URL:https://promowestlive.com/our-venues/a-and-r-music-bar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:886b045b737f8b490826@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:★ Cyril Neville (Funk / New Orleans) @ Woodlands Tavern
+LOCATION:Woodlands Tavern\, Grandview\, OH
+DESCRIPTION:Woodlands Tavern (Grandview\, 300 cap)\nBig act\, small room\n
+ Draw: Established\nFront-row odds: 5/5 Walk-up rail\nCheck doors and show
+ time: http://woodlandstavern.com/
+URL:http://woodlandstavern.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ecfc634efda6e04e1e22@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Dax (Hip-hop) @ The KING of CLUBS
+LOCATION:The KING of CLUBS\, Northland\, OH
+DESCRIPTION:The KING of CLUBS (Northland\, 850 cap)\nDraw: Up-and-coming\n
+ Front-row odds: 4/5 Doors-early rail\nCheck doors and showtime: https://w
+ ww.tkoc.live/
+URL:https://www.tkoc.live/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:43251012c1a182f84594@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261213
+SUMMARY:Elf Jr. (Musical) @ Columbus Performing Arts Center
+LOCATION:Columbus Performing Arts Center\, Olde Towne East\, OH
+DESCRIPTION:New Vision Performing Arts (youth)\nColumbus Performing Arts C
+ enter (Olde Towne East\, 250 cap)\nFront-row odds: 4/5 Pick row A\nRuns t
+ hrough 2026-12-12\nCheck doors and showtime: https://www.cpacoh.org/
+URL:https://www.cpacoh.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6bd9c48873dda4acd89d@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261214
+SUMMARY:The Best Christmas Pageant Ever (Play) @ McConnell Arts Center
+LOCATION:McConnell Arts Center\, Worthington\, OH
+DESCRIPTION:Worthington Community Theatre\nMcConnell Arts Center (Worthing
+ ton\, 220 cap)\nFront-row odds: 4/5 Pick row A\nRuns through 2026-12-13\n
+ Check doors and showtime: https://www.mcconnellarts.org/
+URL:https://www.mcconnellarts.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0f2862db3c8d1ecca9d0@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Black Stone Cherry (Hard rock) @ The KING of CLUBS
+LOCATION:The KING of CLUBS\, Northland\, OH
+DESCRIPTION:The KING of CLUBS (Northland\, 850 cap)\nDraw: Established\nFr
+ ont-row odds: 4/5 Doors-early rail\nCheck doors and showtime: https://www
+ .tkoc.live/
+URL:https://www.tkoc.live/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af2c06b4640814c53946@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Mellodose @ Ace of Cups
+LOCATION:Ace of Cups\, Old North\, OH
+DESCRIPTION:Ace of Cups (Old North\, 300 cap)\nDraw: Local\nFront-row odds
+ : 5/5 Walk-up rail\nCheck doors and showtime: https://aceofcupsbar.com/
+URL:https://aceofcupsbar.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2b5ca8f29bf222b9b5d4@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:SIDEPIECE (House) @ The Bluestone
+LOCATION:The Bluestone\, Downtown\, OH
+DESCRIPTION:The Bluestone (Downtown\, 1\,000 cap)\nDraw: Established\nFron
+ t-row odds: 4/5 Doors-early rail\nCheck doors and showtime: https://livea
+ tthebluestone.com/
+URL:https://liveatthebluestone.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:59d07082a63dc99a08be@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Dave Koz (Smooth jazz) @ Palace Theatre
+LOCATION:Palace Theatre\, Downtown\, OH
+DESCRIPTION:Palace Theatre (Downtown\, 2\,827 cap)\nDraw: Established\nFro
+ nt-row odds: 2/5 Win the on-sale\nCheck doors and showtime: https://www.c
+ apa.com/
+URL:https://www.capa.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:14082b1584896a8a033f@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Ghost Shirt @ Rumba Cafe
+LOCATION:Rumba Cafe\, Clintonville\, OH
+DESCRIPTION:Rumba Cafe (Clintonville\, 200 cap)\nDraw: Local\nFront-row od
+ ds: 5/5 Walk-up rail\nCheck doors and showtime: https://www.columbusrumba
+ cafe.com/
+URL:https://www.columbusrumbacafe.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f7d3237333a61e44720c@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Florry (Indie folk) @ Ace of Cups
+LOCATION:Ace of Cups\, Old North\, OH
+DESCRIPTION:with Golomb\nAce of Cups (Old North\, 300 cap)\nDraw: Up-and-c
+ oming\nFront-row odds: 5/5 Walk-up rail\nCheck doors and showtime: https:
+ //aceofcupsbar.com/
+URL:https://aceofcupsbar.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1ee14e8ae343172b31df@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Oliver Hazard (Indie folk) @ Skully's Music Diner
+LOCATION:Skully's Music Diner\, Short North\, OH
+DESCRIPTION:Skully's Music Diner (Short North\, 1\,100 cap)\nDraw: Up-and-
+ coming\nFront-row odds: 4/5 Doors-early rail\nCheck doors and showtime: h
+ ttps://skullys.org/
+URL:https://skullys.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3dc95d3d9d333ffb7392@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Shakey Graves (Americana) @ Newport Music Hall
+LOCATION:Newport Music Hall\, Campus\, OH
+DESCRIPTION:with Jobi Riccio\nNewport Music Hall (Campus\, 1\,700 cap)\nDr
+ aw: Established\nFront-row odds: 3/5 Line up for it\nCheck doors and show
+ time: https://promowestlive.com/
+URL:https://promowestlive.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9f1fc2e5dc835af7c2bd@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Bike Routes @ A&R Music Bar
+LOCATION:A&R Music Bar\, Arena District\, OH
+DESCRIPTION:with Good Sleepy\nA&R Music Bar (Arena District\, 400 cap)\nDr
+ aw: Local\nFront-row odds: 5/5 Walk-up rail\nCheck doors and showtime: ht
+ tps://promowestlive.com/our-venues/a-and-r-music-bar
+URL:https://promowestlive.com/our-venues/a-and-r-music-bar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9ac3a272d1fa4a7969e6@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:King Buffalo (Psych rock) @ Skully's Music Diner
+LOCATION:Skully's Music Diner\, Short North\, OH
+DESCRIPTION:Skully's Music Diner (Short North\, 1\,100 cap)\nDraw: Up-and-
+ coming\nFront-row odds: 4/5 Doors-early rail\nCheck doors and showtime: h
+ ttps://skullys.org/
+URL:https://skullys.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c29ba8efea1620793fcf@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:The Casualties (Punk) @ Ace of Cups
+LOCATION:Ace of Cups\, Old North\, OH
+DESCRIPTION:Ace of Cups (Old North\, 300 cap)\nDraw: Up-and-coming\nFront-
+ row odds: 5/5 Walk-up rail\nCheck doors and showtime: https://aceofcupsba
+ r.com/
+URL:https://aceofcupsbar.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a62d116df6dc3b9de55e@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:The Floorwalkers (Indie rock) @ Rumba Cafe
+LOCATION:Rumba Cafe\, Clintonville\, OH
+DESCRIPTION:Rumba Cafe (Clintonville\, 200 cap)\nDraw: Local\nFront-row od
+ ds: 5/5 Walk-up rail\nCheck doors and showtime: https://www.columbusrumba
+ cafe.com/
+URL:https://www.columbusrumbacafe.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06c57bf8b3238312f553@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261228
+SUMMARY:Winter Wonderettes (Musical) @ Little Theatre Off Broadway
+LOCATION:Little Theatre Off Broadway\, Grove City\, OH
+DESCRIPTION:Little Theatre Off Broadway\nLittle Theatre Off Broadway (Grov
+ e City\, 150 cap)\nFront-row odds: 4/5 Pick row A\nRuns through 2026-12-2
+ 7\nCheck doors and showtime: https://ltob.org/
+URL:https://ltob.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aa14f65be16b6d989847@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Axe @ A&R Music Bar
+LOCATION:A&R Music Bar\, Arena District\, OH
+DESCRIPTION:A&R Music Bar (Arena District\, 400 cap)\nDraw: Local\nFront-r
+ ow odds: 5/5 Walk-up rail\nCheck doors and showtime: https://promowestliv
+ e.com/our-venues/a-and-r-music-bar
+URL:https://promowestlive.com/our-venues/a-and-r-music-bar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:44540e4c2424c0c4e5ef@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Eddie 9V (Blues / soul) @ Skully's Music Diner
+LOCATION:Skully's Music Diner\, Short North\, OH
+DESCRIPTION:Skully's Music Diner (Short North\, 1\,100 cap)\nDraw: Up-and-
+ coming\nFront-row odds: 4/5 Doors-early rail\nCheck doors and showtime: h
+ ttps://skullys.org/
+URL:https://skullys.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fa681d6b2bdb0a989b60@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Grey Galloway @ The KING of CLUBS
+LOCATION:The KING of CLUBS\, Northland\, OH
+DESCRIPTION:with Patrick Johnson\nThe KING of CLUBS (Northland\, 850 cap)\
+ nDraw: Local\nFront-row odds: 4/5 Doors-early rail\nCheck doors and showt
+ ime: https://www.tkoc.live/
+URL:https://www.tkoc.live/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:64a4f442cea7515a5855@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Insane Clown Posse (Hip-hop (horrorcore)) @ Newport Music Hall
+LOCATION:Newport Music Hall\, Campus\, OH
+DESCRIPTION:Newport Music Hall (Campus\, 1\,700 cap)\nDraw: Established\nF
+ ront-row odds: 3/5 Line up for it\nCheck doors and showtime: https://prom
+ owestlive.com/
+URL:https://promowestlive.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:52dd6045a2ba94c46899@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:The Floorwalkers (Indie rock) @ Rumba Cafe
+LOCATION:Rumba Cafe\, Clintonville\, OH
+DESCRIPTION:Rumba Cafe (Clintonville\, 200 cap)\nDraw: Local\nFront-row od
+ ds: 5/5 Walk-up rail\nCheck doors and showtime: https://www.columbusrumba
+ cafe.com/
+URL:https://www.columbusrumbacafe.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c3bfefabdc7bbe4aa791@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:TWINSICK @ The Bluestone
+LOCATION:The Bluestone\, Downtown\, OH
+DESCRIPTION:The Bluestone (Downtown\, 1\,000 cap)\nDraw: Local\nFront-row 
+ odds: 4/5 Doors-early rail\nCheck doors and showtime: https://liveatthebl
+ uestone.com/
+URL:https://liveatthebluestone.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a2140c1e973eba274f1e@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Thunderstruck (AC/DC tribute) (Tribute: AC/DC) @ The KING of CLUBS
+LOCATION:The KING of CLUBS\, Northland\, OH
+DESCRIPTION:with Penntera\nThe KING of CLUBS (Northland\, 850 cap)\nDraw: 
+ Local\nFront-row odds: 4/5 Doors-early rail\nCheck doors and showtime: ht
+ tps://www.tkoc.live/
+URL:https://www.tkoc.live/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:211aca6e40dc977e92ce@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:ekoostik hookah (Jam band) @ Woodlands Tavern
+LOCATION:Woodlands Tavern\, Grandview\, OH
+DESCRIPTION:Woodlands Tavern (Grandview\, 300 cap)\nDraw: Up-and-coming\nF
+ ront-row odds: 5/5 Walk-up rail\nCheck doors and showtime: http://woodlan
+ dstavern.com/
+URL:http://woodlandstavern.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a72b7edc8351e1a98b7d@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270111
+SUMMARY:Operation Mincemeat (Musical) @ Ohio Theatre
+LOCATION:Ohio Theatre\, Downtown\, OH
+DESCRIPTION:Broadway in Columbus\nOhio Theatre (Downtown\, 2\,800 cap)\nFr
+ ont-row odds: 2/5 Win the on-sale\nRuns through 2027-01-10\nCheck doors a
+ nd showtime: https://columbus.broadway.com/
+URL:https://columbus.broadway.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c9b4b05a2f37690a8abc@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270118
+SUMMARY:3 After Midnight (Play) @ MadLab
+LOCATION:MadLab\, Downtown\, OH
+DESCRIPTION:MadLab\nMadLab (Downtown\, 70 cap)\nFront-row odds: 4/5 Pick r
+ ow A\nRuns through 2027-01-17\nCheck doors and showtime: https://www.madl
+ ab.net/
+URL:https://www.madlab.net/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b331672887cc60667713@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Full Cord (Bluegrass) @ Charlie's Stage at Natalie's
+LOCATION:Charlie's Stage at Natalie's\, Grandview\, OH
+DESCRIPTION:Charlie's Stage at Natalie's (Grandview\, 80 cap)\nDraw: Local
+ \nFront-row odds: 4/5 Grab the front table\nCheck doors and showtime: htt
+ ps://nataliesgrandview.com/
+URL:https://nataliesgrandview.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:430ef7fcad684491f28e@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Lorraine @ Rumba Cafe
+LOCATION:Rumba Cafe\, Clintonville\, OH
+DESCRIPTION:Rumba Cafe (Clintonville\, 200 cap)\nDraw: Local\nFront-row od
+ ds: 5/5 Walk-up rail\nCheck doors and showtime: https://www.columbusrumba
+ cafe.com/
+URL:https://www.columbusrumbacafe.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bf69b7eb651d110c7a09@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Stella Lefty (Pop rock) @ KEMBA Live!
+LOCATION:KEMBA Live!\, Arena District\, OH
+DESCRIPTION:KEMBA Live! (Arena District\, 2\,200 cap)\nDraw: Local\nFront-
+ row odds: 3/5 Line up for it\nCheck doors and showtime: https://promowest
+ live.com/columbus/kemba-live
+URL:https://promowestlive.com/columbus/kemba-live
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:767fd53d17ab048f1c37@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270201
+SUMMARY:A Comedy of Tenors (Play) @ Little Theatre Off Broadway
+LOCATION:Little Theatre Off Broadway\, Grove City\, OH
+DESCRIPTION:Little Theatre Off Broadway\nLittle Theatre Off Broadway (Grov
+ e City\, 150 cap)\nFront-row odds: 4/5 Pick row A\nRuns through 2027-01-3
+ 1\nCheck doors and showtime: https://ltob.org/
+URL:https://ltob.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7590e77dc37ce3a21eff@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Umphrey's McGee (Jam band) @ KEMBA Live!
+LOCATION:KEMBA Live!\, Arena District\, OH
+DESCRIPTION:KEMBA Live! (Arena District\, 2\,200 cap)\nDraw: Established\n
+ Front-row odds: 3/5 Line up for it\nCheck doors and showtime: https://pro
+ mowestlive.com/columbus/kemba-live
+URL:https://promowestlive.com/columbus/kemba-live
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:400ba16cb2de8151bc21@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Space Wizard @ Skully's Music Diner
+LOCATION:Skully's Music Diner\, Short North\, OH
+DESCRIPTION:with Mport\nSkully's Music Diner (Short North\, 1\,100 cap)\nD
+ raw: Local\nFront-row odds: 4/5 Doors-early rail\nCheck doors and showtim
+ e: https://skullys.org/
+URL:https://skullys.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6cd8555043f4f12a9189@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:The Ultimate Doors (Doors tribute) (Tribute: The Doors) @ The Blue
+ stone
+LOCATION:The Bluestone\, Downtown\, OH
+DESCRIPTION:The Bluestone (Downtown\, 1\,000 cap)\nDraw: Local\nFront-row 
+ odds: 4/5 Doors-early rail\nCheck doors and showtime: https://liveatthebl
+ uestone.com/
+URL:https://liveatthebluestone.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:62516587f6fe1fd342b8@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:EVNNE (K-pop) @ The KING of CLUBS
+LOCATION:The KING of CLUBS\, Northland\, OH
+DESCRIPTION:The KING of CLUBS (Northland\, 850 cap)\nDraw: Up-and-coming\n
+ Front-row odds: 4/5 Doors-early rail\nCheck doors and showtime: https://w
+ ww.tkoc.live/
+URL:https://www.tkoc.live/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:18818913d5c384060669@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:All Things Equal: The Life and Trials of Ruth Bader Ginsburg (Play
+ ) @ Southern Theatre
+LOCATION:Southern Theatre\, Downtown\, OH
+DESCRIPTION:National tour (CAPA)\nSouthern Theatre (Downtown\, 925 cap)\nF
+ ront-row odds: 2/5 Win the on-sale\nCheck doors and showtime: https://www
+ .capa.com/
+URL:https://www.capa.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:200702ba770cdce6cf79@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270215
+SUMMARY:Dear Evan Hansen (Musical) @ Short North Stage (Garden Theater)
+LOCATION:Short North Stage (Garden Theater)\, Short North\, OH
+DESCRIPTION:Short North Stage\nShort North Stage (Garden Theater) (Short N
+ orth\, 400 cap)\nFront-row odds: 4/5 Pick row A\nRuns through 2027-02-14\
+ nCheck doors and showtime: https://www.shortnorthstage.org/
+URL:https://www.shortnorthstage.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:890a8cfd6e01ac905b18@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:JUMP (Van Halen tribute) (Tribute: Van Halen) @ The KING of CLUBS
+LOCATION:The KING of CLUBS\, Northland\, OH
+DESCRIPTION:The KING of CLUBS (Northland\, 850 cap)\nDraw: Local\nFront-ro
+ w odds: 4/5 Doors-early rail\nCheck doors and showtime: https://www.tkoc.
+ live/
+URL:https://www.tkoc.live/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:61e56f9bbe819db9af54@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Sadurn (Indie folk) @ Rumba Cafe
+LOCATION:Rumba Cafe\, Clintonville\, OH
+DESCRIPTION:Rumba Cafe (Clintonville\, 200 cap)\nDraw: Up-and-coming\nFron
+ t-row odds: 5/5 Walk-up rail\nCheck doors and showtime: https://www.colum
+ busrumbacafe.com/
+URL:https://www.columbusrumbacafe.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:57b0d3921f2ebbf01095@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Strangelove - Depeche Mode Experience (Tribute: Depeche Mode) @ Sk
+ ully's Music Diner
+LOCATION:Skully's Music Diner\, Short North\, OH
+DESCRIPTION:Skully's Music Diner (Short North\, 1\,100 cap)\nDraw: Local\n
+ Front-row odds: 4/5 Doors-early rail\nCheck doors and showtime: https://s
+ kullys.org/
+URL:https://skullys.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7b165d49ebb45f1b9aed@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270215
+SUMMARY:Perfect Wedding (Play) @ Curtain Players
+LOCATION:Curtain Players\, Galena\, OH
+DESCRIPTION:Curtain Players\nCurtain Players (Galena\, 100 cap)\nFront-row
+  odds: 4/5 Pick row A\nRuns through 2027-02-14\nCheck doors and showtime:
+  https://www.curtainplayers.org/
+URL:https://www.curtainplayers.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:edd4eaa1c811466e2875@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270208
+SUMMARY:Disney's Beauty and the Beast (Musical) @ Ohio Theatre
+LOCATION:Ohio Theatre\, Downtown\, OH
+DESCRIPTION:Broadway in Columbus\nOhio Theatre (Downtown\, 2\,800 cap)\nFr
+ ont-row odds: 2/5 Win the on-sale\nRuns through 2027-02-07\nCheck doors a
+ nd showtime: https://columbus.broadway.com/
+URL:https://columbus.broadway.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c24a9d97752ae090ed16@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:LowDown Brass Band (Brass band / funk) @ Natalie's Grandview
+LOCATION:Natalie's Grandview\, Grandview\, OH
+DESCRIPTION:Natalie's Grandview (Grandview\, 300 cap)\nDraw: Local\nFront-
+ row odds: 4/5 Grab the front table\nCheck doors and showtime: https://nat
+ aliesgrandview.com/
+URL:https://nataliesgrandview.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f01b078661acf8474be9@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Rayland Baxter (Indie / Americana) @ Woodlands Tavern
+LOCATION:Woodlands Tavern\, Grandview\, OH
+DESCRIPTION:Woodlands Tavern (Grandview\, 300 cap)\nDraw: Up-and-coming\nF
+ ront-row odds: 5/5 Walk-up rail\nCheck doors and showtime: http://woodlan
+ dstavern.com/
+URL:http://woodlandstavern.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:861be3f4f21da9e3442a@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Smells Like Nirvana (Tribute: Nirvana) @ The KING of CLUBS
+LOCATION:The KING of CLUBS\, Northland\, OH
+DESCRIPTION:with Dead Original\nThe KING of CLUBS (Northland\, 850 cap)\nD
+ raw: Local\nFront-row odds: 4/5 Doors-early rail\nCheck doors and showtim
+ e: https://www.tkoc.live/
+URL:https://www.tkoc.live/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8184ce19bf03838a1a9d@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:TopHouse (Folk) @ The Bluestone
+LOCATION:The Bluestone\, Downtown\, OH
+DESCRIPTION:The Bluestone (Downtown\, 1\,000 cap)\nDraw: Up-and-coming\nFr
+ ont-row odds: 4/5 Doors-early rail\nCheck doors and showtime: https://liv
+ eatthebluestone.com/
+URL:https://liveatthebluestone.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:081cb41898838557de4c@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:The Back Alley @ A&R Music Bar
+LOCATION:A&R Music Bar\, Arena District\, OH
+DESCRIPTION:A&R Music Bar (Arena District\, 400 cap)\nDraw: Local\nFront-r
+ ow odds: 5/5 Walk-up rail\nCheck doors and showtime: https://promowestliv
+ e.com/our-venues/a-and-r-music-bar
+URL:https://promowestlive.com/our-venues/a-and-r-music-bar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aedc14dbeff0f5aa87b4@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:★ Yonder Mountain String Band (Bluegrass) @ Woodlands Tavern
+LOCATION:Woodlands Tavern\, Grandview\, OH
+DESCRIPTION:Woodlands Tavern (Grandview\, 300 cap)\nBig act\, small room\n
+ Draw: Established\nFront-row odds: 5/5 Walk-up rail\nCheck doors and show
+ time: http://woodlandstavern.com/
+URL:http://woodlandstavern.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1313c35124562cb31edb@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270215
+SUMMARY:Next to Normal (Musical) @ MadLab
+LOCATION:MadLab\, Downtown\, OH
+DESCRIPTION:Emily Lefevre Talent Company\nMadLab (Downtown\, 70 cap)\nFron
+ t-row odds: 4/5 Pick row A\nRuns through 2027-02-14\nCheck doors and show
+ time: https://www.madlab.net/
+URL:https://www.madlab.net/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ee1cdba0e5d36f6af0e7@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270221
+SUMMARY:Winterlong (Play) @ CATCO Studio Two (Riffe Center)
+LOCATION:CATCO Studio Two (Riffe Center)\, Downtown\, OH
+DESCRIPTION:Available Light Theatre\nCATCO Studio Two (Riffe Center) (Down
+ town\, 180 cap)\nFront-row odds: 4/5 Pick row A\nRuns through 2027-02-20\
+ nCheck doors and showtime: https://www.catco.org/
+URL:https://www.catco.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:633a461458dd77e65cb1@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Howl Owl Howl @ Newport Music Hall
+LOCATION:Newport Music Hall\, Campus\, OH
+DESCRIPTION:Newport Music Hall (Campus\, 1\,700 cap)\nDraw: Local\nFront-r
+ ow odds: 3/5 Line up for it\nCheck doors and showtime: https://promowestl
+ ive.com/
+URL:https://promowestlive.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c0a5e8ffaf395cafe237@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Lydia Loveless (Alt-country) @ Natalie's Grandview
+LOCATION:Natalie's Grandview\, Grandview\, OH
+DESCRIPTION:Natalie's Grandview (Grandview\, 300 cap)\nDraw: Up-and-coming
+ \nFront-row odds: 4/5 Grab the front table\nCheck doors and showtime: htt
+ ps://nataliesgrandview.com/
+URL:https://nataliesgrandview.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:52e1a60e77512071e874@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Wide Awake @ Rumba Cafe
+LOCATION:Rumba Cafe\, Clintonville\, OH
+DESCRIPTION:Rumba Cafe (Clintonville\, 200 cap)\nDraw: Local\nFront-row od
+ ds: 5/5 Walk-up rail\nCheck doors and showtime: https://www.columbusrumba
+ cafe.com/
+URL:https://www.columbusrumbacafe.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8c30fa7a61929b9d6ab6@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Zingara (Electronic (bass)) @ The Bluestone
+LOCATION:The Bluestone\, Downtown\, OH
+DESCRIPTION:with Gardella\, Wiley\, Joris Laine\nThe Bluestone (Downtown\,
+  1\,000 cap)\nDraw: Local\nFront-row odds: 4/5 Doors-early rail\nCheck do
+ ors and showtime: https://liveatthebluestone.com/
+URL:https://liveatthebluestone.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2b60e216d1c0a5ca2566@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Boogie T (Electronic (bass)) @ Newport Music Hall
+LOCATION:Newport Music Hall\, Campus\, OH
+DESCRIPTION:Newport Music Hall (Campus\, 1\,700 cap)\nDraw: Up-and-coming\
+ nFront-row odds: 3/5 Line up for it\nCheck doors and showtime: https://pr
+ omowestlive.com/
+URL:https://promowestlive.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:54e78e815ae524634d38@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Jake Minch (Singer-songwriter) @ A&R Music Bar
+LOCATION:A&R Music Bar\, Arena District\, OH
+DESCRIPTION:with Alix Page\nA&R Music Bar (Arena District\, 400 cap)\nDraw
+ : Up-and-coming\nFront-row odds: 5/5 Walk-up rail\nCheck doors and showti
+ me: https://promowestlive.com/our-venues/a-and-r-music-bar
+URL:https://promowestlive.com/our-venues/a-and-r-music-bar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:764dd7e1112c7bf01f8f@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Hans Williams (Folk) @ A&R Music Bar
+LOCATION:A&R Music Bar\, Arena District\, OH
+DESCRIPTION:A&R Music Bar (Arena District\, 400 cap)\nDraw: Up-and-coming\
+ nFront-row odds: 5/5 Walk-up rail\nCheck doors and showtime: https://prom
+ owestlive.com/our-venues/a-and-r-music-bar
+URL:https://promowestlive.com/our-venues/a-and-r-music-bar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2648272dd9d7a8bf659a@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270221
+SUMMARY:Romeo & Juliet (Play) @ Otterbein University Theatre
+LOCATION:Otterbein University Theatre\, Westerville\, OH
+DESCRIPTION:Otterbein University Theatre\nOtterbein University Theatre (We
+ sterville\, 400 cap)\nFront-row odds: 4/5 Pick row A\nRuns through 2027-0
+ 2-20\nCheck doors and showtime: https://www.otterbein.edu/theatre-perform
+ ances/
+URL:https://www.otterbein.edu/theatre-performances/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9eaf0b8056d642ada862@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:That 1 Guy (Experimental) @ Rumba Cafe
+LOCATION:Rumba Cafe\, Clintonville\, OH
+DESCRIPTION:Rumba Cafe (Clintonville\, 200 cap)\nDraw: Up-and-coming\nFron
+ t-row odds: 5/5 Walk-up rail\nCheck doors and showtime: https://www.colum
+ busrumbacafe.com/
+URL:https://www.columbusrumbacafe.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aa32af06480dc6029f48@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:John Hollier @ Woodlands Tavern
+LOCATION:Woodlands Tavern\, Grandview\, OH
+DESCRIPTION:Woodlands Tavern (Grandview\, 300 cap)\nDraw: Local\nFront-row
+  odds: 5/5 Walk-up rail\nCheck doors and showtime: http://woodlandstavern
+ .com/
+URL:http://woodlandstavern.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d44174e2bc2dbdb69a48@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Mersiv (Electronic (bass)) @ KEMBA Live!
+LOCATION:KEMBA Live!\, Arena District\, OH
+DESCRIPTION:with YDG\, Seth David\nKEMBA Live! (Arena District\, 2\,200 ca
+ p)\nDraw: Up-and-coming\nFront-row odds: 3/5 Line up for it\nCheck doors 
+ and showtime: https://promowestlive.com/columbus/kemba-live
+URL:https://promowestlive.com/columbus/kemba-live
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:67ea3081f89b055671e7@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Nickelback (Hard rock) @ Schottenstein Center
+LOCATION:Schottenstein Center\, Campus\, OH
+DESCRIPTION:with Don Broco\nSchottenstein Center (Campus\, 18\,809 cap)\nD
+ raw: Star\nFront-row odds: 1/5 Hard mode\nCheck doors and showtime: https
+ ://www.schottensteincenter.com/
+URL:https://www.schottensteincenter.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e0ed72d000bba57bbada@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:TroyBoi (Electronic (trap)) @ Newport Music Hall
+LOCATION:Newport Music Hall\, Campus\, OH
+DESCRIPTION:Newport Music Hall (Campus\, 1\,700 cap)\nDraw: Established\nF
+ ront-row odds: 3/5 Line up for it\nCheck doors and showtime: https://prom
+ owestlive.com/
+URL:https://promowestlive.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:796c6aad2e297c1888ab@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:★ Cloud Nothings (Indie rock) @ Ace of Cups
+LOCATION:Ace of Cups\, Old North\, OH
+DESCRIPTION:Ace of Cups (Old North\, 300 cap)\nBig act\, small room\nDraw:
+  Established\nFront-row odds: 5/5 Walk-up rail\nCheck doors and showtime:
+  https://aceofcupsbar.com/
+URL:https://aceofcupsbar.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b5660a40330f568c0e3f@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Bo Staloch (Folk rock) @ A&R Music Bar
+LOCATION:A&R Music Bar\, Arena District\, OH
+DESCRIPTION:A&R Music Bar (Arena District\, 400 cap)\nDraw: Up-and-coming\
+ nFront-row odds: 5/5 Walk-up rail\nCheck doors and showtime: https://prom
+ owestlive.com/our-venues/a-and-r-music-bar
+URL:https://promowestlive.com/our-venues/a-and-r-music-bar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1cd2c47ae85fef975f62@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Dogpark @ A&R Music Bar
+LOCATION:A&R Music Bar\, Arena District\, OH
+DESCRIPTION:A&R Music Bar (Arena District\, 400 cap)\nDraw: Local\nFront-r
+ ow odds: 5/5 Walk-up rail\nCheck doors and showtime: https://promowestliv
+ e.com/our-venues/a-and-r-music-bar
+URL:https://promowestlive.com/our-venues/a-and-r-music-bar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:01401a4ab2fd4e9d80bd@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Shoreline (Emo / punk) @ Ace of Cups
+LOCATION:Ace of Cups\, Old North\, OH
+DESCRIPTION:with Super Sometimes\, Leisure Hour\nAce of Cups (Old North\, 
+ 300 cap)\nDraw: Local\nFront-row odds: 5/5 Walk-up rail\nCheck doors and 
+ showtime: https://aceofcupsbar.com/
+URL:https://aceofcupsbar.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a79fd57ae471958e4506@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270301
+SUMMARY:The Guy Who Didn't Like Musicals (Musical) @ MadLab
+LOCATION:MadLab\, Downtown\, OH
+DESCRIPTION:Imagine Productions\nMadLab (Downtown\, 70 cap)\nFront-row odd
+ s: 4/5 Pick row A\nRuns through 2027-02-28\nCheck doors and showtime: htt
+ ps://www.madlab.net/
+URL:https://www.madlab.net/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:599af0dd81c2bb0e7631@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Richard Finger (Electronic (bass)) @ Skully's Music Diner
+LOCATION:Skully's Music Diner\, Short North\, OH
+DESCRIPTION:with JIQUI\, Path\nSkully's Music Diner (Short North\, 1\,100 
+ cap)\nDraw: Up-and-coming\nFront-row odds: 4/5 Doors-early rail\nCheck do
+ ors and showtime: https://skullys.org/
+URL:https://skullys.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe8315c344b672e8f010@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Chelsea Cutler (Pop) @ Newport Music Hall
+LOCATION:Newport Music Hall\, Campus\, OH
+DESCRIPTION:with googly eyes\nNewport Music Hall (Campus\, 1\,700 cap)\nDr
+ aw: Established\nFront-row odds: 3/5 Line up for it\nCheck doors and show
+ time: https://promowestlive.com/
+URL:https://promowestlive.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:113cf737cc6cf32d2774@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270304
+SUMMARY:The Great Gatsby (Musical) @ Ohio Theatre
+LOCATION:Ohio Theatre\, Downtown\, OH
+DESCRIPTION:Broadway in Columbus\nOhio Theatre (Downtown\, 2\,800 cap)\nFr
+ ont-row odds: 2/5 Win the on-sale\nRuns through 2027-03-03\nCheck doors a
+ nd showtime: https://columbus.broadway.com/
+URL:https://columbus.broadway.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:16aa32691e405f8038ee@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Youth Fountain (Pop punk) @ Rumba Cafe
+LOCATION:Rumba Cafe\, Clintonville\, OH
+DESCRIPTION:Rumba Cafe (Clintonville\, 200 cap)\nDraw: Up-and-coming\nFron
+ t-row odds: 5/5 Walk-up rail\nCheck doors and showtime: https://www.colum
+ busrumbacafe.com/
+URL:https://www.columbusrumbacafe.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:33cd2c55aafa80049865@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:★ Alan Walker (EDM) @ KEMBA Live!
+LOCATION:KEMBA Live!\, Arena District\, OH
+DESCRIPTION:KEMBA Live! (Arena District\, 2\,200 cap)\nBig act\, small roo
+ m\nDraw: Big name\nFront-row odds: 3/5 Line up for it\nCheck doors and sh
+ owtime: https://promowestlive.com/columbus/kemba-live
+URL:https://promowestlive.com/columbus/kemba-live
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6af46fbac9b0339c4a7b@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Mike Viola (Power pop) @ Rumba Cafe
+LOCATION:Rumba Cafe\, Clintonville\, OH
+DESCRIPTION:Rumba Cafe (Clintonville\, 200 cap)\nDraw: Up-and-coming\nFron
+ t-row odds: 5/5 Walk-up rail\nCheck doors and showtime: https://www.colum
+ busrumbacafe.com/
+URL:https://www.columbusrumbacafe.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c218e1cc46f9b5a529c2@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Hadestown: Teen Edition (Musical) @ Matesich Theater (St. Charles)
+LOCATION:Matesich Theater (St. Charles)\, Columbus (Sunbury Rd)\, OH
+DESCRIPTION:St. Charles Preparatory Academy\nMatesich Theater (St. Charles
+ ) (Columbus (Sunbury Rd)\, 400 cap)\nFront-row odds: 4/5 Pick row A\nRuns
+  through 2027-02-28\nCheck doors and showtime: https://www.broadwayworld.
+ com/columbus/regionalshows/MATESICH-THEATER
+URL:https://www.broadwayworld.com/columbus/regionalshows/MATESICH-THEATER
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8b3cf9092d0c1ed06bea@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:★ LFO (Pop (boy band)) @ Rumba Cafe
+LOCATION:Rumba Cafe\, Clintonville\, OH
+DESCRIPTION:with O-Town\nRumba Cafe (Clintonville\, 200 cap)\nBig act\, sm
+ all room\nDraw: Established\nFront-row odds: 5/5 Walk-up rail\nCheck door
+ s and showtime: https://www.columbusrumbacafe.com/
+URL:https://www.columbusrumbacafe.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4893efefdef12334d67e@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Liquid Stranger (Electronic (bass)) @ Newport Music Hall
+LOCATION:Newport Music Hall\, Campus\, OH
+DESCRIPTION:with Sully\, Chozen\nNewport Music Hall (Campus\, 1\,700 cap)\
+ nDraw: Established\nFront-row odds: 3/5 Line up for it\nCheck doors and s
+ howtime: https://promowestlive.com/
+URL:https://promowestlive.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0f22ad1f08edb6161bb0@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Aubory Bugg (Singer-songwriter) @ Rumba Cafe
+LOCATION:Rumba Cafe\, Clintonville\, OH
+DESCRIPTION:Rumba Cafe (Clintonville\, 200 cap)\nDraw: Local\nFront-row od
+ ds: 5/5 Walk-up rail\nCheck doors and showtime: https://www.columbusrumba
+ cafe.com/
+URL:https://www.columbusrumbacafe.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eeb2c68738f426d2e050@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:BERTHA: Grateful Drag (Tribute: Grateful Dead) @ Skully's Music Di
+ ner
+LOCATION:Skully's Music Diner\, Short North\, OH
+DESCRIPTION:Skully's Music Diner (Short North\, 1\,100 cap)\nDraw: Local\n
+ Front-row odds: 4/5 Doors-early rail\nCheck doors and showtime: https://s
+ kullys.org/
+URL:https://skullys.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b12fa489ae4983c03f19@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270301
+SUMMARY:La Fanciulla del West (Opera) @ Southern Theatre
+LOCATION:Southern Theatre\, Downtown\, OH
+DESCRIPTION:Opera Columbus\nSouthern Theatre (Downtown\, 925 cap)\nFront-r
+ ow odds: 2/5 Win the on-sale\nRuns through 2027-02-28\nCheck doors and sh
+ owtime: https://www.capa.com/
+URL:https://www.capa.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fca1dd1edbad784be494@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270301
+SUMMARY:The Lightning Thief (Musical) @ Davidson Theatre (Riffe Center)
+LOCATION:Davidson Theatre (Riffe Center)\, Downtown\, OH
+DESCRIPTION:Columbus Children's Theatre\nDavidson Theatre (Riffe Center) (
+ Downtown\, 900 cap)\nFront-row odds: 2/5 Win the on-sale\nRuns through 20
+ 27-02-28\nCheck doors and showtime: https://www.capa.com/
+URL:https://www.capa.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:92adaaf6f193bff48b46@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270315
+SUMMARY:Bye Bye Birdie (Musical) @ Gallery Players at the JCC
+LOCATION:Gallery Players at the JCC\, Bexley\, OH
+DESCRIPTION:Gallery Players\nGallery Players at the JCC (Bexley\, 250 cap)
+ \nFront-row odds: 4/5 Pick row A\nRuns through 2027-03-14\nCheck doors an
+ d showtime: https://columbusjcc.org/?p=654
+URL:https://columbusjcc.org/?p=654
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:317a5cd8b047e4d576eb@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270315
+SUMMARY:John Proctor Is the Villain (Play) @ CATCO Studio One (Riffe Cente
+ r)
+LOCATION:CATCO Studio One (Riffe Center)\, Downtown\, OH
+DESCRIPTION:Contemporary Theatre of Ohio\nCATCO Studio One (Riffe Center) 
+ (Downtown\, 230 cap)\nFront-row odds: 4/5 Pick row A\nRuns through 2027-0
+ 3-14\nCheck doors and showtime: https://www.catco.org/
+URL:https://www.catco.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:934cfadb15047919825d@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Tate Butts @ A&R Music Bar
+LOCATION:A&R Music Bar\, Arena District\, OH
+DESCRIPTION:A&R Music Bar (Arena District\, 400 cap)\nDraw: Local\nFront-r
+ ow odds: 5/5 Walk-up rail\nCheck doors and showtime: https://promowestliv
+ e.com/our-venues/a-and-r-music-bar
+URL:https://promowestlive.com/our-venues/a-and-r-music-bar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:64a76a59137814626b76@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Babyfxce E (Hip-hop) @ KEMBA Live!
+LOCATION:KEMBA Live!\, Arena District\, OH
+DESCRIPTION:KEMBA Live! (Arena District\, 2\,200 cap)\nDraw: Up-and-coming
+ \nFront-row odds: 3/5 Line up for it\nCheck doors and showtime: https://p
+ romowestlive.com/columbus/kemba-live
+URL:https://promowestlive.com/columbus/kemba-live
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0ec42fe8776fbf4e07e2@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:ALLEYCVT (Electronic (bass)) @ KEMBA Live!
+LOCATION:KEMBA Live!\, Arena District\, OH
+DESCRIPTION:with SIPPY\, Lucky\nKEMBA Live! (Arena District\, 2\,200 cap)\
+ nDraw: Up-and-coming\nFront-row odds: 3/5 Line up for it\nCheck doors and
+  showtime: https://promowestlive.com/columbus/kemba-live
+URL:https://promowestlive.com/columbus/kemba-live
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:65434a0a3b098ba3aa8b@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Kaitlin Butts (Alt-country) @ A&R Music Bar
+LOCATION:A&R Music Bar\, Arena District\, OH
+DESCRIPTION:A&R Music Bar (Arena District\, 400 cap)\nDraw: Up-and-coming\
+ nFront-row odds: 5/5 Walk-up rail\nCheck doors and showtime: https://prom
+ owestlive.com/our-venues/a-and-r-music-bar
+URL:https://promowestlive.com/our-venues/a-and-r-music-bar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:752582b9786e45f41765@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270312
+SUMMARY:Romeo and Juliet (Play) @ Thurber Theatre (OSU Drake Center)
+LOCATION:Thurber Theatre (OSU Drake Center)\, Campus\, OH
+DESCRIPTION:Ohio State Dept. of Theatre\nThurber Theatre (OSU Drake Center
+ ) (Campus\, 400 cap)\nFront-row odds: 4/5 Pick row A\nRuns through 2027-0
+ 3-11\nCheck doors and showtime: https://theatreandfilm.osu.edu/production
+ s/2026-2027-theatre-season
+URL:https://theatreandfilm.osu.edu/productions/2026-2027-theatre-season
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d350c93a8e1a04ba4535@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270308
+SUMMARY:The Bacchae (Play) @ Eisner Center (Denison University)
+LOCATION:Eisner Center (Denison University)\, Granville\, OH
+DESCRIPTION:Denison University Theatre\nEisner Center (Denison University)
+  (Granville\, 250 cap)\nFront-row odds: 4/5 Pick row A\nRuns through 2027
+ -03-07\nCheck doors and showtime: https://denison.edu/series/theatre-prod
+ uctions
+URL:https://denison.edu/series/theatre-productions
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9ac1fcd2eb9ecc08e473@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270315
+SUMMARY:High School Musical Jr. (Musical) @ Hilliard Arts Center
+LOCATION:Hilliard Arts Center\, Hilliard\, OH
+DESCRIPTION:Hilliard Arts Council\nHilliard Arts Center (Hilliard\, 150 ca
+ p)\nFront-row odds: 4/5 Pick row A\nRuns through 2027-03-14\nCheck doors 
+ and showtime: https://www.hilliardartscouncil.org/
+URL:https://www.hilliardartscouncil.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8a98edfb7bfb196d5d05@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Sammy Rae & The Friends (Soul / pop) @ KEMBA Live!
+LOCATION:KEMBA Live!\, Arena District\, OH
+DESCRIPTION:KEMBA Live! (Arena District\, 2\,200 cap)\nDraw: Established\n
+ Front-row odds: 3/5 Line up for it\nCheck doors and showtime: https://pro
+ mowestlive.com/columbus/kemba-live
+URL:https://promowestlive.com/columbus/kemba-live
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f01f8bb30c79e868bb40@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Way Dynamic @ Ace of Cups
+LOCATION:Ace of Cups\, Old North\, OH
+DESCRIPTION:Ace of Cups (Old North\, 300 cap)\nDraw: Local\nFront-row odds
+ : 5/5 Walk-up rail\nCheck doors and showtime: https://aceofcupsbar.com/
+URL:https://aceofcupsbar.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:82c3e0d1a9c3c2bfd41e@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Earth to Eve (Indie rock) @ Rumba Cafe
+LOCATION:Rumba Cafe\, Clintonville\, OH
+DESCRIPTION:Rumba Cafe (Clintonville\, 200 cap)\nDraw: Local\nFront-row od
+ ds: 5/5 Walk-up rail\nCheck doors and showtime: https://www.columbusrumba
+ cafe.com/
+URL:https://www.columbusrumbacafe.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:14d596306d00125d33a0@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Games We Play (Pop punk) @ The KING of CLUBS
+LOCATION:The KING of CLUBS\, Northland\, OH
+DESCRIPTION:with Bears in Trees\nThe KING of CLUBS (Northland\, 850 cap)\n
+ Draw: Up-and-coming\nFront-row odds: 4/5 Doors-early rail\nCheck doors an
+ d showtime: https://www.tkoc.live/
+URL:https://www.tkoc.live/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c7f3c8f7ab4f6cd7fc8e@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:MICO (Pop punk) @ Newport Music Hall
+LOCATION:Newport Music Hall\, Campus\, OH
+DESCRIPTION:Newport Music Hall (Campus\, 1\,700 cap)\nDraw: Up-and-coming\
+ nFront-row odds: 3/5 Line up for it\nCheck doors and showtime: https://pr
+ omowestlive.com/
+URL:https://promowestlive.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6a7819f792f6f2c09096@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270412
+SUMMARY:The Producers (Musical) @ Short North Stage (Garden Theater)
+LOCATION:Short North Stage (Garden Theater)\, Short North\, OH
+DESCRIPTION:Short North Stage\nShort North Stage (Garden Theater) (Short N
+ orth\, 400 cap)\nFront-row odds: 4/5 Pick row A\nRuns through 2027-04-11\
+ nCheck doors and showtime: https://www.shortnorthstage.org/
+URL:https://www.shortnorthstage.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3ea7ac97a3381ab0159d@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Valencia Grace (Indie pop) @ Rumba Cafe
+LOCATION:Rumba Cafe\, Clintonville\, OH
+DESCRIPTION:Rumba Cafe (Clintonville\, 200 cap)\nDraw: Local\nFront-row od
+ ds: 5/5 Walk-up rail\nCheck doors and showtime: https://www.columbusrumba
+ cafe.com/
+URL:https://www.columbusrumbacafe.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:67e42872550284e089f8@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Kash'd Out (Reggae rock) @ Woodlands Tavern
+LOCATION:Woodlands Tavern\, Grandview\, OH
+DESCRIPTION:with Cydeways\, A-Mac\nWoodlands Tavern (Grandview\, 300 cap)\
+ nDraw: Up-and-coming\nFront-row odds: 5/5 Walk-up rail\nCheck doors and s
+ howtime: http://woodlandstavern.com/
+URL:http://woodlandstavern.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3398f7316627c1fd4e91@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Level Up (Electronic (dubstep)) @ Newport Music Hall
+LOCATION:Newport Music Hall\, Campus\, OH
+DESCRIPTION:with Costa\nNewport Music Hall (Campus\, 1\,700 cap)\nDraw: Up
+ -and-coming\nFront-row odds: 3/5 Line up for it\nCheck doors and showtime
+ : https://promowestlive.com/
+URL:https://promowestlive.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:89b90cd206e6b3bb66fd@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:THAO (Indie rock) @ Skully's Music Diner
+LOCATION:Skully's Music Diner\, Short North\, OH
+DESCRIPTION:Skully's Music Diner (Short North\, 1\,100 cap)\nDraw: Up-and-
+ coming\nFront-row odds: 4/5 Doors-early rail\nCheck doors and showtime: h
+ ttps://skullys.org/
+URL:https://skullys.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d8431eaa658f1c1ce431@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:comehelpglo @ The KING of CLUBS
+LOCATION:The KING of CLUBS\, Northland\, OH
+DESCRIPTION:The KING of CLUBS (Northland\, 850 cap)\nDraw: Local\nFront-ro
+ w odds: 4/5 Doors-early rail\nCheck doors and showtime: https://www.tkoc.
+ live/
+URL:https://www.tkoc.live/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a452a43204bc6204d6ec@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Brendan James (Singer-songwriter) @ Rumba Cafe
+LOCATION:Rumba Cafe\, Clintonville\, OH
+DESCRIPTION:Rumba Cafe (Clintonville\, 200 cap)\nDraw: Up-and-coming\nFron
+ t-row odds: 5/5 Walk-up rail\nCheck doors and showtime: https://www.colum
+ busrumbacafe.com/
+URL:https://www.columbusrumbacafe.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1e76ac421cfd315a3b1@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Cory Branan (Alt-country) @ Natalie's Grandview
+LOCATION:Natalie's Grandview\, Grandview\, OH
+DESCRIPTION:Natalie's Grandview (Grandview\, 300 cap)\nDraw: Up-and-coming
+ \nFront-row odds: 4/5 Grab the front table\nCheck doors and showtime: htt
+ ps://nataliesgrandview.com/
+URL:https://nataliesgrandview.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:474ca25a5abe96bdd116@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:DeathbyRomy (Dark pop) @ Skully's Music Diner
+LOCATION:Skully's Music Diner\, Short North\, OH
+DESCRIPTION:Skully's Music Diner (Short North\, 1\,100 cap)\nDraw: Up-and-
+ coming\nFront-row odds: 4/5 Doors-early rail\nCheck doors and showtime: h
+ ttps://skullys.org/
+URL:https://skullys.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7abd6638ffb37561d9e0@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Brooke Alexx (Pop) @ Woodlands Tavern
+LOCATION:Woodlands Tavern\, Grandview\, OH
+DESCRIPTION:Woodlands Tavern (Grandview\, 300 cap)\nDraw: Local\nFront-row
+  odds: 5/5 Walk-up rail\nCheck doors and showtime: http://woodlandstavern
+ .com/
+URL:http://woodlandstavern.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:674e926e0a76531edf98@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:The Dollyrots (Pop punk) @ Rumba Cafe
+LOCATION:Rumba Cafe\, Clintonville\, OH
+DESCRIPTION:Rumba Cafe (Clintonville\, 200 cap)\nDraw: Up-and-coming\nFron
+ t-row odds: 5/5 Walk-up rail\nCheck doors and showtime: https://www.colum
+ busrumbacafe.com/
+URL:https://www.columbusrumbacafe.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fb8f642ff06c690b7a56@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270405
+SUMMARY:Stage Kiss (Play) @ Curtain Players
+LOCATION:Curtain Players\, Galena\, OH
+DESCRIPTION:Curtain Players\nCurtain Players (Galena\, 100 cap)\nFront-row
+  odds: 4/5 Pick row A\nRuns through 2027-04-04\nCheck doors and showtime:
+  https://www.curtainplayers.org/
+URL:https://www.curtainplayers.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:abf2d68dd6ee5d1d950f@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Michelle Branch (Pop rock) @ KEMBA Live!
+LOCATION:KEMBA Live!\, Arena District\, OH
+DESCRIPTION:KEMBA Live! (Arena District\, 2\,200 cap)\nDraw: Established\n
+ Front-row odds: 3/5 Line up for it\nCheck doors and showtime: https://pro
+ mowestlive.com/columbus/kemba-live
+URL:https://promowestlive.com/columbus/kemba-live
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2decb75f6b3aa83115e5@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Niall Horan (Pop) @ Nationwide Arena
+LOCATION:Nationwide Arena\, Arena District\, OH
+DESCRIPTION:Nationwide Arena (Arena District\, 20\,000 cap)\nDraw: Star\nF
+ ront-row odds: 1/5 Hard mode\nCheck doors and showtime: http://nationwide
+ arena.com
+URL:http://nationwidearena.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ae123077071dba0e88a6@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Vandenberg (Hard rock) @ The KING of CLUBS
+LOCATION:The KING of CLUBS\, Northland\, OH
+DESCRIPTION:with Vinnie Moore\, Marco Mendoza\nThe KING of CLUBS (Northlan
+ d\, 850 cap)\nDraw: Up-and-coming\nFront-row odds: 4/5 Doors-early rail\n
+ Check doors and showtime: https://www.tkoc.live/
+URL:https://www.tkoc.live/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ad2b85882fd760e9c1d6@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Jack & Jack (Pop) @ Skully's Music Diner
+LOCATION:Skully's Music Diner\, Short North\, OH
+DESCRIPTION:Skully's Music Diner (Short North\, 1\,100 cap)\nDraw: Up-and-
+ coming\nFront-row odds: 4/5 Doors-early rail\nCheck doors and showtime: h
+ ttps://skullys.org/
+URL:https://skullys.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a8ca781517d8671ae298@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Public Image Ltd (Post-punk) @ Newport Music Hall
+LOCATION:Newport Music Hall\, Campus\, OH
+DESCRIPTION:with Plague Vendor\nNewport Music Hall (Campus\, 1\,700 cap)\n
+ Draw: Established\nFront-row odds: 3/5 Line up for it\nCheck doors and sh
+ owtime: https://promowestlive.com/
+URL:https://promowestlive.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:70b5be1bf5ee7fdddfe3@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Radio Free Alice (Indie rock) @ A&R Music Bar
+LOCATION:A&R Music Bar\, Arena District\, OH
+DESCRIPTION:A&R Music Bar (Arena District\, 400 cap)\nDraw: Up-and-coming\
+ nFront-row odds: 5/5 Walk-up rail\nCheck doors and showtime: https://prom
+ owestlive.com/our-venues/a-and-r-music-bar
+URL:https://promowestlive.com/our-venues/a-and-r-music-bar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1a3f63d525f4a66a8fd8@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:LSDREAM (Electronic (bass)) @ KEMBA Live!
+LOCATION:KEMBA Live!\, Arena District\, OH
+DESCRIPTION:with Distinct Motive\nKEMBA Live! (Arena District\, 2\,200 cap
+ )\nDraw: Up-and-coming\nFront-row odds: 3/5 Line up for it\nCheck doors a
+ nd showtime: https://promowestlive.com/columbus/kemba-live
+URL:https://promowestlive.com/columbus/kemba-live
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ac674b1a1cb8b68f710e@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Ninth Key @ A&R Music Bar
+LOCATION:A&R Music Bar\, Arena District\, OH
+DESCRIPTION:A&R Music Bar (Arena District\, 400 cap)\nDraw: Local\nFront-r
+ ow odds: 5/5 Walk-up rail\nCheck doors and showtime: https://promowestliv
+ e.com/our-venues/a-and-r-music-bar
+URL:https://promowestlive.com/our-venues/a-and-r-music-bar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d20fd62eb2b04805140c@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:almost a.m. @ Ace of Cups
+LOCATION:Ace of Cups\, Old North\, OH
+DESCRIPTION:with moony\nAce of Cups (Old North\, 300 cap)\nDraw: Local\nFr
+ ont-row odds: 5/5 Walk-up rail\nCheck doors and showtime: https://aceofcu
+ psbar.com/
+URL:https://aceofcupsbar.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0aac173bb175b37db1a5@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:MC4D @ A&R Music Bar
+LOCATION:A&R Music Bar\, Arena District\, OH
+DESCRIPTION:A&R Music Bar (Arena District\, 400 cap)\nDraw: Local\nFront-r
+ ow odds: 5/5 Walk-up rail\nCheck doors and showtime: https://promowestliv
+ e.com/our-venues/a-and-r-music-bar
+URL:https://promowestlive.com/our-venues/a-and-r-music-bar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5521c808ea2e77951d33@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:★ The Lemonheads (Alt rock) @ Rumba Cafe
+LOCATION:Rumba Cafe\, Clintonville\, OH
+DESCRIPTION:Rumba Cafe (Clintonville\, 200 cap)\nBig act\, small room\nDra
+ w: Established\nFront-row odds: 5/5 Walk-up rail\nCheck doors and showtim
+ e: https://www.columbusrumbacafe.com/
+URL:https://www.columbusrumbacafe.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9c5e587b7f7f575e2eac@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Gvllow (Darkwave / post-punk) @ The KING of CLUBS
+LOCATION:The KING of CLUBS\, Northland\, OH
+DESCRIPTION:with Dark Thoughts\, Haywire\nThe KING of CLUBS (Northland\, 8
+ 50 cap)\nDraw: Up-and-coming\nFront-row odds: 4/5 Doors-early rail\nCheck
+  doors and showtime: https://www.tkoc.live/
+URL:https://www.tkoc.live/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d8bb825d9efdcae762b5@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Tiffany Day (Pop) @ Newport Music Hall
+LOCATION:Newport Music Hall\, Campus\, OH
+DESCRIPTION:Newport Music Hall (Campus\, 1\,700 cap)\nDraw: Up-and-coming\
+ nFront-row odds: 3/5 Line up for it\nCheck doors and showtime: https://pr
+ omowestlive.com/
+URL:https://promowestlive.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9a06db4bd75f1c5f4783@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Alex Sampson (Pop) @ A&R Music Bar
+LOCATION:A&R Music Bar\, Arena District\, OH
+DESCRIPTION:A&R Music Bar (Arena District\, 400 cap)\nDraw: Up-and-coming\
+ nFront-row odds: 5/5 Walk-up rail\nCheck doors and showtime: https://prom
+ owestlive.com/our-venues/a-and-r-music-bar
+URL:https://promowestlive.com/our-venues/a-and-r-music-bar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5530f7a4f3619106aebe@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270412
+SUMMARY:'Art' (Play) @ Abbey Theater of Dublin
+LOCATION:Abbey Theater of Dublin\, Dublin\, OH
+DESCRIPTION:Abbey Theater of Dublin\nAbbey Theater of Dublin (Dublin\, 200
+  cap)\nFront-row odds: 4/5 Pick row A\nRuns through 2027-04-11\nCheck doo
+ rs and showtime: https://dublinohiousa.gov/abbey-theater/upcoming-shows/
+URL:https://dublinohiousa.gov/abbey-theater/upcoming-shows/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3805582b13ffe5861bed@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+SUMMARY:My Fair Lady (Musical) @ Southern Theatre
+LOCATION:Southern Theatre\, Downtown\, OH
+DESCRIPTION:Butterfly Guild\nSouthern Theatre (Downtown\, 925 cap)\nFront-
+ row odds: 2/5 Win the on-sale\nRuns through 2027-04-04\nCheck doors and s
+ howtime: https://www.capa.com/
+URL:https://www.capa.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bb0568586b0119f52179@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:TWRP (Funk / synth-pop) @ The Bluestone
+LOCATION:The Bluestone\, Downtown\, OH
+DESCRIPTION:with Jazz Emu\nThe Bluestone (Downtown\, 1\,000 cap)\nDraw: Up
+ -and-coming\nFront-row odds: 4/5 Doors-early rail\nCheck doors and showti
+ me: https://liveatthebluestone.com/
+URL:https://liveatthebluestone.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9aee8db3dd927320d3ea@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270425
+SUMMARY:The You Kind of You (Play) @ CATCO Studio One (Riffe Center)
+LOCATION:CATCO Studio One (Riffe Center)\, Downtown\, OH
+DESCRIPTION:Columbus Children's Theatre\nCATCO Studio One (Riffe Center) (
+ Downtown\, 230 cap)\nFront-row odds: 4/5 Pick row A\nRuns through 2027-04
+ -24\nCheck doors and showtime: https://www.catco.org/
+URL:https://www.catco.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bd12eeae7f314f65e59d@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Alex Cameron (Synth-pop) @ Ace of Cups
+LOCATION:Ace of Cups\, Old North\, OH
+DESCRIPTION:Ace of Cups (Old North\, 300 cap)\nDraw: Up-and-coming\nFront-
+ row odds: 5/5 Walk-up rail\nCheck doors and showtime: https://aceofcupsba
+ r.com/
+URL:https://aceofcupsbar.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:01d15ccf4874edf93b46@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:brakence (Alt-pop) @ KEMBA Live!
+LOCATION:KEMBA Live!\, Arena District\, OH
+DESCRIPTION:KEMBA Live! (Arena District\, 2\,200 cap)\nDraw: Up-and-coming
+ \nFront-row odds: 3/5 Line up for it\nCheck doors and showtime: https://p
+ romowestlive.com/columbus/kemba-live
+URL:https://promowestlive.com/columbus/kemba-live
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5fc27247310f03f00398@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Dylan Gossett (Americana) @ KEMBA Live!
+LOCATION:KEMBA Live!\, Arena District\, OH
+DESCRIPTION:with Leon Majcen\nKEMBA Live! (Arena District\, 2\,200 cap)\nD
+ raw: Established\nFront-row odds: 3/5 Line up for it\nCheck doors and sho
+ wtime: https://promowestlive.com/columbus/kemba-live
+URL:https://promowestlive.com/columbus/kemba-live
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b9945198ac46dd917202@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270418
+SUMMARY:The Bedridden Prince (Play) @ OSU Drake Center Blackbox
+LOCATION:OSU Drake Center Blackbox\, Campus\, OH
+DESCRIPTION:Ohio State Dept. of Theatre\nOSU Drake Center Blackbox (Campus
+ \, 100 cap)\nFront-row odds: 4/5 Pick row A\nRuns through 2027-04-17\nChe
+ ck doors and showtime: https://theatreandfilm.osu.edu/productions/2026-20
+ 27-theatre-season
+URL:https://theatreandfilm.osu.edu/productions/2026-2027-theatre-season
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1611a69197cbc4aac665@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Fenne Lily (Indie folk) @ Ace of Cups
+LOCATION:Ace of Cups\, Old North\, OH
+DESCRIPTION:Ace of Cups (Old North\, 300 cap)\nDraw: Up-and-coming\nFront-
+ row odds: 5/5 Walk-up rail\nCheck doors and showtime: https://aceofcupsba
+ r.com/
+URL:https://aceofcupsbar.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1d21f12fed304fbd0089@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270418
+SUMMARY:Seussical (Musical) @ Eisner Center (Denison University)
+LOCATION:Eisner Center (Denison University)\, Granville\, OH
+DESCRIPTION:Denison University Theatre\nEisner Center (Denison University)
+  (Granville\, 250 cap)\nFront-row odds: 4/5 Pick row A\nRuns through 2027
+ -04-17\nCheck doors and showtime: https://denison.edu/series/theatre-prod
+ uctions
+URL:https://denison.edu/series/theatre-productions
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e78e1e58e95613b0e1b6@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Hotel Mira (Indie rock) @ Rumba Cafe
+LOCATION:Rumba Cafe\, Clintonville\, OH
+DESCRIPTION:Rumba Cafe (Clintonville\, 200 cap)\nDraw: Up-and-coming\nFron
+ t-row odds: 5/5 Walk-up rail\nCheck doors and showtime: https://www.colum
+ busrumbacafe.com/
+URL:https://www.columbusrumbacafe.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a80b302c40f3fa1e38c5@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:The White Buffalo (Americana) @ A&R Music Bar
+LOCATION:A&R Music Bar\, Arena District\, OH
+DESCRIPTION:A&R Music Bar (Arena District\, 400 cap)\nDraw: Established\nF
+ ront-row odds: 5/5 Walk-up rail\nCheck doors and showtime: https://promow
+ estlive.com/our-venues/a-and-r-music-bar
+URL:https://promowestlive.com/our-venues/a-and-r-music-bar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e69b95166fd7cf308b76@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Noga Erez (Electropop) @ Newport Music Hall
+LOCATION:Newport Music Hall\, Campus\, OH
+DESCRIPTION:Newport Music Hall (Campus\, 1\,700 cap)\nDraw: Up-and-coming\
+ nFront-row odds: 3/5 Line up for it\nCheck doors and showtime: https://pr
+ omowestlive.com/
+URL:https://promowestlive.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3c07f7318ab316c53689@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270425
+SUMMARY:Into the Woods (Musical) @ Otterbein University Theatre
+LOCATION:Otterbein University Theatre\, Westerville\, OH
+DESCRIPTION:Otterbein University Theatre\nOtterbein University Theatre (We
+ sterville\, 400 cap)\nFront-row odds: 4/5 Pick row A\nRuns through 2027-0
+ 4-24\nCheck doors and showtime: https://www.otterbein.edu/theatre-perform
+ ances/
+URL:https://www.otterbein.edu/theatre-performances/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2323d403f71320ba7362@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270419
+SUMMARY:Beetlejuice (Musical) @ Ohio Theatre
+LOCATION:Ohio Theatre\, Downtown\, OH
+DESCRIPTION:Broadway in Columbus\nOhio Theatre (Downtown\, 2\,800 cap)\nFr
+ ont-row odds: 2/5 Win the on-sale\nRuns through 2027-04-18\nCheck doors a
+ nd showtime: https://columbus.broadway.com/
+URL:https://columbus.broadway.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6058b08d66a21f54d22a@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270426
+SUMMARY:Steel Magnolias (Play) @ Hilliard Arts Center
+LOCATION:Hilliard Arts Center\, Hilliard\, OH
+DESCRIPTION:Hilliard Arts Council\nHilliard Arts Center (Hilliard\, 150 ca
+ p)\nFront-row odds: 4/5 Pick row A\nRuns through 2027-04-25\nCheck doors 
+ and showtime: https://www.hilliardartscouncil.org/
+URL:https://www.hilliardartscouncil.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:176d5784d4b29646b564@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270419
+SUMMARY:The Shining (Opera) @ Palace Theatre
+LOCATION:Palace Theatre\, Downtown\, OH
+DESCRIPTION:Opera Columbus\nPalace Theatre (Downtown\, 2\,827 cap)\nFront-
+ row odds: 2/5 Win the on-sale\nRuns through 2027-04-18\nCheck doors and s
+ howtime: https://www.capa.com/
+URL:https://www.capa.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:01fb559552cde0f50e8c@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:We Three (Pop rock) @ A&R Music Bar
+LOCATION:A&R Music Bar\, Arena District\, OH
+DESCRIPTION:A&R Music Bar (Arena District\, 400 cap)\nDraw: Up-and-coming\
+ nFront-row odds: 5/5 Walk-up rail\nCheck doors and showtime: https://prom
+ owestlive.com/our-venues/a-and-r-music-bar
+URL:https://promowestlive.com/our-venues/a-and-r-music-bar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8262edd7a4bfe7a7436b@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Cigarettes @ Sunset (Synth-pop) @ The Bluestone
+LOCATION:The Bluestone\, Downtown\, OH
+DESCRIPTION:The Bluestone (Downtown\, 1\,000 cap)\nDraw: Up-and-coming\nFr
+ ont-row odds: 4/5 Doors-early rail\nCheck doors and showtime: https://liv
+ eatthebluestone.com/
+URL:https://liveatthebluestone.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1d49501e545efb28734b@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:The Last Revel (Folk rock) @ Woodlands Tavern
+LOCATION:Woodlands Tavern\, Grandview\, OH
+DESCRIPTION:Woodlands Tavern (Grandview\, 300 cap)\nDraw: Local\nFront-row
+  odds: 5/5 Walk-up rail\nCheck doors and showtime: http://woodlandstavern
+ .com/
+URL:http://woodlandstavern.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3b2b20b6e2def5fb6648@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Ricky Montgomery (Indie pop) @ KEMBA Live!
+LOCATION:KEMBA Live!\, Arena District\, OH
+DESCRIPTION:KEMBA Live! (Arena District\, 2\,200 cap)\nDraw: Established\n
+ Front-row odds: 3/5 Line up for it\nCheck doors and showtime: https://pro
+ mowestlive.com/columbus/kemba-live
+URL:https://promowestlive.com/columbus/kemba-live
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e3292fbf118941f10776@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Bryan Andrews @ A&R Music Bar
+LOCATION:A&R Music Bar\, Arena District\, OH
+DESCRIPTION:A&R Music Bar (Arena District\, 400 cap)\nDraw: Local\nFront-r
+ ow odds: 5/5 Walk-up rail\nCheck doors and showtime: https://promowestliv
+ e.com/our-venues/a-and-r-music-bar
+URL:https://promowestlive.com/our-venues/a-and-r-music-bar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e65852729c33278b20b1@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:The Dead South (Bluegrass) @ KEMBA Live!
+LOCATION:KEMBA Live!\, Arena District\, OH
+DESCRIPTION:with Amigo the Devil\nKEMBA Live! (Arena District\, 2\,200 cap
+ )\nDraw: Established\nFront-row odds: 3/5 Line up for it\nCheck doors and
+  showtime: https://promowestlive.com/columbus/kemba-live
+URL:https://promowestlive.com/columbus/kemba-live
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8e23be11f3d0eaeb962b@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Alex Warren (Pop) @ Nationwide Arena
+LOCATION:Nationwide Arena\, Arena District\, OH
+DESCRIPTION:with Bebe Stockwell\nNationwide Arena (Arena District\, 20\,00
+ 0 cap)\nDraw: Big name\nFront-row odds: 1/5 Hard mode\nCheck doors and sh
+ owtime: http://nationwidearena.com
+URL:http://nationwidearena.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:36f87d3c77b13d09f19c@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Haiden Henderson (Indie rock) @ A&R Music Bar
+LOCATION:A&R Music Bar\, Arena District\, OH
+DESCRIPTION:A&R Music Bar (Arena District\, 400 cap)\nDraw: Up-and-coming\
+ nFront-row odds: 5/5 Walk-up rail\nCheck doors and showtime: https://prom
+ owestlive.com/our-venues/a-and-r-music-bar
+URL:https://promowestlive.com/our-venues/a-and-r-music-bar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7454509ae85e5b57d80a@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:The Neighbourhood (Alt rock) @ Schottenstein Center
+LOCATION:Schottenstein Center\, Campus\, OH
+DESCRIPTION:Schottenstein Center (Campus\, 18\,809 cap)\nDraw: Big name\nF
+ ront-row odds: 1/5 Hard mode\nCheck doors and showtime: https://www.schot
+ tensteincenter.com/
+URL:https://www.schottensteincenter.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b160e8475ac06e8004b4@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Beach Bunny (Indie rock) @ Newport Music Hall
+LOCATION:Newport Music Hall\, Campus\, OH
+DESCRIPTION:with Daisy Grenade\nNewport Music Hall (Campus\, 1\,700 cap)\n
+ Draw: Established\nFront-row odds: 3/5 Line up for it\nCheck doors and sh
+ owtime: https://promowestlive.com/
+URL:https://promowestlive.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f04f2a994dde62393abc@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Koo Koo (Kids' dance pop) @ A&R Music Bar
+LOCATION:A&R Music Bar\, Arena District\, OH
+DESCRIPTION:A&R Music Bar (Arena District\, 400 cap)\nDraw: Up-and-coming\
+ nFront-row odds: 5/5 Walk-up rail\nCheck doors and showtime: https://prom
+ owestlive.com/our-venues/a-and-r-music-bar
+URL:https://promowestlive.com/our-venues/a-and-r-music-bar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ef179faaa8bf768d4aab@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270517
+SUMMARY:Where the Mountain Meets the Sea (Play) @ CATCO Studio Two (Riffe 
+ Center)
+LOCATION:CATCO Studio Two (Riffe Center)\, Downtown\, OH
+DESCRIPTION:Contemporary Theatre of Ohio\nCATCO Studio Two (Riffe Center) 
+ (Downtown\, 180 cap)\nFront-row odds: 4/5 Pick row A\nRuns through 2027-0
+ 5-16\nCheck doors and showtime: https://www.catco.org/
+URL:https://www.catco.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2aa8ef635cd4f2634b96@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:The Dead Daisies (Hard rock) @ The KING of CLUBS
+LOCATION:The KING of CLUBS\, Northland\, OH
+DESCRIPTION:The KING of CLUBS (Northland\, 850 cap)\nDraw: Up-and-coming\n
+ Front-row odds: 4/5 Doors-early rail\nCheck doors and showtime: https://w
+ ww.tkoc.live/
+URL:https://www.tkoc.live/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b3b59bd79489a61fbbec@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Babes In Canyon @ Woodlands Tavern
+LOCATION:Woodlands Tavern\, Grandview\, OH
+DESCRIPTION:Woodlands Tavern (Grandview\, 300 cap)\nDraw: Local\nFront-row
+  odds: 5/5 Walk-up rail\nCheck doors and showtime: http://woodlandstavern
+ .com/
+URL:http://woodlandstavern.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:13a0897cf0b1eed5486b@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Lizzy McAlpine (Singer-songwriter) @ Palace Theatre
+LOCATION:Palace Theatre\, Downtown\, OH
+DESCRIPTION:with Sydney Ross Mitchell\nPalace Theatre (Downtown\, 2\,827 c
+ ap)\nDraw: Big name\nFront-row odds: 2/5 Win the on-sale\nCheck doors and
+  showtime: https://www.capa.com/
+URL:https://www.capa.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:921876a0744824e94c45@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270523
+SUMMARY:Ain't No Mo' (Play) @ CATCO Studio One (Riffe Center)
+LOCATION:CATCO Studio One (Riffe Center)\, Downtown\, OH
+DESCRIPTION:Available Light Theatre\nCATCO Studio One (Riffe Center) (Down
+ town\, 230 cap)\nFront-row odds: 4/5 Pick row A\nRuns through 2027-05-22\
+ nCheck doors and showtime: https://www.catco.org/
+URL:https://www.catco.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:421fc98ae9bced86c558@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Lizzy McAlpine (Singer-songwriter) @ Palace Theatre
+LOCATION:Palace Theatre\, Downtown\, OH
+DESCRIPTION:with Sydney Ross Mitchell\nPalace Theatre (Downtown\, 2\,827 c
+ ap)\nDraw: Big name\nFront-row odds: 2/5 Win the on-sale\nCheck doors and
+  showtime: https://www.capa.com/
+URL:https://www.capa.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ca048f80194199538e19@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:Angine de Poitrine (Experimental rock) @ KEMBA Live!
+LOCATION:KEMBA Live!\, Arena District\, OH
+DESCRIPTION:KEMBA Live! (Arena District\, 2\,200 cap)\nDraw: Up-and-coming
+ \nFront-row odds: 3/5 Line up for it\nCheck doors and showtime: https://p
+ romowestlive.com/columbus/kemba-live
+URL:https://promowestlive.com/columbus/kemba-live
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1fd6ade11384b6245359@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270524
+SUMMARY:Catch Me If You Can (Musical) @ Curtain Players
+LOCATION:Curtain Players\, Galena\, OH
+DESCRIPTION:Curtain Players\nCurtain Players (Galena\, 100 cap)\nFront-row
+  odds: 4/5 Pick row A\nRuns through 2027-05-23\nCheck doors and showtime:
+  https://www.curtainplayers.org/
+URL:https://www.curtainplayers.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3de0a3782990433e489f@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270517
+SUMMARY:Lost in Yonkers (Play) @ Licking County Players Theatre
+LOCATION:Licking County Players Theatre\, Newark\, OH
+DESCRIPTION:Licking County Players\nLicking County Players Theatre (Newark
+ \, 120 cap)\nFront-row odds: 4/5 Pick row A\nRuns through 2027-05-16\nChe
+ ck doors and showtime: https://www.lcplayers.com/
+URL:https://www.lcplayers.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4eab5b18f27c190194ef@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:Mei Semones (Jazz-pop) @ Ace of Cups
+LOCATION:Ace of Cups\, Old North\, OH
+DESCRIPTION:Ace of Cups (Old North\, 300 cap)\nDraw: Up-and-coming\nFront-
+ row odds: 5/5 Walk-up rail\nCheck doors and showtime: https://aceofcupsba
+ r.com/
+URL:https://aceofcupsbar.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d521bf089ad6c9b63c74@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270527
+SUMMARY:The Crucible (Play) @ Roundtown Players
+LOCATION:Roundtown Players\, Circleville\, OH
+DESCRIPTION:Roundtown Players\nRoundtown Players (Circleville\, 120 cap)\n
+ Front-row odds: 4/5 Pick row A\nRuns through 2027-05-26\nCheck doors and 
+ showtime: https://www.broadwayworld.com/columbus/regionalshows/ROUNDTOWN-
+ PLAYERS
+URL:https://www.broadwayworld.com/columbus/regionalshows/ROUNDTOWN-PLAYERS
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8d64db777a1a243fb29a@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270524
+SUMMARY:Leopoldstadt (Play) @ Gallery Players at the JCC
+LOCATION:Gallery Players at the JCC\, Bexley\, OH
+DESCRIPTION:Gallery Players\nGallery Players at the JCC (Bexley\, 250 cap)
+ \nFront-row odds: 4/5 Pick row A\nRuns through 2027-05-23\nCheck doors an
+ d showtime: https://columbusjcc.org/?p=654
+URL:https://columbusjcc.org/?p=654
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7fe836b6b0537b31c8b0@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Mark Twain Tonight! (Richard Thomas) (Play) @ Palace Theatre
+LOCATION:Palace Theatre\, Downtown\, OH
+DESCRIPTION:CAPA\nPalace Theatre (Downtown\, 2\,827 cap)\nFront-row odds: 
+ 2/5 Win the on-sale\nCheck doors and showtime: https://www.capa.com/
+URL:https://www.capa.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0bdbb0b55ed1ae5d1698@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Snotty Nose Rez Kids (Hip-hop) @ Ace of Cups
+LOCATION:Ace of Cups\, Old North\, OH
+DESCRIPTION:Ace of Cups (Old North\, 300 cap)\nDraw: Up-and-coming\nFront-
+ row odds: 5/5 Walk-up rail\nCheck doors and showtime: https://aceofcupsba
+ r.com/
+URL:https://aceofcupsbar.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:43d611295bfb22ebc031@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270524
+SUMMARY:The Phantom of the Opera (Musical) @ Ohio Theatre
+LOCATION:Ohio Theatre\, Downtown\, OH
+DESCRIPTION:Broadway in Columbus\nOhio Theatre (Downtown\, 2\,800 cap)\nFr
+ ont-row odds: 2/5 Win the on-sale\nRuns through 2027-05-23\nCheck doors a
+ nd showtime: https://columbus.broadway.com/
+URL:https://columbus.broadway.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9f53d7fd058d1524f96e@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270614
+SUMMARY:Mean Girls (Musical) @ Short North Stage (Garden Theater)
+LOCATION:Short North Stage (Garden Theater)\, Short North\, OH
+DESCRIPTION:Short North Stage\nShort North Stage (Garden Theater) (Short N
+ orth\, 400 cap)\nFront-row odds: 4/5 Pick row A\nRuns through 2027-06-13\
+ nCheck doors and showtime: https://www.shortnorthstage.org/
+URL:https://www.shortnorthstage.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:82e6ef28bb533aac1184@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:John Michael Howell (Pop) @ The Bluestone
+LOCATION:The Bluestone\, Downtown\, OH
+DESCRIPTION:The Bluestone (Downtown\, 1\,000 cap)\nDraw: Up-and-coming\nFr
+ ont-row odds: 4/5 Doors-early rail\nCheck doors and showtime: https://liv
+ eatthebluestone.com/
+URL:https://liveatthebluestone.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9cbcfdc749345680a540@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:BUNT. (Electronic (house)) @ KEMBA Live!
+LOCATION:KEMBA Live!\, Arena District\, OH
+DESCRIPTION:KEMBA Live! (Arena District\, 2\,200 cap)\nDraw: Established\n
+ Front-row odds: 3/5 Line up for it\nCheck doors and showtime: https://pro
+ mowestlive.com/columbus/kemba-live
+URL:https://promowestlive.com/columbus/kemba-live
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:852c8d34d798ba822e2c@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:Queens of the Stone Age (Rock) @ Nationwide Arena
+LOCATION:Nationwide Arena\, Arena District\, OH
+DESCRIPTION:with Pixies\, Wheelchair Sports Camp\nNationwide Arena (Arena 
+ District\, 20\,000 cap)\nDraw: Star\nFront-row odds: 1/5 Hard mode\nCheck
+  doors and showtime: http://nationwidearena.com
+URL:http://nationwidearena.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:421add3ef2056e4bbdb2@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Blondshell (Indie rock) @ Newport Music Hall
+LOCATION:Newport Music Hall\, Campus\, OH
+DESCRIPTION:Newport Music Hall (Campus\, 1\,700 cap)\nDraw: Up-and-coming\
+ nFront-row odds: 3/5 Line up for it\nCheck doors and showtime: https://pr
+ omowestlive.com/
+URL:https://promowestlive.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5bb8ebde22752e90cf70@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270531
+SUMMARY:Company (Musical) @ Van Fleet Theatre (Columbus Performing Arts Ce
+ nter)
+LOCATION:Van Fleet Theatre (Columbus Performing Arts Center)\, Olde Towne 
+ East\, OH
+DESCRIPTION:Imagine Productions\nVan Fleet Theatre (Columbus Performing Ar
+ ts Center) (Olde Towne East\, 250 cap)\nFront-row odds: 4/5 Pick row A\nR
+ uns through 2027-05-30\nCheck doors and showtime: https://www.cpacoh.org/
+URL:https://www.cpacoh.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:139f75c9952500ca2f9c@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270621
+SUMMARY:Arsenic and Old Lace (Play) @ Schiller Park Amphitheatre (Actors' 
+ Theatre)
+LOCATION:Schiller Park Amphitheatre (Actors' Theatre)\, German Village\, O
+ H
+DESCRIPTION:Actors' Theatre of Columbus\nSchiller Park Amphitheatre (Actor
+ s' Theatre) (German Village\, 500 cap)\nFront-row odds: 4/5 Pick row A\nR
+ uns through 2027-06-20\nCheck doors and showtime: https://theactorstheatr
+ e.org/
+URL:https://theactorstheatre.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2b2fb4f123a057800927@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Xana (Alt-pop) @ Newport Music Hall
+LOCATION:Newport Music Hall\, Campus\, OH
+DESCRIPTION:Newport Music Hall (Campus\, 1\,700 cap)\nDraw: Up-and-coming\
+ nFront-row odds: 3/5 Line up for it\nCheck doors and showtime: https://pr
+ omowestlive.com/
+URL:https://promowestlive.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8422c7183f57051f5b25@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Two Friends (Electronic (dance pop)) @ KEMBA Live!
+LOCATION:KEMBA Live!\, Arena District\, OH
+DESCRIPTION:KEMBA Live! (Arena District\, 2\,200 cap)\nDraw: Established\n
+ Front-row odds: 3/5 Line up for it\nCheck doors and showtime: https://pro
+ mowestlive.com/columbus/kemba-live
+URL:https://promowestlive.com/columbus/kemba-live
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0e841ddc6466bc242fc1@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270614
+SUMMARY:Jumanji: The Unauthorized Parody Musical (Musical) @ Hilliard Arts
+  Center
+LOCATION:Hilliard Arts Center\, Hilliard\, OH
+DESCRIPTION:Hilliard Arts Council\nHilliard Arts Center (Hilliard\, 150 ca
+ p)\nFront-row odds: 4/5 Pick row A\nRuns through 2027-06-13\nCheck doors 
+ and showtime: https://www.hilliardartscouncil.org/
+URL:https://www.hilliardartscouncil.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2f21ba7891348ae248aa@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270621
+SUMMARY:Hell's Kitchen (Musical) @ Ohio Theatre
+LOCATION:Ohio Theatre\, Downtown\, OH
+DESCRIPTION:Broadway in Columbus\nOhio Theatre (Downtown\, 2\,800 cap)\nFr
+ ont-row odds: 2/5 Win the on-sale\nRuns through 2027-06-20\nCheck doors a
+ nd showtime: https://columbus.broadway.com/
+URL:https://columbus.broadway.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:46e874ef726aade14ed8@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Def Leppard (Hard rock) @ Schottenstein Center
+LOCATION:Schottenstein Center\, Campus\, OH
+DESCRIPTION:with Goo Goo Dolls\, The Struts\nSchottenstein Center (Campus\
+ , 18\,809 cap)\nDraw: Star\nFront-row odds: 1/5 Hard mode\nCheck doors an
+ d showtime: https://www.schottensteincenter.com/
+URL:https://www.schottensteincenter.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:688691b34935112273c8@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:ROSIE @ The KING of CLUBS
+LOCATION:The KING of CLUBS\, Northland\, OH
+DESCRIPTION:with Enuff Z'Nuff\, X-Rated Cowboys\nThe KING of CLUBS (Northl
+ and\, 850 cap)\nDraw: Local\nFront-row odds: 4/5 Doors-early rail\nCheck 
+ doors and showtime: https://www.tkoc.live/
+URL:https://www.tkoc.live/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c6687f27357d143f3335@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270712
+SUMMARY:Jekyll & Hyde (Musical) @ Hilliard Arts Center
+LOCATION:Hilliard Arts Center\, Hilliard\, OH
+DESCRIPTION:Hilliard Arts Council\nHilliard Arts Center (Hilliard\, 150 ca
+ p)\nFront-row odds: 4/5 Pick row A\nRuns through 2027-07-11\nCheck doors 
+ and showtime: https://www.hilliardartscouncil.org/
+URL:https://www.hilliardartscouncil.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d914a2722b033092ec53@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270802
+SUMMARY:Vanity Fair (Play) @ Schiller Park Amphitheatre (Actors' Theatre)
+LOCATION:Schiller Park Amphitheatre (Actors' Theatre)\, German Village\, O
+ H
+DESCRIPTION:Actors' Theatre of Columbus\nSchiller Park Amphitheatre (Actor
+ s' Theatre) (German Village\, 500 cap)\nFront-row odds: 4/5 Pick row A\nR
+ uns through 2027-08-01\nCheck doors and showtime: https://theactorstheatr
+ e.org/
+URL:https://theactorstheatre.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c114299f0e8cc87a629f@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:Greta Van Fleet (Rock) @ Nationwide Arena
+LOCATION:Nationwide Arena\, Arena District\, OH
+DESCRIPTION:with Portugal. The Man\, Sun Room\nNationwide Arena (Arena Dis
+ trict\, 20\,000 cap)\nDraw: Big name\nFront-row odds: 1/5 Hard mode\nChec
+ k doors and showtime: http://nationwidearena.com
+URL:http://nationwidearena.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:25cbf2b27914716f5e0f@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270816
+SUMMARY:Wicked (Musical) @ Ohio Theatre
+LOCATION:Ohio Theatre\, Downtown\, OH
+DESCRIPTION:Broadway in Columbus\nOhio Theatre (Downtown\, 2\,800 cap)\nFr
+ ont-row odds: 2/5 Win the on-sale\nRuns through 2027-08-15\nCheck doors a
+ nd showtime: https://columbus.broadway.com/
+URL:https://columbus.broadway.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:350272960c28df9e6332@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270830
+SUMMARY:9 to 5 (Musical) @ Van Fleet Theatre (Columbus Performing Arts Cen
+ ter)
+LOCATION:Van Fleet Theatre (Columbus Performing Arts Center)\, Olde Towne 
+ East\, OH
+DESCRIPTION:Imagine Productions\nVan Fleet Theatre (Columbus Performing Ar
+ ts Center) (Olde Towne East\, 250 cap)\nFront-row odds: 4/5 Pick row A\nR
+ uns through 2027-08-29\nCheck doors and showtime: https://www.cpacoh.org/
+URL:https://www.cpacoh.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:58102f41ee9876664d1c@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:★ Leon Bridges (R&B / soul) @ KEMBA Live!
+LOCATION:KEMBA Live!\, Arena District\, OH
+DESCRIPTION:with Peter Cat Recording Co.\nKEMBA Live! (Arena District\, 2\
+ ,200 cap)\nBig act\, small room\nDraw: Big name\nFront-row odds: 3/5 Line
+  up for it\nCheck doors and showtime: https://promowestlive.com/columbus/
+ kemba-live
+URL:https://promowestlive.com/columbus/kemba-live
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:21022af0de4f595f1187@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:★ Fontaines D.C. (Post-punk) @ KEMBA Live!
+LOCATION:KEMBA Live!\, Arena District\, OH
+DESCRIPTION:with Iceage\nKEMBA Live! (Arena District\, 2\,200 cap)\nBig ac
+ t\, small room\nDraw: Big name\nFront-row odds: 3/5 Line up for it\nCheck
+  doors and showtime: https://promowestlive.com/columbus/kemba-live
+URL:https://promowestlive.com/columbus/kemba-live
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a4cc4b7f083b8ed619ca@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Hilary Duff (Pop) @ Schottenstein Center
+LOCATION:Schottenstein Center\, Campus\, OH
+DESCRIPTION:with Dashboard Confessional\nSchottenstein Center (Campus\, 18
+ \,809 cap)\nDraw: Big name\nFront-row odds: 1/5 Hard mode\nCheck doors an
+ d showtime: https://www.schottensteincenter.com/
+URL:https://www.schottensteincenter.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fc9d76c729e780c442c9@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271115
+SUMMARY:Titanic (Ensemble Version) (Musical) @ Abbey Theater of Dublin
+LOCATION:Abbey Theater of Dublin\, Dublin\, OH
+DESCRIPTION:Abbey Theater of Dublin\nAbbey Theater of Dublin (Dublin\, 200
+  cap)\nFront-row odds: 4/5 Pick row A\nRuns through 2027-11-14\nCheck doo
+ rs and showtime: https://dublinohiousa.gov/abbey-theater/upcoming-shows/
+URL:https://dublinohiousa.gov/abbey-theater/upcoming-shows/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f19a651643936b7b74a7@railfinder
+DTSTAMP:20261118T041745Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271122
+SUMMARY:The Prom (Musical) @ Van Fleet Theatre (Columbus Performing Arts C
+ enter)
+LOCATION:Van Fleet Theatre (Columbus Performing Arts Center)\, Olde Towne 
+ East\, OH
+DESCRIPTION:Imagine Productions\nVan Fleet Theatre (Columbus Performing Ar
+ ts Center) (Olde Towne East\, 250 cap)\nFront-row odds: 4/5 Pick row A\nR
+ uns through 2027-11-21\nCheck doors and showtime: https://www.cpacoh.org/
+URL:https://www.cpacoh.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
