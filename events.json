@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-19",
+ "updated": "2026-11-23",
  "source": "JamBase venue calendars, PNC Broadway in Columbus, CAPA, Opera Columbus, Short North Stage, CATCO, Abbey Theater, Gallery Players, Columbus Theatre News community theater calendar, Denison University, BroadwayWorld regional listings, Columbus Symphony, ProMusica, BalletMet",
  "venues": {
   "rumba": {
@@ -358,91 +358,30 @@
    "cap": 2477,
    "tier": "theater",
    "url": "https://wexarts.org/"
+  },
+  "laboom": {
+   "name": "La Boom Columbus",
+   "area": "Northland",
+   "cap": 1500,
+   "tier": "hall",
+   "url": "https://www.jambase.com/concerts/finder?location=Columbus%2C%20OH%2C%20USA"
+  },
+  "hollywood": {
+   "name": "Hollywood Casino Columbus",
+   "area": "West Side",
+   "cap": 1500,
+   "tier": "theater",
+   "url": "https://www.hollywoodcolumbus.com/"
+  },
+  "otherworld": {
+   "name": "Otherworld",
+   "area": "East Side",
+   "cap": 500,
+   "tier": "club",
+   "url": "https://www.otherworld.com/columbus"
   }
  },
  "events": [
-  {
-   "d": "2026-11-06",
-   "e": "2026-11-22",
-   "a": "The Best Christmas Pageant Ever",
-   "s": "Little Theatre Off Broadway",
-   "v": "brookpark",
-   "c": "theater",
-   "g": "Play"
-  },
-  {
-   "d": "2026-11-07",
-   "a": "Eureka Day",
-   "s": "Contemporary Theatre of Ohio",
-   "v": "catco2",
-   "c": "theater",
-   "e": "2026-11-22",
-   "g": "Play"
-  },
-  {
-   "d": "2026-11-13",
-   "e": "2026-11-22",
-   "a": "La Cage aux Folles",
-   "s": "Imagine Productions",
-   "v": "vanfleet",
-   "c": "theater",
-   "g": "Musical"
-  },
-  {
-   "d": "2026-11-13",
-   "e": "2026-11-20",
-   "a": "The Importance of Being Earnest",
-   "s": "Ohio State Dept. of Theatre",
-   "v": "thurber",
-   "c": "theater",
-   "g": "Play"
-  },
-  {
-   "d": "2026-11-19",
-   "a": "Ax and the Hatchetmen",
-   "s": "",
-   "v": "skullys",
-   "c": "music",
-   "g": "Indie rock",
-   "p": 2
-  },
-  {
-   "d": "2026-11-19",
-   "a": "Cory Grinder and the Playboy Scouts",
-   "s": "",
-   "v": "charlies",
-   "c": "music",
-   "g": "Honky-tonk",
-   "p": 1
-  },
-  {
-   "d": "2026-11-19",
-   "a": "Dar Williams",
-   "s": "",
-   "v": "woodlands",
-   "c": "music",
-   "g": "Folk",
-   "p": 3,
-   "big": 1
-  },
-  {
-   "d": "2026-11-19",
-   "a": "Finding Nemo Jr.",
-   "s": "Abbey Theater youth production",
-   "v": "abbey",
-   "c": "theater",
-   "e": "2026-11-22",
-   "g": "Musical"
-  },
-  {
-   "d": "2026-11-19",
-   "a": "Ha Ha Tonka",
-   "s": "",
-   "v": "rumba",
-   "c": "music",
-   "g": "Indie folk",
-   "p": 2
-  },
   {
    "d": "2026-11-19",
    "a": "Hairspray",
@@ -451,238 +390,6 @@
    "c": "theater",
    "e": "2026-12-27",
    "g": "Musical"
-  },
-  {
-   "d": "2026-11-19",
-   "a": "Jkyl & Hyde",
-   "s": "",
-   "v": "forum",
-   "c": "music",
-   "g": "Electronic (bass)",
-   "p": 2
-  },
-  {
-   "d": "2026-11-19",
-   "e": "2026-11-22",
-   "a": "Rock of Ages",
-   "s": "Otterbein University Theatre",
-   "v": "otterbein",
-   "c": "theater",
-   "g": "Musical"
-  },
-  {
-   "d": "2026-11-19",
-   "a": "STS9",
-   "s": "",
-   "v": "newport",
-   "c": "music",
-   "g": "Electronic / jam",
-   "p": 3
-  },
-  {
-   "d": "2026-11-19",
-   "a": "Sir Woman",
-   "s": "SNACKTIME",
-   "v": "ar",
-   "c": "music",
-   "g": "Soul",
-   "p": 2
-  },
-  {
-   "d": "2026-11-19",
-   "a": "Yum Yum",
-   "s": "",
-   "v": "summit",
-   "c": "music",
-   "g": "Genre unconfirmed",
-   "p": 1
-  },
-  {
-   "d": "2026-11-20",
-   "a": "Aaron Lee Tasjan",
-   "s": "",
-   "v": "rumba",
-   "c": "music",
-   "g": "Americana / glam rock",
-   "p": 2
-  },
-  {
-   "d": "2026-11-20",
-   "a": "Columbus Symphony: Verdi's Requiem",
-   "s": "Rossen Milanov, conductor; Ann Toomey, Alice Chung, Moises Salazar, Richard Ollarsaba; Columbus Symphony Chorus",
-   "v": "ohio",
-   "c": "music",
-   "g": "Classical (choral)"
-  },
-  {
-   "d": "2026-11-20",
-   "a": "Daily Bread",
-   "s": "Vincent Antone",
-   "v": "kemba",
-   "c": "music",
-   "g": "Electronic (hip-hop beats)",
-   "p": 2
-  },
-  {
-   "d": "2026-11-20",
-   "a": "Hot Freaks",
-   "s": "Thesaurus Rex",
-   "v": "ace",
-   "c": "music",
-   "g": "Genre unconfirmed",
-   "p": 1
-  },
-  {
-   "d": "2026-11-20",
-   "a": "Los Tigres del Norte",
-   "s": "",
-   "v": "palace",
-   "c": "music",
-   "g": "Norteño",
-   "p": 5
-  },
-  {
-   "d": "2026-11-20",
-   "a": "Matt Hansen",
-   "s": "",
-   "v": "ar",
-   "c": "music",
-   "g": "Pop",
-   "p": 2
-  },
-  {
-   "d": "2026-11-20",
-   "a": "Meredith Marks",
-   "s": "",
-   "v": "bluestone",
-   "c": "music",
-   "g": "DJ set",
-   "p": 2
-  },
-  {
-   "d": "2026-11-20",
-   "e": "2026-11-22",
-   "a": "Ordinary Woman",
-   "s": "BalletMet, CAPA and ODD Continent (world premiere)",
-   "v": "davidson",
-   "c": "theater",
-   "g": "Musical"
-  },
-  {
-   "d": "2026-11-20",
-   "a": "Red Wanting Blue",
-   "s": "Cousin Simple",
-   "v": "newport",
-   "c": "music",
-   "g": "Rock",
-   "p": 2
-  },
-  {
-   "d": "2026-11-21",
-   "a": "Carriers",
-   "s": "",
-   "v": "rumba",
-   "c": "music",
-   "g": "Indie rock",
-   "p": 1
-  },
-  {
-   "d": "2026-11-21",
-   "a": "Columbus Symphony: Verdi's Requiem",
-   "s": "Rossen Milanov, conductor; Ann Toomey, Alice Chung, Moises Salazar, Richard Ollarsaba; Columbus Symphony Chorus",
-   "v": "ohio",
-   "c": "music",
-   "g": "Classical (choral)"
-  },
-  {
-   "d": "2026-11-21",
-   "a": "DJ Joshua Ruiz",
-   "s": "",
-   "v": "forum",
-   "c": "music",
-   "g": "DJ set",
-   "p": 1
-  },
-  {
-   "d": "2026-11-21",
-   "a": "GHOSTWOMAN",
-   "s": "",
-   "v": "woodlands",
-   "c": "music",
-   "g": "Psych rock",
-   "p": 2
-  },
-  {
-   "d": "2026-11-21",
-   "a": "Kompany",
-   "s": "HVDES",
-   "v": "skullys",
-   "c": "music",
-   "g": "Electronic (dubstep)",
-   "p": 2
-  },
-  {
-   "d": "2026-11-21",
-   "a": "The Last Waltz Tribute",
-   "s": "",
-   "v": "newport",
-   "c": "music",
-   "g": "Tribute: The Band",
-   "p": 1
-  },
-  {
-   "d": "2026-11-21",
-   "a": "The Surfrajettes",
-   "s": "",
-   "v": "natalies",
-   "c": "music",
-   "g": "Surf rock",
-   "p": 1
-  },
-  {
-   "d": "2026-11-21",
-   "a": "Wish You Were Here",
-   "s": "",
-   "v": "kemba",
-   "c": "music",
-   "g": "Tribute: Pink Floyd",
-   "p": 1
-  },
-  {
-   "d": "2026-11-22",
-   "a": "Chrissy Chlapecka",
-   "s": "",
-   "v": "woodlands",
-   "c": "music",
-   "g": "Pop",
-   "p": 2
-  },
-  {
-   "d": "2026-11-22",
-   "a": "Hoodoo Soul Band",
-   "s": "",
-   "v": "rumba",
-   "c": "music",
-   "g": "Funk / soul",
-   "p": 1
-  },
-  {
-   "d": "2026-11-22",
-   "a": "Mustard Plug",
-   "s": "",
-   "v": "rumba",
-   "c": "music",
-   "g": "Ska punk",
-   "p": 2
-  },
-  {
-   "d": "2026-11-22",
-   "a": "Streetlight Manifesto",
-   "s": "Hot Rod Circuit",
-   "v": "kemba",
-   "c": "music",
-   "g": "Ska punk",
-   "p": 3
   },
   {
    "d": "2026-11-23",
@@ -784,6 +491,24 @@
    "p": 2
   },
   {
+   "d": "2026-11-28",
+   "a": "ROA",
+   "s": "",
+   "v": "laboom",
+   "c": "music",
+   "g": "Reggaeton",
+   "p": 3
+  },
+  {
+   "d": "2026-11-29",
+   "a": "Ho Ngoc Ha",
+   "s": "",
+   "v": "hollywood",
+   "c": "music",
+   "g": "V-pop",
+   "p": 3
+  },
+  {
    "d": "2026-12-01",
    "a": "ILUKA",
    "s": "",
@@ -811,6 +536,15 @@
    "g": "Musical"
   },
   {
+   "d": "2026-12-02",
+   "a": "The Spooklights",
+   "s": "",
+   "v": "summit",
+   "c": "music",
+   "g": "Folk (Ozark / electronic)",
+   "p": 2
+  },
+  {
    "d": "2026-12-03",
    "e": "2026-12-05",
    "a": "A Christmas Carol",
@@ -827,6 +561,15 @@
    "c": "music",
    "g": "Indie folk",
    "p": 4
+  },
+  {
+   "d": "2026-12-03",
+   "a": "MashBit",
+   "s": "",
+   "v": "forum",
+   "c": "music",
+   "g": "Electronic (mashup DJ)",
+   "p": 2
   },
   {
    "d": "2026-12-03",
@@ -933,6 +676,15 @@
    "c": "music",
    "g": "Tribute: Journey",
    "p": 1
+  },
+  {
+   "d": "2026-12-05",
+   "a": "Jade Cicada",
+   "s": "",
+   "v": "otherworld",
+   "c": "music",
+   "g": "Electronic (bass)",
+   "p": 2
   },
   {
    "d": "2026-12-05",
@@ -1140,6 +892,14 @@
   },
   {
    "d": "2026-12-12",
+   "a": "Columbus Gay Men's Chorus: Holiday Concert",
+   "s": "Columbus Gay Men's Chorus, with brass",
+   "v": "davidson",
+   "c": "music",
+   "g": "Classical (choral)"
+  },
+  {
+   "d": "2026-12-12",
    "a": "Mellodose",
    "s": "",
    "v": "ace",
@@ -1171,6 +931,14 @@
    "v": "ohio",
    "c": "music",
    "g": "Ballet"
+  },
+  {
+   "d": "2026-12-13",
+   "a": "Columbus Gay Men's Chorus: Holiday Concert",
+   "s": "Columbus Gay Men's Chorus, with brass",
+   "v": "davidson",
+   "c": "music",
+   "g": "Classical (choral)"
   },
   {
    "d": "2026-12-13",
@@ -2855,6 +2623,15 @@
    "v": "kemba",
    "c": "music",
    "g": "Indie pop",
+   "p": 3
+  },
+  {
+   "d": "2027-04-23",
+   "a": "Natalie MacMaster & Donnell Leahy",
+   "s": "",
+   "v": "southern",
+   "c": "music",
+   "g": "Celtic (fiddle)",
    "p": 3
   },
   {
