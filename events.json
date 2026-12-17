@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-14",
-"source": "JamBase venue calendars, PNC Broadway in Columbus, CAPA, Opera Columbus, Short North Stage, CATCO, Abbey Theater, Gallery Players, Columbus Theatre News community theater calendar, Denison University, BroadwayWorld regional listings, Columbus Symphony, ProMusica, BalletMet, Chamber Music Columbus",
+"updated": "2026-12-17",
+"source": "JamBase venue calendars, PNC Broadway in Columbus, CAPA, Opera Columbus, Short North Stage, CATCO, Abbey Theater, Gallery Players, Columbus Theatre News community theater calendar, Denison University, BroadwayWorld regional listings, Columbus Symphony, ProMusica, BalletMet, Chamber Music Columbus, Banff Centre World Tour schedule",
 "venues": {
 "rumba": {
 "name": "Rumba Cafe",
@@ -2689,6 +2689,22 @@
 "p": 2
 },
 {
+"d": "2027-04-06",
+"a": "Banff Centre Mountain Film Festival World Tour",
+"s": "Night 1 of 3. Start time not confirmed (7 PM in 2026)",
+"v": "wexner",
+"c": "film",
+"g": "Film festival"
+},
+{
+"d": "2027-04-07",
+"a": "Banff Centre Mountain Film Festival World Tour",
+"s": "Night 2 of 3. Start time not confirmed (7 PM in 2026)",
+"v": "wexner",
+"c": "film",
+"g": "Film festival"
+},
+{
 "d": "2027-04-08",
 "a": "Dylan Gossett",
 "s": "Leon Majcen",
@@ -2714,6 +2730,14 @@
 "v": "osubox",
 "c": "theater",
 "g": "Play"
+},
+{
+"d": "2027-04-08",
+"a": "Banff Centre Mountain Film Festival World Tour",
+"s": "Night 3 of 3. Start time not confirmed (7 PM in 2026)",
+"v": "wexner",
+"c": "film",
+"g": "Film festival"
 },
 {
 "d": "2027-04-09",

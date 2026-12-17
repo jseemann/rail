@@ -31,7 +31,7 @@ def build(data, today):
         uid = hashlib.sha1(f'{e["d"]}|{e["a"]}|{e["v"]}'.encode()).hexdigest()[:20] + "@railfinder"
         desc = []
         if e["s"]:
-            desc.append(("" if e["c"] == "theater" else "with ") + e["s"])
+            desc.append(("with " if e["c"] == "music" else "") + e["s"])
         desc.append(f'{v["name"]} ({v["area"]}, {v["cap"]:,} cap)')
         if e.get("big"):
             desc.append("Big act, small room")
