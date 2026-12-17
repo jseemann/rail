@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Concerts, theater and film within 40 miles of downtown Columbus, rated by how realistic it is to get front row.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎸</text></svg>">
+<link rel="alternate" type="text/calendar" title="Rail Finder Columbus" href="rail-finder-columbus.ics">
+<title>Rail Finder Columbus</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: a running bill of shows, one line per night, each tagged with how close to the stage you can realistically get. */
+:root{
+  --bg:#f6f7f9; --surface:#ffffff; --ink:#14161c; --muted:#5d6370; --line:#dde0e6;
+  --accent:#d9480f; --accent-ink:#ffffff; --lamp:#f5b10a;
+  --t5:#1f9d55; --t4:#5aa02c; --t3:#c98a00; --t2:#d9620f; --t1:#c92a2a;
+  --display:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;
+  --body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1116; --surface:#171a21; --ink:#eceef2; --muted:#9aa1ad; --line:#2a2e38;
+  --accent:#ff7a3d; --accent-ink:#14161c; --lamp:#ffc83d;
+  --t5:#3ccf7a; --t4:#8fd14f; --t3:#f0b429; --t2:#ff8a3d; --t1:#ff6b6b; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1116; --surface:#171a21; --ink:#eceef2; --muted:#9aa1ad; --line:#2a2e38;
+  --accent:#ff7a3d; --accent-ink:#14161c; --lamp:#ffc83d;
+  --t5:#3ccf7a; --t4:#8fd14f; --t3:#f0b429; --t2:#ff8a3d; --t1:#ff6b6b; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 var(--body);margin:0}
+.wrap{max-width:900px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 64px}
+header h1{font:900 clamp(44px,9vw,78px)/.9 var(--display);letter-spacing:.01em;text-transform:uppercase;margin:0;text-wrap:balance}
+header h1 span{color:var(--accent)}
+.dek{color:var(--muted);max-width:60ch;margin:12px 0 0}
+.meta{font:12px/1.4 var(--mono);color:var(--muted);margin-top:10px}
+.controls{display:flex;flex-direction:column;gap:12px;margin:26px 0 8px;padding:16px;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.lbl{font:600 11px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);min-width:64px}
+.chip{font:500 13px/1 var(--body);padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:focus-visible,input:focus-visible,.star:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.dot{width:8px;height:8px;border-radius:50%;display:inline-block}
+input[type=search],select{font:14px var(--body);padding:9px 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+input[type=search]{flex:1;min-width:0}
+.count{font:12px var(--mono);color:var(--muted);margin:14px 2px}
+.month{font:900 28px/1 var(--display);text-transform:uppercase;letter-spacing:.02em;margin:30px 0 8px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+.ev{display:grid;grid-template-columns:62px minmax(0,1fr) auto;gap:14px;align-items:start;padding:12px 0;border-bottom:1px solid var(--line)}
+.date{font:600 13px/1.2 var(--mono);font-variant-numeric:tabular-nums;color:var(--muted)}
+.date b{display:block;font:900 26px/1 var(--display);color:var(--ink)}
+.art{font-weight:600;font-size:16px;line-height:1.3;overflow-wrap:anywhere}
+.sup{color:var(--muted);font-size:13px}
+.draw{color:var(--muted);margin-left:10px;font-weight:400;white-space:nowrap}
+.tag.big{background:var(--accent);color:var(--accent-ink)}
+.genre{display:inline-block;font:600 11px/1.3 var(--mono);letter-spacing:.02em;color:var(--accent);margin:2px 0 1px}
+.ven{font-size:13px;margin-top:2px}
+.ven a{color:var(--ink);text-decoration-color:var(--line);text-underline-offset:3px}
+.ven small{color:var(--muted);font:12px var(--mono)}
+.tag{display:inline-block;font:600 10px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;padding:3px 6px;border-radius:4px;background:var(--lamp);color:#14161c;margin-left:6px;vertical-align:2px}
+.right{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.meter{display:flex;gap:3px;align-items:flex-end}
+.meter i{width:7px;border-radius:2px;background:var(--line)}
+.meter i:nth-child(1){height:6px}.meter i:nth-child(2){height:9px}.meter i:nth-child(3){height:12px}.meter i:nth-child(4){height:15px}.meter i:nth-child(5){height:18px}
+.odds{font:600 11px/1.2 var(--body);text-align:right;white-space:nowrap}
+.star{background:none;border:0;cursor:pointer;font-size:20px;line-height:1;color:var(--line);padding:2px}
+.star[aria-pressed="true"]{color:var(--lamp)}
+.empty{padding:40px 0;color:var(--muted);text-align:center}
+.play{margin-top:48px}
+.play h2{font:900 34px/1 var(--display);text-transform:uppercase;margin:0 0 12px}
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.tier{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.tier h3{margin:0;font:700 22px/1 var(--display);text-transform:uppercase;letter-spacing:.02em;display:flex;align-items:center;gap:8px}
+.tier p{margin:0;font-size:14px;color:var(--muted)}
+.tier .who{font:12px var(--mono);color:var(--ink)}
+.foot{margin-top:28px;font-size:13px;color:var(--muted);max-width:65ch}
+.cal{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:20px 0 0;padding:16px;border-radius:10px;background:var(--accent);color:var(--accent-ink)}
+.cal h2{margin:0;font:900 26px/1 var(--display);text-transform:uppercase;letter-spacing:.02em;flex:1 1 220px}
+.cal h2 small{display:block;font:500 13px/1.4 var(--body);text-transform:none;letter-spacing:0;margin-top:4px;opacity:.9}
+.cal .btns{display:flex;flex-wrap:wrap;gap:8px}
+.cal a,.cal button{font:600 14px/1 var(--body);padding:11px 14px;border-radius:8px;text-decoration:none;cursor:pointer;border:2px solid var(--accent-ink);background:var(--accent-ink);color:var(--accent)}
+.cal a.alt,.cal button.alt{background:transparent;color:var(--accent-ink)}
+.cal a:focus-visible,.cal button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.cal code{flex-basis:100%;font:12px/1.4 var(--mono);overflow-wrap:anywhere;opacity:.9}
+@media (max-width:520px){.ev{grid-template-columns:48px minmax(0,1fr) auto;gap:10px}.date b{font-size:22px}.lbl{min-width:100%}}
+@media (prefers-reduced-motion:no-preference){.ev{transition:background .15s}.ev:hover{background:var(--surface)}}
+</style>
+
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Rail <span>Finder</span><br>Columbus</h1>
+    <p class="dek">Every show within 40 miles of downtown, from Nationwide Arena to a 200-cap bar, rated by how realistic it is to end up front row.</p>
+    <p class="meta" id="meta">Loading listings…</p>
+    <section class="cal" aria-label="Calendar feed">
+      <h2>📅 Get every show in your calendar<small>Subscribe once and it updates itself every week.</small></h2>
+      <div class="btns">
+        <a href="webcal://jseemann.github.io/rail/rail-finder-columbus.ics" target="_blank" rel="noopener">Subscribe</a>
+        <a class="alt" href="https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fjseemann.github.io%2Frail%2Frail-finder-columbus.ics" target="_blank" rel="noopener">Google Calendar</a>
+        <a class="alt" href="rail-finder-columbus.ics">.ics file</a>
+        <button class="alt" type="button" id="copyCal">Copy link</button>
+      </div>
+      <code>https://jseemann.github.io/rail/rail-finder-columbus.ics</code>
+    </section>
+  </header>
+
+  <section class="controls" aria-label="Filters">
+    <div class="row"><span class="lbl">Rail odds</span><div class="row" id="tierChips"></div></div>
+    <div class="row"><span class="lbl">When</span>
+      <button class="chip" data-range="7" aria-pressed="false">Next 7 days</button>
+      <button class="chip" data-range="30" aria-pressed="false">Next 30 days</button>
+      <button class="chip" data-range="0" aria-pressed="true">Everything</button>
+    </div>
+    <div class="row"><span class="lbl">Show</span>
+      <button class="chip" data-cat="all" aria-pressed="true">All</button>
+      <button class="chip" data-cat="music" aria-pressed="false">Music</button>
+      <button class="chip" data-cat="theater" aria-pressed="false">Theater</button>
+      <button class="chip" data-cat="film" aria-pressed="false">Film</button>
+      <button class="chip" id="bigOnly" aria-pressed="false">Big act, small room</button>
+      <button class="chip" id="watchOnly" aria-pressed="false">★ Watchlist</button>
+    </div>
+    <div class="row">
+      <input type="search" id="q" placeholder="Search artist, genre or venue" aria-label="Search artist, genre or venue">
+      <select id="sort" aria-label="Sort"><option value="date">Soonest first</option><option value="odds">Best rail odds first</option><option value="draw">Biggest draw first</option></select>
+    </div>
+  </section>
+
+  <p class="count" id="count"></p>
+  <main id="list"><p class="empty">Loading shows…</p></main>
+
+  <section class="play">
+    <h2>Front-row playbook</h2>
+    <div class="tiers" id="tiers"></div>
+    <p class="foot">Odds come from room size and ticket type, not the act. A buzzy artist at Newport behaves like an arena, and a Tuesday opener at KEMBA behaves like a bar. Listings come from venue calendars on JamBase, the CAPA and Broadway in Columbus seasons, and local theater companies (Short North Stage, CATCO, Gallery Players, the Abbey), plus film festivals and special film events, and refresh every Monday. Country, metal and Christian acts are left out. Draw (Local to Star) is a judgment of how big each act is, and "Big act, small room" marks an act playing a much smaller room than it usually does. Genres are tagged per act; a few small local acts are marked "genre unconfirmed". Always confirm date and doors on the venue's site before you go.</p>
+  </section>
+</div>
+
+<script>
+const TIERS = {
+  bar:      {odds:5, name:"Walk-up rail", color:"var(--t5)", tip:"150–400 cap, standing room. Arrive at doors and you are on the rail. For a buzzy act, 30 minutes early."},
+  listening:{odds:4, name:"Grab the front table", color:"var(--t4)", tip:"Seated tables at Natalie's. Front tables go first after on-sale, so buy early and request a front table."},
+  club:     {odds:4, name:"Doors-early rail", color:"var(--t4)", tip:"800–1,100 cap GA. Get in line 30–60 minutes before doors. Skip the merch table until after you're set."},
+  hall:     {odds:3, name:"Line up for it", color:"var(--t3)", tip:"1,700–2,200 GA floor (Newport, KEMBA). Sold-out shows mean 2–3 hours before doors; otherwise about an hour."},
+  stage:    {odds:4, name:"Pick row A", color:"var(--t4)", tip:"Small playhouses, 150–400 seats (Short North Stage, CATCO, Gallery Players at the JCC, the Abbey). Buy a few weeks out and the front row is usually still there."},
+  theater:  {odds:2, name:"Win the on-sale", color:"var(--t2)", tip:"Reserved seats. Row A goes in presales and fan clubs. The box office sometimes releases held seats close to the date."},
+  arena:    {odds:1, name:"Hard mode", color:"var(--t1)", tip:"GA pit means an all-day line or paid early entry. Reserved front rows go to presale, VIP packages or resale."}
+};
+const ORDER = ["bar","listening","club","stage","hall","theater","arena"];
+const DRAW = {1:"Local",2:"Up-and-coming",3:"Established",4:"Big name",5:"Star"};
+const state = {tiers:new Set(ORDER), range:0, cat:"all", q:"", sort:"date", watch:false, big:false};
+let DATA = null, WATCH = new Set();
+try { WATCH = new Set(JSON.parse(localStorage.getItem("rail-watch")||"[]")); } catch(e) {}
+const saveWatch = () => { try { localStorage.setItem("rail-watch", JSON.stringify([...WATCH])); } catch(e) {} };
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const today = new Date(); today.setHours(0,0,0,0);
+const parse = d => { const [y,m,dd] = d.split("-").map(Number); return new Date(y, m-1, dd); };
+const key = e => e.d+"|"+e.a+"|"+e.v;
+
+function meterDots(n){ return "●".repeat(n)+"○".repeat(5-n); }
+function meter(n, color){ let h=""; for(let i=1;i<=5;i++) h+=`<i style="${i<=n?`background:${color}`:""}"></i>`; return `<span class="meter" aria-hidden="true">${h}</span>`; }
+
+function buildChrome(){
+  const tc = document.getElementById("tierChips");
+  tc.innerHTML = ORDER.map(t => `<button class="chip" data-tier="${t}" aria-pressed="true"><span class="dot" style="background:${TIERS[t].color}"></span>${TIERS[t].name}</button>`).join("");
+  document.getElementById("tiers").innerHTML = ORDER.map(t => {
+    const vs = Object.values(DATA.venues).filter(v => v.tier===t).map(v => v.name).join(" · ");
+    return `<div class="tier"><h3>${meter(TIERS[t].odds,TIERS[t].color)}${TIERS[t].name}</h3><p>${TIERS[t].tip}</p><div class="who">${esc(vs)}</div></div>`;
+  }).join("");
+}
+
+function render(){
+  const q = state.q.trim().toLowerCase();
+  let rows = DATA.events.filter(e => {
+    const v = DATA.venues[e.v]; if(!v) return false;
+    const dt = parse(e.d), end = e.e ? parse(e.e) : dt; if(end < today) return false;
+    if(state.range && (dt - today)/864e5 > state.range) return false; // runs already open still pass
+    if(!state.tiers.has(v.tier)) return false;
+    if(state.cat!=="all" && e.c!==state.cat) return false;
+    if(state.watch && !WATCH.has(key(e))) return false;
+    if(state.big && !e.big) return false;
+    if(q && !(e.a+" "+e.s+" "+(e.g||"")+" "+v.name+" "+v.area).toLowerCase().includes(q)) return false;
+    return true;
+  });
+  const sd = e => { const d=parse(e.d); return d<today?today:d; };
+  if(state.sort==="date") rows.sort((a,b)=> sd(a)-sd(b) || a.a.localeCompare(b.a));
+  if(state.sort==="draw") rows.sort((a,b)=> (b.p||0)-(a.p||0) || a.d.localeCompare(b.d));
+  if(state.sort==="odds") rows.sort((a,b)=> TIERS[DATA.venues[b.v].tier].odds - TIERS[DATA.venues[a.v].tier].odds || a.d.localeCompare(b.d));
+  document.getElementById("count").textContent = `${rows.length} show${rows.length===1?"":"s"}`;
+  const list = document.getElementById("list");
+  if(!rows.length){ list.innerHTML = `<p class="empty">${state.watch?"Nothing on your watchlist matches. Tap ☆ on any show to add it.":"No shows match these filters."}</p>`; return; }
+  let html="", lastM="";
+  for(const e of rows){
+    const v = DATA.venues[e.v], t = TIERS[v.tier], start = parse(e.d), dt = start < today ? today : start;
+    const run = e.e ? (start < today ? "Now playing · " : "") + "through " + parse(e.e).toLocaleDateString("en-US",{month:"short",day:"numeric"}) : "";
+    const m = dt.toLocaleDateString("en-US",{month:"long",year:"numeric"});
+    if(state.sort==="date" && m!==lastM){ html += `<h2 class="month">${m}</h2>`; lastM=m; }
+    const days = Math.round((dt-today)/864e5);
+    const soon = days===0?"Tonight":days===1?"Tomorrow":"";
+    const k = key(e), w = WATCH.has(k);
+    html += `<article class="ev">
+      <div class="date"><b>${dt.getDate()}</b>${dt.toLocaleDateString("en-US",{weekday:"short"})}${state.sort!=="date"?`<br>${dt.toLocaleDateString("en-US",{month:"short"})}`:""}</div>
+      <div style="min-width:0">
+        <div class="art">${esc(e.a)}${soon?`<span class="tag">${soon}</span>`:""}${e.big?`<span class="tag big">Big act, small room</span>`:""}</div>
+        <div class="genre">${e.g?esc(e.g):""}${e.p?`<span class="draw">${meterDots(e.p)} ${DRAW[e.p]}</span>`:""}</div>
+        ${e.s||run?`<div class="sup">${e.s?(e.c==="music"?"with ":"")+esc(e.s):""}${e.s&&run?" · ":""}${run}</div>`:""}
+        <div class="ven"><a href="${v.url}" target="_blank" rel="noopener">${esc(v.name)}</a> <small>${esc(v.area)} · ${v.cap.toLocaleString()} cap</small></div>
+      </div>
+      <div class="right">
+        <button class="star" data-k="${esc(k)}" aria-pressed="${w}" aria-label="${w?"Remove from":"Add to"} watchlist">${w?"★":"☆"}</button>
+        ${meter(t.odds,t.color)}<span class="odds" style="color:${t.color}">${t.name}</span>
+      </div></article>`;
+  }
+  list.innerHTML = html;
+}
+
+document.addEventListener("click", ev => {
+  const b = ev.target.closest("button"); if(!b) return;
+  if(b.dataset.tier){ const t=b.dataset.tier;
+    if(state.tiers.size===ORDER.length){ state.tiers=new Set([t]); }
+    else if(state.tiers.has(t)){ state.tiers.delete(t); if(!state.tiers.size) state.tiers=new Set(ORDER); }
+    else state.tiers.add(t);
+    document.querySelectorAll("[data-tier]").forEach(c=>c.setAttribute("aria-pressed", state.tiers.size===ORDER.length || state.tiers.has(c.dataset.tier)));
+  } else if(b.dataset.range){ state.range=+b.dataset.range; document.querySelectorAll("[data-range]").forEach(c=>c.setAttribute("aria-pressed", c===b)); }
+  else if(b.dataset.cat){ state.cat=b.dataset.cat; document.querySelectorAll("[data-cat]").forEach(c=>c.setAttribute("aria-pressed", c===b)); }
+  else if(b.id==="bigOnly"){ state.big=!state.big; b.setAttribute("aria-pressed", state.big); }
+  else if(b.id==="watchOnly"){ state.watch=!state.watch; b.setAttribute("aria-pressed", state.watch); }
+  else if(b.id==="copyCal"){ const u="https://jseemann.github.io/rail/rail-finder-columbus.ics"; const done=()=>{b.textContent="Copied ✓";setTimeout(()=>b.textContent="Copy link",2000);}; try{ navigator.clipboard.writeText(u).then(done,()=>prompt("Copy this link:",u)); }catch(e){ prompt("Copy this link:",u); } return; }
+  else if(b.dataset.k){ const k=b.dataset.k; WATCH.has(k)?WATCH.delete(k):WATCH.add(k); saveWatch(); }
+  else return;
+  render();
+});
+document.getElementById("q").addEventListener("input", e => { state.q=e.target.value; render(); });
+document.getElementById("sort").addEventListener("change", e => { state.sort=e.target.value; render(); });
+
+fetch("events.json").then(r => { if(!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
+  DATA = d; buildChrome(); render();
+  const up = parse(d.updated).toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"});
+  document.getElementById("meta").textContent = `${d.events.length} listings · ${Object.keys(d.venues).length} venues · updated ${up}`;
+}).catch(() => {
+  document.getElementById("list").innerHTML = `<p class="empty">The show list didn't load. Refresh the page to try again.</p>`;
+  document.getElementById("meta").textContent = "Listings unavailable";
+});
+</script>
+</body>
+</html>
