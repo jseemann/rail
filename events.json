@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-21",
  "source": "JamBase venue calendars, PNC Broadway in Columbus, CAPA, Opera Columbus, Short North Stage, CATCO, Abbey Theater, Gallery Players, Columbus Theatre News community theater calendar, Denison University, BroadwayWorld regional listings, Columbus Symphony, ProMusica, BalletMet, Chamber Music Columbus, Banff Centre World Tour schedule",
  "venues": {
   "rumba": {
@@ -513,326 +513,6 @@
    "g": "Musical"
   },
   {
-   "d": "2026-12-05",
-   "e": "2026-12-20",
-   "a": "Twelfth Night",
-   "s": "Curtain Players",
-   "v": "curtain",
-   "c": "theater",
-   "g": "Play"
-  },
-  {
-   "d": "2026-12-05",
-   "e": "2026-12-19",
-   "a": "Uptown Scrooge: Abridged!",
-   "s": "Good Medicine Productions",
-   "v": "madlab",
-   "c": "theater",
-   "g": "Play"
-  },
-  {
-   "d": "2026-12-11",
-   "a": "A Christmas Carol",
-   "s": "Contemporary Theatre of Ohio",
-   "v": "catco2",
-   "c": "theater",
-   "e": "2026-12-20",
-   "g": "Play"
-  },
-  {
-   "d": "2026-12-11",
-   "e": "2026-12-20",
-   "a": "Winter Wonderettes",
-   "s": "Little Theatre Off Broadway",
-   "v": "ltob",
-   "c": "theater",
-   "g": "Musical"
-  },
-  {
-   "d": "2026-12-17",
-   "a": "BalletMet: The Nutcracker",
-   "s": "BalletMet",
-   "v": "ohio",
-   "c": "music",
-   "g": "Ballet"
-  },
-  {
-   "d": "2026-12-17",
-   "a": "Chez and crawdad sniper",
-   "s": "",
-   "v": "summit",
-   "c": "music",
-   "g": "Genre unconfirmed",
-   "p": 1
-  },
-  {
-   "d": "2026-12-17",
-   "a": "Florry",
-   "s": "Golomb",
-   "v": "ace",
-   "c": "music",
-   "g": "Indie folk",
-   "p": 2
-  },
-  {
-   "d": "2026-12-17",
-   "a": "GorillaT",
-   "s": "",
-   "v": "forum",
-   "c": "music",
-   "g": "Electronic (bass)",
-   "p": 2
-  },
-  {
-   "d": "2026-12-17",
-   "a": "O Christmas Tea: A British Comedy",
-   "s": "CAPA Presents (James & Jamesy, touring)",
-   "v": "davidson",
-   "c": "theater",
-   "g": "Play"
-  },
-  {
-   "d": "2026-12-17",
-   "a": "Oliver Hazard",
-   "s": "",
-   "v": "skullys",
-   "c": "music",
-   "g": "Indie folk",
-   "p": 2
-  },
-  {
-   "d": "2026-12-17",
-   "a": "Shakey Graves",
-   "s": "Jobi Riccio",
-   "v": "newport",
-   "c": "music",
-   "g": "Americana",
-   "p": 3
-  },
-  {
-   "d": "2026-12-17",
-   "a": "Spikedrivers",
-   "s": "",
-   "v": "rumba",
-   "c": "music",
-   "g": "Blues",
-   "p": 1
-  },
-  {
-   "d": "2026-12-18",
-   "a": "BalletMet: The Nutcracker",
-   "s": "BalletMet",
-   "v": "ohio",
-   "c": "music",
-   "g": "Ballet"
-  },
-  {
-   "d": "2026-12-18",
-   "a": "Bike Routes",
-   "s": "Good Sleepy",
-   "v": "ar",
-   "c": "music",
-   "g": "Genre unconfirmed",
-   "p": 1
-  },
-  {
-   "d": "2026-12-18",
-   "a": "Columbus Symphony: Handel's Messiah",
-   "s": "Elias Miller, conductor; Shiyu Zhou, Devony Smith, Daniel McGrew, Holden Turner; Columbus Symphony Chorus",
-   "v": "southern",
-   "c": "music",
-   "g": "Classical (choral)"
-  },
-  {
-   "d": "2026-12-18",
-   "a": "Dizgo",
-   "s": "Big Blitz",
-   "v": "summit",
-   "c": "music",
-   "g": "Jam band",
-   "p": 2
-  },
-  {
-   "d": "2026-12-18",
-   "e": "2026-12-20",
-   "a": "Elf Jr. (Alumni Show)",
-   "s": "ELTC",
-   "v": "madlab",
-   "c": "theater",
-   "g": "Musical"
-  },
-  {
-   "d": "2026-12-18",
-   "a": "Jim Brickman",
-   "s": "",
-   "v": "davidson",
-   "c": "music",
-   "g": "Adult contemporary (piano)",
-   "p": 3
-  },
-  {
-   "d": "2026-12-18",
-   "a": "King Buffalo",
-   "s": "",
-   "v": "skullys",
-   "c": "music",
-   "g": "Psych rock",
-   "p": 2
-  },
-  {
-   "d": "2026-12-18",
-   "a": "The Casualties",
-   "s": "",
-   "v": "ace",
-   "c": "music",
-   "g": "Punk",
-   "p": 2
-  },
-  {
-   "d": "2026-12-18",
-   "a": "The Floorwalkers",
-   "s": "",
-   "v": "rumba",
-   "c": "music",
-   "g": "Indie rock",
-   "p": 1
-  },
-  {
-   "d": "2026-12-18",
-   "a": "The Hip Hop Nutcracker",
-   "s": "Kurtis Blow, host; national tour",
-   "v": "palace",
-   "c": "music",
-   "g": "Dance (hip-hop)"
-  },
-  {
-   "d": "2026-12-19",
-   "a": "Axe",
-   "s": "",
-   "v": "ar",
-   "c": "music",
-   "g": "Genre unconfirmed",
-   "p": 1
-  },
-  {
-   "d": "2026-12-19",
-   "a": "BalletMet: The Nutcracker",
-   "s": "BalletMet",
-   "v": "ohio",
-   "c": "music",
-   "g": "Ballet"
-  },
-  {
-   "d": "2026-12-19",
-   "a": "Columbus Symphony: Handel's Messiah",
-   "s": "Elias Miller, conductor; Shiyu Zhou, Devony Smith, Daniel McGrew, Holden Turner; Columbus Symphony Chorus",
-   "v": "southern",
-   "c": "music",
-   "g": "Classical (choral)"
-  },
-  {
-   "d": "2026-12-19",
-   "a": "Dizgo",
-   "s": "Friends of the Dead",
-   "v": "summit",
-   "c": "music",
-   "g": "Jam band",
-   "p": 2
-  },
-  {
-   "d": "2026-12-19",
-   "a": "Eddie 9V",
-   "s": "",
-   "v": "skullys",
-   "c": "music",
-   "g": "Blues / soul",
-   "p": 2
-  },
-  {
-   "d": "2026-12-19",
-   "a": "Grey Galloway",
-   "s": "Patrick Johnson",
-   "v": "kingclubs",
-   "c": "music",
-   "g": "Genre unconfirmed",
-   "p": 1
-  },
-  {
-   "d": "2026-12-19",
-   "a": "Insane Clown Posse",
-   "s": "",
-   "v": "newport",
-   "c": "music",
-   "g": "Hip-hop (horrorcore)",
-   "p": 3
-  },
-  {
-   "d": "2026-12-19",
-   "a": "New Albany Symphony: Holiday Spectacular",
-   "s": "New Albany Symphony Orchestra",
-   "v": "mccoy",
-   "c": "music",
-   "g": "Classical"
-  },
-  {
-   "d": "2026-12-19",
-   "a": "New Albany Symphony: Santa & the Symphony (Sensory Friendly)",
-   "s": "New Albany Symphony Orchestra",
-   "v": "mccoy",
-   "c": "music",
-   "g": "Classical"
-  },
-  {
-   "d": "2026-12-19",
-   "a": "The Floorwalkers",
-   "s": "",
-   "v": "rumba",
-   "c": "music",
-   "g": "Indie rock",
-   "p": 1
-  },
-  {
-   "d": "2026-12-20",
-   "a": "BalletMet: The Nutcracker",
-   "s": "BalletMet",
-   "v": "ohio",
-   "c": "music",
-   "g": "Ballet"
-  },
-  {
-   "d": "2026-12-20",
-   "a": "Columbus Symphony: Handel's Messiah",
-   "s": "Elias Miller, conductor; Shiyu Zhou, Devony Smith, Daniel McGrew, Holden Turner; Columbus Symphony Chorus",
-   "v": "southern",
-   "c": "music",
-   "g": "Classical (choral)"
-  },
-  {
-   "d": "2026-12-20",
-   "a": "Hoodoo Soul Band",
-   "s": "",
-   "v": "rumba",
-   "c": "music",
-   "g": "Funk / soul",
-   "p": 1
-  },
-  {
-   "d": "2026-12-20",
-   "a": "Illuminati: Hymn Sing - An Uplifting Sing-Along",
-   "s": "Illuminati (Columbus Gay Men's Chorus ensemble)",
-   "v": "indianola",
-   "c": "music",
-   "g": "Classical (choral)"
-  },
-  {
-   "d": "2026-12-20",
-   "a": "New Albany Symphony: Holiday Spectacular",
-   "s": "New Albany Symphony Orchestra & Chorus",
-   "v": "mccoy",
-   "c": "music",
-   "g": "Classical"
-  },
-  {
    "d": "2026-12-22",
    "a": "BalletMet: The Nutcracker",
    "s": "BalletMet",
@@ -884,7 +564,7 @@
   {
    "d": "2026-12-30",
    "a": "Dairy Family",
-   "s": "",
+   "s": "Mascara Cowboys, Shop the Pig",
    "v": "summit",
    "c": "music",
    "g": "Genre unconfirmed",
@@ -937,7 +617,7 @@
   },
   {
    "d": "2027-01-07",
-   "e": "2027-01-17",
+   "e": "2027-01-16",
    "a": "3 After Midnight",
    "s": "MadLab",
    "v": "madlab",
@@ -988,8 +668,8 @@
   },
   {
    "d": "2027-01-09",
-   "a": "Trae Myers",
-   "s": "",
+   "a": "Trae Myers and Alan Carl",
+   "s": "Trey Johnston",
    "v": "summit",
    "c": "music",
    "g": "Genre unconfirmed",
@@ -1043,7 +723,7 @@
   {
    "d": "2027-01-15",
    "a": "Bluto",
-   "s": "",
+   "s": "Lore, Black Sky Mass, Fatal Contempt",
    "v": "summit",
    "c": "music",
    "g": "Genre unconfirmed",
@@ -1076,8 +756,17 @@
   },
   {
    "d": "2027-01-16",
+   "a": "Die Electrics",
+   "s": "Mummula, Anywhere Else",
+   "v": "summit",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2027-01-16",
    "a": "ProMusica: Mendelssohn, Rodrigo & Morricone",
-   "s": "ProMusica Chamber Orchestra; Anneleen Lenaerts, harp",
+   "s": "David Danzmayr, conductor; Anneleen Lenaerts, harp",
    "v": "southern",
    "c": "music",
    "g": "Classical (chamber)"
@@ -1121,7 +810,7 @@
   {
    "d": "2027-01-17",
    "a": "ProMusica: Mendelssohn, Rodrigo & Morricone",
-   "s": "ProMusica Chamber Orchestra; Anneleen Lenaerts, harp",
+   "s": "David Danzmayr, conductor; Anneleen Lenaerts, harp",
    "v": "southern",
    "c": "music",
    "g": "Classical (chamber)"
@@ -1132,7 +821,8 @@
    "s": "National tour (CAPA)",
    "v": "southern",
    "c": "theater",
-   "g": "Play"
+   "g": "Play",
+   "e": "2027-01-20"
   },
   {
    "d": "2027-01-19",
@@ -1576,6 +1266,15 @@
   },
   {
    "d": "2027-02-13",
+   "a": "Dead Again",
+   "s": "Enuff Z'Nuff, Pretty Boy Floyd, Issues (Korn tribute)",
+   "v": "kingclubs",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2027-02-13",
    "a": "Diamante",
    "s": "",
    "v": "ar",
@@ -1659,7 +1358,7 @@
   {
    "d": "2027-02-19",
    "a": "BalletMet: Swan Lake",
-   "s": "BalletMet",
+   "s": "BalletMet; Columbus Symphony (live)",
    "v": "ohio",
    "c": "music",
    "g": "Ballet"
@@ -1685,7 +1384,7 @@
   {
    "d": "2027-02-20",
    "a": "BalletMet: Swan Lake",
-   "s": "BalletMet",
+   "s": "BalletMet; Columbus Symphony (live)",
    "v": "ohio",
    "c": "music",
    "g": "Ballet"
@@ -1727,9 +1426,18 @@
    "p": 2
   },
   {
+   "d": "2027-02-20",
+   "a": "Zach Seabaugh",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Singer-songwriter",
+   "p": 2
+  },
+  {
    "d": "2027-02-21",
    "a": "BalletMet: Swan Lake",
-   "s": "BalletMet",
+   "s": "BalletMet; Columbus Symphony (live)",
    "v": "ohio",
    "c": "music",
    "g": "Ballet"
@@ -2067,6 +1775,15 @@
   },
   {
    "d": "2027-03-05",
+   "a": "Noah Rinker",
+   "s": "",
+   "v": "bluestone",
+   "c": "music",
+   "g": "Americana",
+   "p": 2
+  },
+  {
+   "d": "2027-03-05",
    "a": "Sammy Rae & The Friends",
    "s": "",
    "v": "kemba",
@@ -2229,6 +1946,15 @@
    "v": "newport",
    "c": "music",
    "g": "Electronic (dubstep)",
+   "p": 2
+  },
+  {
+   "d": "2027-03-12",
+   "a": "Lily Seabird",
+   "s": "",
+   "v": "ace",
+   "c": "music",
+   "g": "Indie rock",
    "p": 2
   },
   {
@@ -2426,6 +2152,15 @@
   },
   {
    "d": "2027-03-21",
+   "a": "Big Something",
+   "s": "",
+   "v": "summit",
+   "c": "music",
+   "g": "Jam band",
+   "p": 2
+  },
+  {
+   "d": "2027-03-21",
    "a": "Demola",
    "s": "",
    "v": "southern",
@@ -2500,7 +2235,7 @@
    "d": "2027-03-25",
    "a": "Ninth Key",
    "s": "",
-   "v": "ar",
+   "v": "newport",
    "c": "music",
    "g": "Genre unconfirmed",
    "p": 1
@@ -2644,7 +2379,6 @@
   },
   {
    "d": "2027-04-02",
-   "e": "2027-04-10",
    "a": "BalletMet: For the Love of Dance 2.0",
    "s": "BalletMet",
    "v": "davidson",
@@ -2688,6 +2422,14 @@
   },
   {
    "d": "2027-04-03",
+   "a": "BalletMet: For the Love of Dance 2.0",
+   "s": "BalletMet",
+   "v": "davidson",
+   "c": "music",
+   "g": "Ballet"
+  },
+  {
+   "d": "2027-04-03",
    "a": "Bayaan",
    "s": "",
    "v": "ar",
@@ -2702,6 +2444,22 @@
    "v": "ohio",
    "c": "music",
    "g": "Classical"
+  },
+  {
+   "d": "2027-04-04",
+   "a": "BalletMet: For the Love of Dance 2.0",
+   "s": "BalletMet",
+   "v": "davidson",
+   "c": "music",
+   "g": "Ballet"
+  },
+  {
+   "d": "2027-04-04",
+   "a": "Columbus Symphony: Rick Steves' Europe Live: A Symphonic Journey",
+   "s": "Columbus Symphony; Rick Steves (on screen)",
+   "v": "ohio",
+   "c": "music",
+   "g": "Classical (pops)"
   },
   {
    "d": "2027-04-05",
@@ -2757,6 +2515,14 @@
   },
   {
    "d": "2027-04-08",
+   "a": "BalletMet: For the Love of Dance 2.0",
+   "s": "BalletMet",
+   "v": "davidson",
+   "c": "music",
+   "g": "Ballet"
+  },
+  {
+   "d": "2027-04-08",
    "a": "Banff Centre Mountain Film Festival World Tour",
    "s": "Night 3 of 3. Start time not confirmed (7 PM in 2026)",
    "v": "wexner",
@@ -2789,6 +2555,14 @@
    "v": "osubox",
    "c": "theater",
    "g": "Play"
+  },
+  {
+   "d": "2027-04-09",
+   "a": "BalletMet: For the Love of Dance 2.0",
+   "s": "BalletMet",
+   "v": "davidson",
+   "c": "music",
+   "g": "Ballet"
   },
   {
    "d": "2027-04-09",
@@ -2829,7 +2603,7 @@
   {
    "d": "2027-04-09",
    "a": "ProMusica: Naked Classics: Schumann's \"Rhenish\"",
-   "s": "ProMusica Chamber Orchestra; Paul Rissmann, host",
+   "s": "David Danzmayr, conductor; Paul Rissmann, presenter & host",
    "v": "southern",
    "c": "music",
    "g": "Classical (chamber)"
@@ -2851,6 +2625,14 @@
    "c": "music",
    "g": "Indie pop",
    "p": 2
+  },
+  {
+   "d": "2027-04-10",
+   "a": "BalletMet: For the Love of Dance 2.0",
+   "s": "BalletMet",
+   "v": "davidson",
+   "c": "music",
+   "g": "Ballet"
   },
   {
    "d": "2027-04-10",
@@ -2881,7 +2663,7 @@
   {
    "d": "2027-04-10",
    "a": "ProMusica: Schumann & Chopin",
-   "s": "ProMusica Chamber Orchestra; Claire Huangci, piano",
+   "s": "David Danzmayr, conductor; Claire Huangci, piano",
    "v": "southern",
    "c": "music",
    "g": "Classical (chamber)"
@@ -2925,7 +2707,7 @@
   {
    "d": "2027-04-11",
    "a": "ProMusica: Schumann & Chopin",
-   "s": "ProMusica Chamber Orchestra; Claire Huangci, piano",
+   "s": "David Danzmayr, conductor; Claire Huangci, piano",
    "v": "southern",
    "c": "music",
    "g": "Classical (chamber)"
@@ -2985,7 +2767,6 @@
   },
   {
    "d": "2027-04-17",
-   "e": "2027-04-18",
    "a": "BalletMet: My First Sleeping Beauty",
    "s": "BalletMet",
    "v": "davidson",
@@ -3008,6 +2789,14 @@
    "v": "cdt",
    "c": "music",
    "g": "Dance (contemporary)"
+  },
+  {
+   "d": "2027-04-18",
+   "a": "BalletMet: My First Sleeping Beauty",
+   "s": "BalletMet",
+   "v": "davidson",
+   "c": "music",
+   "g": "Ballet"
   },
   {
    "d": "2027-04-18",
@@ -3162,6 +2951,24 @@
    "p": 3
   },
   {
+   "d": "2027-04-26",
+   "a": "The Free Label",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Funk / disco",
+   "p": 2
+  },
+  {
+   "d": "2027-04-27",
+   "a": "Gatta Morta",
+   "s": "",
+   "v": "ar",
+   "c": "music",
+   "g": "Noise rock",
+   "p": 2
+  },
+  {
    "d": "2027-04-27",
    "a": "Hippie Sabotage",
    "s": "",
@@ -3178,6 +2985,15 @@
    "c": "music",
    "g": "Pop",
    "p": 4
+  },
+  {
+   "d": "2027-04-28",
+   "a": "Armchair Boogie",
+   "s": "",
+   "v": "woodlands",
+   "c": "music",
+   "g": "Bluegrass (jamgrass)",
+   "p": 2
   },
   {
    "d": "2027-04-28",
@@ -3204,6 +3020,15 @@
    "v": "ohio",
    "c": "music",
    "g": "Classical (choral)"
+  },
+  {
+   "d": "2027-04-30",
+   "a": "Jed Harrelson",
+   "s": "",
+   "v": "natalies",
+   "c": "music",
+   "g": "Soul / R&B",
+   "p": 1
   },
   {
    "d": "2027-04-30",
@@ -3360,14 +3185,6 @@
   },
   {
    "d": "2027-05-08",
-   "a": "Columbus Gay Men's Chorus: Illuminati - As Above So Below",
-   "s": "Columbus Gay Men's Chorus",
-   "v": "kingumc",
-   "c": "music",
-   "g": "Classical (choral)"
-  },
-  {
-   "d": "2027-05-08",
    "e": "2027-05-23",
    "a": "Leopoldstadt",
    "s": "Gallery Players",
@@ -3432,8 +3249,15 @@
    "s": "BalletMet (choreography by Gustavo Ramírez Sansano)",
    "v": "davidson",
    "c": "music",
-   "g": "Ballet",
-   "e": "2027-05-22"
+   "g": "Ballet"
+  },
+  {
+   "d": "2027-05-15",
+   "a": "BalletMet: CARMEN.maquia",
+   "s": "BalletMet (choreography by Gustavo Ramírez Sansano)",
+   "v": "davidson",
+   "c": "music",
+   "g": "Ballet"
   },
   {
    "d": "2027-05-15",
@@ -3443,6 +3267,22 @@
    "c": "music",
    "g": "Pop",
    "p": 2
+  },
+  {
+   "d": "2027-05-16",
+   "a": "BalletMet: CARMEN.maquia",
+   "s": "BalletMet (choreography by Gustavo Ramírez Sansano)",
+   "v": "davidson",
+   "c": "music",
+   "g": "Ballet"
+  },
+  {
+   "d": "2027-05-16",
+   "a": "Columbus Gay Men's Chorus: Illuminati - As Above So Below",
+   "s": "Columbus Gay Men's Chorus",
+   "v": "kingumc",
+   "c": "music",
+   "g": "Classical (choral)"
   },
   {
    "d": "2027-05-16",
@@ -3481,6 +3321,14 @@
   },
   {
    "d": "2027-05-20",
+   "a": "BalletMet: CARMEN.maquia",
+   "s": "BalletMet (choreography by Gustavo Ramírez Sansano)",
+   "v": "davidson",
+   "c": "music",
+   "g": "Ballet"
+  },
+  {
+   "d": "2027-05-20",
    "a": "Blondshell",
    "s": "",
    "v": "newport",
@@ -3490,12 +3338,28 @@
   },
   {
    "d": "2027-05-21",
+   "a": "BalletMet: CARMEN.maquia",
+   "s": "BalletMet (choreography by Gustavo Ramírez Sansano)",
+   "v": "davidson",
+   "c": "music",
+   "g": "Ballet"
+  },
+  {
+   "d": "2027-05-21",
    "e": "2027-05-30",
    "a": "Company",
    "s": "Imagine Productions",
    "v": "vanfleet",
    "c": "theater",
    "g": "Musical"
+  },
+  {
+   "d": "2027-05-22",
+   "a": "BalletMet: CARMEN.maquia",
+   "s": "BalletMet (choreography by Gustavo Ramírez Sansano)",
+   "v": "davidson",
+   "c": "music",
+   "g": "Ballet"
   },
   {
    "d": "2027-05-23",
