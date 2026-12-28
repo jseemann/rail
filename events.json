@@ -773,6 +773,15 @@
    "p": 1
   },
   {
+   "d": "2027-01-16",
+   "a": "Pink Maggit (Deftones tribute)",
+   "s": "The Subliminal Verses (Slipknot tribute)",
+   "v": "kingclubs",
+   "c": "music",
+   "g": "Tribute: Deftones",
+   "p": 1
+  },
+  {
    "d": "2027-01-17",
    "a": "EVNNE",
    "s": "",
@@ -1240,6 +1249,15 @@
    "p": 3
   },
   {
+   "d": "2027-02-06",
+   "a": "Jeffrey Nothing",
+   "s": "Nathan James, Sister Kill Cycle",
+   "v": "kingclubs",
+   "c": "music",
+   "g": "Metal",
+   "p": 2
+  },
+  {
    "d": "2027-02-09",
    "a": "Gregory Alan Isakov",
    "s": "",
@@ -1336,6 +1354,15 @@
    "v": "davidson",
    "c": "theater",
    "g": "Play"
+  },
+  {
+   "d": "2027-02-12",
+   "a": "As I Lay Dying",
+   "s": "Immortal Disfigurement",
+   "v": "kingclubs",
+   "c": "music",
+   "g": "Metalcore",
+   "p": 3
   },
   {
    "d": "2027-02-13",
@@ -1680,6 +1707,15 @@
    "p": 2
   },
   {
+   "d": "2027-02-25",
+   "a": "Breaking Benjamin",
+   "s": "Starset, P.O.D., Filter",
+   "v": "nationwide",
+   "c": "music",
+   "g": "Alt metal",
+   "p": 4
+  },
+  {
    "d": "2027-02-26",
    "a": "Aubory Bugg",
    "s": "",
@@ -1792,6 +1828,15 @@
    "v": "rumba",
    "c": "music",
    "g": "Progressive rock",
+   "p": 2
+  },
+  {
+   "d": "2027-02-27",
+   "a": "Hed PE",
+   "s": "Primer 55",
+   "v": "kingclubs",
+   "c": "music",
+   "g": "Rap metal",
    "p": 2
   },
   {
@@ -2125,6 +2170,15 @@
    "v": "midland",
    "c": "music",
    "g": "Instrumental guitar",
+   "p": 2
+  },
+  {
+   "d": "2027-03-11",
+   "a": "Fire from the Gods",
+   "s": "",
+   "v": "skullys",
+   "c": "music",
+   "g": "Rap metal",
    "p": 2
   },
   {
@@ -2664,6 +2718,15 @@
    "p": 3
   },
   {
+   "d": "2027-04-01",
+   "a": "Metal Church",
+   "s": "Armored Saint, Citizen Kane",
+   "v": "kingclubs",
+   "c": "music",
+   "g": "Heavy metal",
+   "p": 2
+  },
+  {
    "d": "2027-04-02",
    "e": "2027-04-11",
    "a": "'Art'",
@@ -2748,6 +2811,15 @@
    "v": "ohio",
    "c": "music",
    "g": "Classical"
+  },
+  {
+   "d": "2027-04-03",
+   "a": "Trixter",
+   "s": "Dead On A Sunday, Pretty Boy Floyd, Enuff Z'Nuff, Charlie Bonnet III",
+   "v": "kingclubs",
+   "c": "music",
+   "g": "Glam metal",
+   "p": 2
   },
   {
    "d": "2027-04-04",
@@ -3016,6 +3088,15 @@
    "c": "music",
    "g": "Americana",
    "p": 3
+  },
+  {
+   "d": "2027-04-10",
+   "a": "Coroner",
+   "s": "Nile, Citizen Kane, XFactor1",
+   "v": "kingclubs",
+   "c": "music",
+   "g": "Thrash metal",
+   "p": 2
   },
   {
    "d": "2027-04-11",
@@ -3372,6 +3453,15 @@
    "p": 1
   },
   {
+   "d": "2027-04-28",
+   "a": "August Burns Red",
+   "s": "Currents, Malevolence",
+   "v": "kemba",
+   "c": "music",
+   "g": "Metalcore",
+   "p": 3
+  },
+  {
    "d": "2027-04-29",
    "a": "Amanda Grace",
    "s": "",
@@ -3629,6 +3719,15 @@
    "p": 2
   },
   {
+   "d": "2027-05-10",
+   "a": "Korpiklaani",
+   "s": "Trollfest, Nine Treasures",
+   "v": "kingclubs",
+   "c": "music",
+   "g": "Folk metal",
+   "p": 2
+  },
+  {
    "d": "2027-05-12",
    "e": "2027-05-23",
    "a": "The Phantom of the Opera",
@@ -3654,6 +3753,16 @@
    "c": "theater",
    "e": "2027-06-13",
    "g": "Musical"
+  },
+  {
+   "d": "2027-05-13",
+   "e": "2027-05-16",
+   "a": "Sonic Temple",
+   "s": "blink-182, Iron Maiden, Falling In Reverse, Korn, A Perfect Circle, Turnstile, The Prodigy and more",
+   "v": "crew",
+   "c": "music",
+   "g": "Rock / metal festival",
+   "p": 5
   },
   {
    "d": "2027-05-14",
@@ -4113,6 +4222,15 @@
    "g": "R&B / soul",
    "p": 4,
    "big": 1
+  },
+  {
+   "d": "2027-09-19",
+   "a": "Megadeth",
+   "s": "Anthrax, Kerry King",
+   "v": "schott",
+   "c": "music",
+   "g": "Thrash metal",
+   "p": 5
   },
   {
    "d": "2027-09-24",
