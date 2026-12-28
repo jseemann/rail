@@ -81,6 +81,12 @@ input[type=search]{flex:1;min-width:0}
 .cal a.alt,.cal button.alt{background:transparent;color:var(--accent-ink)}
 .cal a:focus-visible,.cal button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .cal code{flex-basis:100%;font:12px/1.4 var(--mono);overflow-wrap:anywhere;opacity:.9}
+.cal details{flex-basis:100%;border-top:1px solid var(--accent-ink);padding-top:12px}
+.cal summary{font:600 15px/1.4 var(--body);cursor:pointer;padding:4px 0}
+.cal summary:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.cal ol{margin:10px 0 0;padding-left:22px;max-width:60ch}
+.cal li{margin:6px 0}
+.cal details p{margin:12px 0 0;max-width:60ch}
 @media (max-width:520px){.ev{grid-template-columns:48px minmax(0,1fr) auto;gap:10px}.date b{font-size:22px}.lbl{min-width:100%}}
 @media (prefers-reduced-motion:no-preference){.ev{transition:background .15s}.ev:hover{background:var(--surface)}}
 </style>
@@ -101,6 +107,18 @@ input[type=search]{flex:1;min-width:0}
         <button class="alt" type="button" id="copyCal">Copy link</button>
       </div>
       <code>https://jseemann.github.io/rail/rail-finder-columbus.ics</code>
+      <details>
+        <summary>How to add it on an iPhone</summary>
+        <ol>
+          <li>Tap <b>Copy link</b> above.</li>
+          <li>Open the <b>Calendar</b> app and tap the <b>Calendars</b> button.</li>
+          <li>Tap <b>Add Calendar</b>, then <b>Add Subscription Calendar</b>.</li>
+          <li>Paste the link and tap <b>Find</b> (<b>Subscribe</b> on iOS 18 or earlier).</li>
+          <li>Pick a name and color. Set the account to <b>iCloud</b> to see it on your iPad and Mac too.</li>
+          <li>Tap <b>Done</b>, the checkmark (<b>Add</b> on iOS 18 or earlier).</li>
+        </ol>
+        <p>New shows then appear on their own. To hide them for a while, tap <b>Calendars</b> again and uncheck Rail Finder. Skip the .ics file button on a phone: it adds a one-time copy that never updates.</p>
+      </details>
     </section>
   </header>
 
