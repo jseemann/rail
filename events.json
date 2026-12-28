@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21",
- "source": "JamBase venue calendars, PNC Broadway in Columbus, CAPA, Opera Columbus, Short North Stage, CATCO, Abbey Theater, Gallery Players, Columbus Theatre News community theater calendar, Denison University, BroadwayWorld regional listings, Columbus Symphony, ProMusica, BalletMet, Chamber Music Columbus, Banff Centre World Tour schedule",
+ "updated": "2026-12-28",
+ "source": "JamBase venue calendars, PNC Broadway in Columbus, CAPA, Opera Columbus, Short North Stage, CATCO, Abbey Theater, Gallery Players, Columbus Theatre News community theater calendar, Denison University, BroadwayWorld regional listings, Columbus Symphony, ProMusica, BalletMet, Chamber Music Columbus, Banff Centre World Tour schedule, Midland Theatre, Weathervane Playhouse, Columbus Jazz, Lincoln Theatre, McCoy Center",
  "venues": {
   "rumba": {
    "name": "Rumba Cafe",
@@ -491,76 +491,23 @@
    "cap": 300,
    "tier": "stage",
    "url": "https://www.cgmc.com/illuminati/"
+  },
+  "victorys": {
+   "name": "Classic's Victory's Sports Bar",
+   "area": "Brewery District",
+   "cap": 300,
+   "tier": "bar",
+   "url": "https://www.jambase.com/show/bbymutha-classics-victorys-sports-bar-20270122"
+  },
+  "weathervane": {
+   "name": "Weathervane Playhouse",
+   "area": "Newark",
+   "cap": 300,
+   "tier": "stage",
+   "url": "https://weathervaneplayhouse.org/"
   }
  },
  "events": [
-  {
-   "d": "2026-11-19",
-   "a": "Hairspray",
-   "s": "Short North Stage",
-   "v": "garden",
-   "c": "theater",
-   "e": "2026-12-27",
-   "g": "Musical"
-  },
-  {
-   "d": "2026-12-04",
-   "e": "2026-12-23",
-   "a": "Mr. Scrooge",
-   "s": "Columbus Children's Theatre",
-   "v": "catco1",
-   "c": "theater",
-   "g": "Musical"
-  },
-  {
-   "d": "2026-12-22",
-   "a": "BalletMet: The Nutcracker",
-   "s": "BalletMet",
-   "v": "ohio",
-   "c": "music",
-   "g": "Ballet"
-  },
-  {
-   "d": "2026-12-23",
-   "a": "BalletMet: The Nutcracker",
-   "s": "BalletMet",
-   "v": "ohio",
-   "c": "music",
-   "g": "Ballet"
-  },
-  {
-   "d": "2026-12-24",
-   "a": "BalletMet: The Nutcracker",
-   "s": "BalletMet",
-   "v": "ohio",
-   "c": "music",
-   "g": "Ballet"
-  },
-  {
-   "d": "2026-12-25",
-   "a": "Hoodoo Soul Band",
-   "s": "",
-   "v": "rumba",
-   "c": "music",
-   "g": "Funk / soul",
-   "p": 1
-  },
-  {
-   "d": "2026-12-26",
-   "a": "BalletMet: The Nutcracker",
-   "s": "BalletMet",
-   "v": "ohio",
-   "c": "music",
-   "g": "Ballet"
-  },
-  {
-   "d": "2026-12-27",
-   "a": "BalletMet: The Nutcracker",
-   "s": "BalletMet",
-   "v": "ohio",
-   "c": "music",
-   "g": "Ballet"
-  },
   {
    "d": "2026-12-30",
    "a": "Dairy Family",
@@ -605,6 +552,24 @@
    "c": "music",
    "g": "Electronic",
    "p": 2
+  },
+  {
+   "d": "2027-01-03",
+   "a": "Hoodoo Soul Band",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Funk / soul",
+   "p": 1
+  },
+  {
+   "d": "2027-01-04",
+   "a": "The Yale Alley Cats",
+   "s": "New Albany-Plain Local Schools choir students (free, no ticket required)",
+   "v": "mccoy",
+   "c": "music",
+   "g": "A cappella",
+   "p": 1
   },
   {
    "d": "2027-01-05",
@@ -685,6 +650,15 @@
    "p": 2
   },
   {
+   "d": "2027-01-09",
+   "a": "Izzy Vadim",
+   "s": "",
+   "v": "sanctuary",
+   "c": "music",
+   "g": "Electronic (dubstep)",
+   "p": 2
+  },
+  {
    "d": "2027-01-10",
    "a": "Lorraine",
    "s": "",
@@ -745,6 +719,15 @@
    "c": "music",
    "g": "Jam band",
    "p": 3
+  },
+  {
+   "d": "2027-01-15",
+   "a": "Columbus Jazz Orchestra: Up Close at Natalie's",
+   "s": "two shows, 6 PM and 9 PM",
+   "v": "natalies",
+   "c": "music",
+   "g": "Jazz (big band)",
+   "p": 2
   },
   {
    "d": "2027-01-16",
@@ -868,12 +851,39 @@
    "p": 2
   },
   {
+   "d": "2027-01-21",
+   "a": "Spikedrivers",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Blues",
+   "p": 1
+  },
+  {
+   "d": "2027-01-21",
+   "a": "Backstage at the Lincoln: Jimmi Love & Tina Thompson",
+   "s": "",
+   "v": "lincoln",
+   "c": "music",
+   "g": "Soul / jazz",
+   "p": 1
+  },
+  {
    "d": "2027-01-22",
    "a": "Columbus Symphony: Vivaldi x Vivaldi",
    "s": "Daniel Rowland, violin and conductor",
    "v": "ohio",
    "c": "music",
    "g": "Classical"
+  },
+  {
+   "d": "2027-01-22",
+   "a": "BbyMutha",
+   "s": "",
+   "v": "victorys",
+   "c": "music",
+   "g": "Hip-hop",
+   "p": 2
   },
   {
    "d": "2027-01-23",
@@ -894,7 +904,7 @@
   {
    "d": "2027-01-23",
    "a": "JUMP (Van Halen tribute)",
-   "s": "",
+   "s": "Charlie Bonnet III",
    "v": "kingclubs",
    "c": "music",
    "g": "Tribute: Van Halen",
@@ -942,6 +952,15 @@
    "v": "skullys",
    "c": "music",
    "g": "Hip-hop",
+   "p": 2
+  },
+  {
+   "d": "2027-01-27",
+   "a": "Sun Kil Moon",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Indie folk",
    "p": 2
   },
   {
@@ -1042,6 +1061,14 @@
    "c": "music",
    "g": "Genre unconfirmed",
    "p": 1
+  },
+  {
+   "d": "2027-02-02",
+   "a": "Romeo + Juliet: Film in Concert",
+   "s": "1996 film with a 12-piece live ensemble, 7 PM",
+   "v": "midland",
+   "c": "film",
+   "g": "Film with live music"
   },
   {
    "d": "2027-02-03",
@@ -1152,6 +1179,15 @@
    "p": 1
   },
   {
+   "d": "2027-02-05",
+   "a": "Get the Led Out",
+   "s": "",
+   "v": "midland",
+   "c": "music",
+   "g": "Tribute: Led Zeppelin",
+   "p": 3
+  },
+  {
    "d": "2027-02-06",
    "a": "Boogie T",
    "s": "",
@@ -1184,6 +1220,15 @@
    "v": "southern",
    "c": "music",
    "g": "Classical (chamber)"
+  },
+  {
+   "d": "2027-02-06",
+   "a": "Get the Led Out",
+   "s": "",
+   "v": "midland",
+   "c": "music",
+   "g": "Tribute: Led Zeppelin",
+   "p": 3
   },
   {
    "d": "2027-02-09",
@@ -1257,6 +1302,33 @@
    "p": 2
   },
   {
+   "d": "2027-02-12",
+   "a": "HAWA",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "R&B",
+   "p": 2
+  },
+  {
+   "d": "2027-02-12",
+   "a": "Columbus Jazz Orchestra: Guitar Greats",
+   "s": "Dan Wilson, Jonathan Elliott",
+   "v": "southern",
+   "c": "music",
+   "g": "Jazz (big band)",
+   "p": 2
+  },
+  {
+   "d": "2027-02-12",
+   "e": "2027-02-12",
+   "a": "The Boy Who Cried Wolf",
+   "s": "Touring family production (CAPA)",
+   "v": "davidson",
+   "c": "theater",
+   "g": "Play"
+  },
+  {
    "d": "2027-02-13",
    "a": "Columbus Symphony: Barber's Adagio & Elgar's Enigma",
    "s": "Miguel Harth-Bedoya, conductor; Jasmine Choi, flute",
@@ -1301,6 +1373,15 @@
    "p": 3
   },
   {
+   "d": "2027-02-13",
+   "a": "Columbus Jazz Orchestra: Guitar Greats",
+   "s": "Dan Wilson, Jonathan Elliott",
+   "v": "southern",
+   "c": "music",
+   "g": "Jazz (big band)",
+   "p": 2
+  },
+  {
    "d": "2027-02-14",
    "a": "Cloud Nothings",
    "s": "",
@@ -1309,6 +1390,15 @@
    "g": "Indie rock",
    "p": 3,
    "big": 1
+  },
+  {
+   "d": "2027-02-14",
+   "a": "Columbus Jazz Orchestra: Guitar Greats",
+   "s": "Dan Wilson, Jonathan Elliott",
+   "v": "southern",
+   "c": "music",
+   "g": "Jazz (big band)",
+   "p": 2
   },
   {
    "d": "2027-02-15",
@@ -1353,6 +1443,24 @@
    "v": "ace",
    "c": "music",
    "g": "Emo / punk",
+   "p": 1
+  },
+  {
+   "d": "2027-02-18",
+   "a": "Backstage at the Lincoln: Young, Gifted & Black",
+   "s": "",
+   "v": "lincoln",
+   "c": "music",
+   "g": "Local showcase",
+   "p": 1
+  },
+  {
+   "d": "2027-02-18",
+   "a": "Hiroya Tsukamoto",
+   "s": "",
+   "v": "midland",
+   "c": "music",
+   "g": "Fingerstyle guitar",
    "p": 1
   },
   {
@@ -1470,6 +1578,15 @@
    "p": 2
   },
   {
+   "d": "2027-02-23",
+   "a": "Remo Drive",
+   "s": "",
+   "v": "ace",
+   "c": "music",
+   "g": "Indie rock",
+   "p": 2
+  },
+  {
    "d": "2027-02-24",
    "a": "Alan Walker",
    "s": "TELYKAST",
@@ -1543,6 +1660,15 @@
    "c": "music",
    "g": "Electronic (bass)",
    "p": 3
+  },
+  {
+   "d": "2027-02-25",
+   "a": "Georgia Heers",
+   "s": "",
+   "v": "lincoln",
+   "c": "music",
+   "g": "Jazz",
+   "p": 2
   },
   {
    "d": "2027-02-26",
@@ -1676,6 +1802,15 @@
    "g": "Classical (chamber)"
   },
   {
+   "d": "2027-02-28",
+   "a": "Sonic Live in Concert",
+   "s": "",
+   "v": "palace",
+   "c": "music",
+   "g": "Video game music",
+   "p": 3
+  },
+  {
    "d": "2027-03-02",
    "a": "Babehoven",
    "s": "",
@@ -1710,6 +1845,23 @@
    "c": "music",
    "g": "Genre unconfirmed",
    "p": 1
+  },
+  {
+   "d": "2027-03-03",
+   "a": "Kate Yeager",
+   "s": "",
+   "v": "natalies",
+   "c": "music",
+   "g": "Indie pop",
+   "p": 1
+  },
+  {
+   "d": "2027-03-03",
+   "a": "Sérgio and Clarice Assad",
+   "s": "Sérgio Assad, guitar; Clarice Assad, piano and vocals",
+   "v": "lincoln",
+   "c": "music",
+   "g": "Classical (Brazilian guitar)"
   },
   {
    "d": "2027-03-04",
@@ -1757,6 +1909,15 @@
    "g": "Play"
   },
   {
+   "d": "2027-03-04",
+   "a": "Goopsteppa",
+   "s": "Earth Tones",
+   "v": "summit",
+   "c": "music",
+   "g": "Electronic (bass)",
+   "p": 2
+  },
+  {
    "d": "2027-03-05",
    "a": "Columbus Symphony: Bond and Beyond",
    "s": "Stuart Chafetz, conductor; Morgan James, vocals",
@@ -1801,6 +1962,15 @@
    "g": "Musical"
   },
   {
+   "d": "2027-03-05",
+   "e": "2027-03-07",
+   "a": "Charlie and the Chocolate Factory",
+   "s": "Weathervane Theatre Academy",
+   "v": "weathervane",
+   "c": "theater",
+   "g": "Musical"
+  },
+  {
    "d": "2027-03-06",
    "a": "Chamber Music Columbus: Aeolus String Quartet",
    "s": "Aeolus String Quartet (Chamber Music Columbus)",
@@ -1835,6 +2005,14 @@
    "p": 3
   },
   {
+   "d": "2027-03-06",
+   "a": "New Albany Symphony: Feeling Lucky? (sensory-friendly concert)",
+   "s": "New Albany Symphony Orchestra",
+   "v": "mccoy",
+   "c": "music",
+   "g": "Classical"
+  },
+  {
    "d": "2027-03-07",
    "a": "Columbus Symphony: Wild Symphony",
    "s": "Elias Miller, conductor; with author Dan Brown",
@@ -1849,6 +2027,24 @@
    "v": "mccoy",
    "c": "music",
    "g": "Classical"
+  },
+  {
+   "d": "2027-03-07",
+   "a": "Sarah and the Safe Word",
+   "s": "",
+   "v": "ace",
+   "c": "music",
+   "g": "Indie rock",
+   "p": 2
+  },
+  {
+   "d": "2027-03-09",
+   "a": "Brye",
+   "s": "",
+   "v": "rumba",
+   "c": "music",
+   "g": "Indie pop",
+   "p": 2
   },
   {
    "d": "2027-03-10",
@@ -1914,6 +2110,15 @@
    "p": 1
   },
   {
+   "d": "2027-03-11",
+   "a": "Kaki King",
+   "s": "",
+   "v": "midland",
+   "c": "music",
+   "g": "Instrumental guitar",
+   "p": 2
+  },
+  {
    "d": "2027-03-12",
    "a": "Columbus Symphony: Haydn's Creation",
    "s": "Rossen Milanov, conductor; Aubry Ballarò, Jonas Hacker, Joel Balzun; Columbus Symphony Chorus",
@@ -1967,6 +2172,15 @@
    "p": 2
   },
   {
+   "d": "2027-03-12",
+   "a": "Columbus Jazz Orchestra: Big Band Time Machine",
+   "s": "",
+   "v": "southern",
+   "c": "music",
+   "g": "Jazz (big band)",
+   "p": 2
+  },
+  {
    "d": "2027-03-13",
    "a": "Columbus Symphony: Haydn's Creation",
    "s": "Rossen Milanov, conductor; Aubry Ballarò, Jonas Hacker, Joel Balzun; Columbus Symphony Chorus",
@@ -1999,6 +2213,24 @@
    "v": "kingclubs",
    "c": "music",
    "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2027-03-13",
+   "a": "Columbus Jazz Orchestra: Big Band Time Machine",
+   "s": "",
+   "v": "southern",
+   "c": "music",
+   "g": "Jazz (big band)",
+   "p": 2
+  },
+  {
+   "d": "2027-03-13",
+   "a": "The Drowsy Lads",
+   "s": "",
+   "v": "midland",
+   "c": "music",
+   "g": "Celtic",
    "p": 1
   },
   {
@@ -2037,6 +2269,15 @@
    "p": 2
   },
   {
+   "d": "2027-03-14",
+   "a": "Columbus Jazz Orchestra: Big Band Time Machine",
+   "s": "",
+   "v": "southern",
+   "c": "music",
+   "g": "Jazz (big band)",
+   "p": 2
+  },
+  {
    "d": "2027-03-16",
    "a": "DeathbyRomy",
    "s": "",
@@ -2044,6 +2285,15 @@
    "c": "music",
    "g": "Dark pop",
    "p": 2
+  },
+  {
+   "d": "2027-03-17",
+   "a": "Ladysmith Black Mambazo",
+   "s": "",
+   "v": "southern",
+   "c": "music",
+   "g": "South African choral",
+   "p": 3
   },
   {
    "d": "2027-03-18",
@@ -2151,6 +2401,15 @@
    "p": 2
   },
   {
+   "d": "2027-03-20",
+   "a": "7L",
+   "s": "Sanzu",
+   "v": "skullys",
+   "c": "music",
+   "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
    "d": "2027-03-21",
    "a": "Big Something",
    "s": "",
@@ -2203,6 +2462,15 @@
    "c": "music",
    "g": "Post-punk",
    "p": 3
+  },
+  {
+   "d": "2027-03-23",
+   "a": "The Simon & Garfunkel Story",
+   "s": "",
+   "v": "midland",
+   "c": "music",
+   "g": "Tribute: Simon & Garfunkel",
+   "p": 2
   },
   {
    "d": "2027-03-24",
@@ -2303,6 +2571,15 @@
    "g": "Alt rock",
    "p": 3,
    "big": 1
+  },
+  {
+   "d": "2027-03-27",
+   "a": "Black Jacket Symphony: Thriller",
+   "s": "",
+   "v": "midland",
+   "c": "music",
+   "g": "Tribute: Michael Jackson",
+   "p": 2
   },
   {
    "d": "2027-03-29",
@@ -2419,6 +2696,15 @@
    "v": "catco1",
    "c": "theater",
    "g": "Musical"
+  },
+  {
+   "d": "2027-04-02",
+   "a": "Larry Campbell & Teresa Williams",
+   "s": "",
+   "v": "natalies",
+   "c": "music",
+   "g": "Americana",
+   "p": 2
   },
   {
    "d": "2027-04-03",
@@ -2555,6 +2841,33 @@
    "v": "osubox",
    "c": "theater",
    "g": "Play"
+  },
+  {
+   "d": "2027-04-08",
+   "a": "Miguel Zenón Quartet",
+   "s": "",
+   "v": "lincoln",
+   "c": "music",
+   "g": "Jazz",
+   "p": 2
+  },
+  {
+   "d": "2027-04-08",
+   "a": "Brit Floyd",
+   "s": "",
+   "v": "palace",
+   "c": "music",
+   "g": "Tribute: Pink Floyd",
+   "p": 3
+  },
+  {
+   "d": "2027-04-08",
+   "a": "Brandy Clark",
+   "s": "The Carlile Family Band",
+   "v": "midland",
+   "c": "music",
+   "g": "Americana",
+   "p": 3
   },
   {
    "d": "2027-04-09",
@@ -2731,6 +3044,15 @@
    "g": "Musical"
   },
   {
+   "d": "2027-04-15",
+   "a": "Backstage at the Lincoln: Renée Dion & T. Wong",
+   "s": "",
+   "v": "lincoln",
+   "c": "music",
+   "g": "R&B / soul",
+   "p": 1
+  },
+  {
    "d": "2027-04-16",
    "a": "Beetlejuice",
    "s": "Broadway in Columbus",
@@ -2789,6 +3111,15 @@
    "v": "cdt",
    "c": "music",
    "g": "Dance (contemporary)"
+  },
+  {
+   "d": "2027-04-17",
+   "a": "The British Invasion",
+   "s": "",
+   "v": "weathervane",
+   "c": "music",
+   "g": "Tribute: 1960s British rock",
+   "p": 1
   },
   {
    "d": "2027-04-18",
@@ -2978,6 +3309,15 @@
    "p": 3
   },
   {
+   "d": "2027-04-27",
+   "a": "Brian Culbertson",
+   "s": "",
+   "v": "southern",
+   "c": "music",
+   "g": "Smooth jazz",
+   "p": 3
+  },
+  {
    "d": "2027-04-28",
    "a": "Alex Warren",
    "s": "Bebe Stockwell",
@@ -3011,6 +3351,15 @@
    "v": "rumba",
    "c": "music",
    "g": "Genre unconfirmed",
+   "p": 1
+  },
+  {
+   "d": "2027-04-29",
+   "a": "Amanda Grace",
+   "s": "",
+   "v": "midland",
+   "c": "music",
+   "g": "Folk",
    "p": 1
   },
   {
@@ -3050,6 +3399,15 @@
    "p": 4
   },
   {
+   "d": "2027-04-30",
+   "a": "Columbus Jazz Orchestra: Some Kind of Wonderful",
+   "s": "Kelly LeVesque",
+   "v": "southern",
+   "c": "music",
+   "g": "Jazz (big band)",
+   "p": 2
+  },
+  {
    "d": "2027-05-01",
    "a": "Beach Bunny",
    "s": "Daisy Grenade",
@@ -3085,12 +3443,39 @@
    "g": "Play"
   },
   {
+   "d": "2027-05-01",
+   "a": "Columbus Jazz Orchestra: Some Kind of Wonderful",
+   "s": "Kelly LeVesque",
+   "v": "southern",
+   "c": "music",
+   "g": "Jazz (big band)",
+   "p": 2
+  },
+  {
+   "d": "2027-05-01",
+   "a": "Land of Legend Barbershop Chorus: The Melody Lingers On",
+   "s": "Gimme Four",
+   "v": "weathervane",
+   "c": "music",
+   "g": "Barbershop",
+   "p": 1
+  },
+  {
    "d": "2027-05-02",
    "a": "The Dead Daisies",
-   "s": "",
+   "s": "Dead On A Sunday, Above Snakes, The Fell",
    "v": "kingclubs",
    "c": "music",
    "g": "Hard rock",
+   "p": 2
+  },
+  {
+   "d": "2027-05-02",
+   "a": "Columbus Jazz Orchestra: Some Kind of Wonderful",
+   "s": "Kelly LeVesque",
+   "v": "southern",
+   "c": "music",
+   "g": "Jazz (big band)",
    "p": 2
   },
   {
@@ -3235,6 +3620,15 @@
    "g": "Musical"
   },
   {
+   "d": "2027-05-12",
+   "a": "Soul Asylum (acoustic)",
+   "s": "",
+   "v": "lincoln",
+   "c": "music",
+   "g": "Alt rock",
+   "p": 3
+  },
+  {
    "d": "2027-05-13",
    "a": "Mean Girls",
    "s": "Short North Stage",
@@ -3252,6 +3646,15 @@
    "g": "Ballet"
   },
   {
+   "d": "2027-05-14",
+   "a": "Martin Sexton",
+   "s": "",
+   "v": "lincoln",
+   "c": "music",
+   "g": "Folk / soul",
+   "p": 3
+  },
+  {
    "d": "2027-05-15",
    "a": "BalletMet: CARMEN.maquia",
    "s": "BalletMet (choreography by Gustavo Ramírez Sansano)",
@@ -3267,6 +3670,15 @@
    "c": "music",
    "g": "Pop",
    "p": 2
+  },
+  {
+   "d": "2027-05-15",
+   "a": "Sweet Baby James",
+   "s": "",
+   "v": "weathervane",
+   "c": "music",
+   "g": "Tribute: James Taylor",
+   "p": 1
   },
   {
    "d": "2027-05-16",
@@ -3380,6 +3792,15 @@
    "g": "Play"
   },
   {
+   "d": "2027-05-27",
+   "e": "2027-06-05",
+   "a": "The Haunting of Hill House",
+   "s": "Weathervane Playhouse",
+   "v": "weathervane",
+   "c": "theater",
+   "g": "Play"
+  },
+  {
    "d": "2027-05-28",
    "a": "Breakaway Ohio",
    "s": "",
@@ -3449,6 +3870,15 @@
    "c": "music",
    "g": "Electronic (dance pop)",
    "p": 3
+  },
+  {
+   "d": "2027-06-10",
+   "e": "2027-06-19",
+   "a": "All Shook Up",
+   "s": "Weathervane Playhouse",
+   "v": "weathervane",
+   "c": "theater",
+   "g": "Musical"
   },
   {
    "d": "2027-06-11",
@@ -3531,6 +3961,15 @@
    "big": 1
   },
   {
+   "d": "2027-06-27",
+   "a": "Los Lonely Boys",
+   "s": "",
+   "v": "midland",
+   "c": "music",
+   "g": "Blues rock",
+   "p": 3
+  },
+  {
    "d": "2027-06-29",
    "a": "Slayyyter",
    "s": "The Dare",
@@ -3538,6 +3977,15 @@
    "c": "music",
    "g": "Pop",
    "p": 4
+  },
+  {
+   "d": "2027-07-08",
+   "e": "2027-07-17",
+   "a": "Bright Star",
+   "s": "Weathervane Playhouse",
+   "v": "weathervane",
+   "c": "theater",
+   "g": "Musical"
   },
   {
    "d": "2027-07-09",
@@ -3612,6 +4060,15 @@
    "g": "Musical"
   },
   {
+   "d": "2027-08-06",
+   "e": "2027-08-08",
+   "a": "Someone Save My Baby, Ruth!",
+   "s": "Weathervane Playhouse (melodrama)",
+   "v": "weathervane",
+   "c": "theater",
+   "g": "Play"
+  },
+  {
    "d": "2027-08-13",
    "e": "2027-08-22",
    "a": "Into the Woods",
@@ -3659,6 +4116,42 @@
    "g": "Play"
   },
   {
+   "d": "2027-09-25",
+   "a": "Straight On",
+   "s": "",
+   "v": "weathervane",
+   "c": "music",
+   "g": "Tribute: Heart",
+   "p": 1
+  },
+  {
+   "d": "2027-10-02",
+   "a": "Revival",
+   "s": "",
+   "v": "weathervane",
+   "c": "music",
+   "g": "Tribute: Allman Brothers",
+   "p": 1
+  },
+  {
+   "d": "2027-10-08",
+   "a": "Fleetwood Gold",
+   "s": "",
+   "v": "weathervane",
+   "c": "music",
+   "g": "Tribute: Fleetwood Mac",
+   "p": 1
+  },
+  {
+   "d": "2027-10-10",
+   "a": "Al Stewart",
+   "s": "The Empty Pockets",
+   "v": "southern",
+   "c": "music",
+   "g": "Folk rock",
+   "p": 3
+  },
+  {
    "d": "2027-10-15",
    "a": "Hilary Duff",
    "s": "Dashboard Confessional",
@@ -3668,6 +4161,15 @@
    "p": 4
   },
   {
+   "d": "2027-10-23",
+   "a": "Geff Phillips and the Uptown Guys",
+   "s": "",
+   "v": "weathervane",
+   "c": "music",
+   "g": "Tribute: Elton John",
+   "p": 1
+  },
+  {
    "d": "2027-11-05",
    "e": "2027-11-14",
    "a": "Titanic (Ensemble Version)",
@@ -3675,6 +4177,15 @@
    "v": "abbey",
    "c": "theater",
    "g": "Musical"
+  },
+  {
+   "d": "2027-11-06",
+   "a": "Mamma Mania!",
+   "s": "",
+   "v": "weathervane",
+   "c": "music",
+   "g": "Tribute: ABBA",
+   "p": 1
   },
   {
    "d": "2027-11-12",
